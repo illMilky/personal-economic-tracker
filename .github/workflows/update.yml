@@ -11,9 +11,9 @@ on:
     - cron: '0 21 * * *'
     - cron: '15 22 * * *'
     - cron: '15 23 * * *'
-    # Friday/Sunday 7:00 PM Eastern, including DST candidate hours.
-    - cron: '0 23 * * 5,0'
-    - cron: '0 0 * * 6,1'
+    # Sunday 7:00 PM Eastern, including DST candidate hours.
+    - cron: '0 23 * * 0'
+    - cron: '0 0 * * 1'
   workflow_dispatch:
 permissions:
   contents: write
@@ -42,7 +42,7 @@ jobs:
               now = datetime.datetime.now(datetime.timezone.utc)
               scheduled_utc = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
               local = scheduled_utc.astimezone(ZoneInfo("America/New_York"))
-              allowed = (local.hour, local.minute) in {(9,30), (12,0), (16,0), (18,15), (19,0)} and (local.hour != 19 or local.weekday() in (4,6))
+              allowed = (local.hour, local.minute) in {(9,30), (12,0), (16,0), (18,15), (19,0)} and (local.hour != 19 or local.weekday() == 6)
               print(f"Nominal scheduled slot: {local.isoformat()}, run={allowed}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
               output.write(f"run={str(allowed).lower()}\n")
@@ -56,7 +56,7 @@ jobs:
       - name: Refresh economic data and README
         if: steps.schedule.outputs.run == 'true'
         run: python scripts/update.py
-      - name: Generate Friday and Sunday summaries
+      - name: Generate Sunday weekly summary
         if: steps.schedule.outputs.run == 'true'
         env:
           EVENT_NAME: ${{ github.event_name }}
@@ -65,10 +65,10 @@ jobs:
           import datetime, os, subprocess
           from zoneinfo import ZoneInfo
           now=datetime.datetime.now(ZoneInfo("America/New_York"))
-          # Scheduled weekly slots run at 7 PM Eastern, Friday/Sunday.
+          # Scheduled weekly slot runs at 7 PM Eastern on Sunday.
           # Manual runs may refresh the relevant report on those days.
-          if now.weekday() in (4,6) and (now.hour >= 19 or os.environ["EVENT_NAME"] == "workflow_dispatch"):
-              kind="friday" if now.weekday()==4 else "sunday"
+          if now.weekday() == 6 and (now.hour >= 19 or os.environ["EVENT_NAME"] == "workflow_dispatch"):
+              kind="sunday"
               subprocess.run(["python","scripts/weekly.py"],check=True,env={**os.environ,"REPORT_KIND":kind})
           PY
       - name: Commit report and history
