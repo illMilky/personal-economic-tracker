@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 2026-11-22 10:00 PM EST  
+**Last checked:** 2026-11-22 10:01 PM EST  
 **Schedule:** Twice daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -9,7 +9,7 @@
 | Metric | Latest value | Change since last successful check | Observation date |
 |---|---:|---|---|
 | [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-22 |
-| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 41.53 | ↑ Increased (+0.025) | 2026-11-23 |
+| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 41.59 | ↑ Increased (+0.062) | 2026-11-23 |
 | [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,175.83 | — No change | 2026-11-19 |
 | [10-year Treasury yield (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 5.04 | — No change | 2026-11-19 |
 | [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 28.44 | — No change | 2026-11-19 |
