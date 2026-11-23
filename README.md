@@ -1,7 +1,7 @@
 # Personal Economic Tracker
 
 **Last checked:** 2026-11-22 10:03 PM EST  
-**Schedule:** 9:30 AM and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
+**Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
 ## Latest readings
@@ -45,7 +45,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## Official data publication frequency
 
-The tracker **checks twice daily**, but the underlying sources update on their own schedules.
+The tracker **checks four times daily**, but the underlying sources update on their own schedules.
 
 | Metric | Typical publication frequency |
 |---|---|
@@ -57,7 +57,7 @@ The tracker **checks twice daily**, but the underlying sources update on their o
 | VIX | Every U.S. options-market trading day; FRED provides daily closing observations |
 | Core PCE inflation | Monthly, in BEA's Personal Income and Outlays release |
 
-**Important:** A successful twice-daily check does not mean the underlying observation changed. Use the observation date to see when the data applies.
+**Important:** A successful scheduled check does not mean the underlying observation changed. Use the observation date to see when the data applies.
 
 ## Data and history
 
