@@ -228,6 +228,13 @@ The tracker **checks four times daily**, but that does not mean the underlying d
 
 **Note:** An unchanged value is not a failed update. Always check the **observation date** to distinguish a newly published reading from a successful check of older data.
 
+## Weekly market summaries
+
+- [Friday Market Recap](reports/friday.md) — generated Fridays at **7:00 PM Eastern**.
+- [Sunday Weekly Review](reports/sunday.md) — generated Sundays at **7:00 PM Eastern**.
+
+Both reports compare saved observations from the preceding seven days and include upcoming FOMC meetings. The links will become available after their first scheduled runs. Market data may not change over the weekend.
+
 ## Data and history
 
 - [Latest machine-readable data](data/latest.json)
