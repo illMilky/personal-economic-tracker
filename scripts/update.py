@@ -82,13 +82,13 @@ try:
     rows=list(csv.DictReader(io.StringIO(fetch(url))))
     vals=[(r.get("observation_date") or r.get("DATE"),float(r["PCEPILFE"])) for r in rows if r.get("PCEPILFE") not in (None,"",".")]
     if len(vals)<13: raise ValueError("Insufficient history")
-    date,latest=vals[-1]
+    pce_date,latest=vals[-1]
     for key,label,base in [("core_pce_yoy","Core PCE inflation (YoY)",vals[-13][1]),("core_pce_mom","Core PCE inflation (MoM)",vals[-2][1])]:
         value=round((latest/base-1)*100,3)
         prior=old.get(key,{})
         old_value=prior.get("value")
         delta=round(value-old_value,3) if isinstance(old_value,(int,float)) else None
-        metrics[key]={"label":label,"value":value,"unit":"percent","observation_date":date,"source":url,"status":"new" if delta is None else "unchanged" if delta==0 else "increased" if delta>0 else "decreased","delta":delta,"retrieved_at":NOW.isoformat(),"stale":False}
+        metrics[key]={"label":label,"value":value,"unit":"percent","observation_date":pce_date,"source":url,"status":"new" if delta is None else "unchanged" if delta==0 else "increased" if delta>0 else "decreased","delta":delta,"retrieved_at":NOW.isoformat(),"stale":False}
 except Exception as exc:
     for key,label in [("core_pce_yoy","Core PCE inflation (YoY)"),("core_pce_mom","Core PCE inflation (MoM)")]:
         metrics[key]={**old.get(key,{"label":label,"value":None,"unit":"percent","observation_date":None}),"status":"source error","stale":True,"delta":None,"error":str(exc)[:160]}
