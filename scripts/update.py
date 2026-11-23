@@ -27,6 +27,15 @@ def fred(series):
     if not valid: raise ValueError("No numeric FRED observations")
     return valid[-1][1],valid[-1][0],url
 
+def silver_spot():
+    """Public indicative silver spot quote; no API key required."""
+    url="https://api.gold-api.com/price/XAG"
+    data=json.loads(fetch(url))
+    value=float(data["price"])
+    if not 0 < value < 10000: raise ValueError("Invalid silver quote")
+    timestamp=data.get("updatedAt") or data.get("updated_at") or NOW.isoformat()
+    return value,str(timestamp)[:10],url
+
 def stooq(symbol):
     url="https://stooq.com/q/d/l/?s="+symbol+"&i=d"
     rows=list(csv.DictReader(io.StringIO(fetch(url))))
@@ -39,7 +48,7 @@ def stooq(symbol):
 SOURCES=[
     ("fed_lower","Fed target lower bound","percent",lambda:fred("DFEDTARL")),
     ("fed_upper","Fed target upper bound","percent",lambda:fred("DFEDTARU")),
-    ("silver","Silver (XAG/USD daily close)","USD/troy oz",lambda:stooq("xagusd")),
+    ("silver","Silver (XAG/USD daily close)","USD/troy oz",silver_spot),
     ("sp500","S&P 500 index","index points",lambda:fred("SP500")),
     ("treasury10","10-year Treasury yield","percent",lambda:fred("DGS10")),
     ("vix","VIX index","index points",lambda:fred("VIXCLS")),
