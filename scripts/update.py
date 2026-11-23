@@ -171,7 +171,7 @@ calendar_warning="**Calendar refresh failed; dates may be stale.**" if calendar_
 report=f"""# Personal Economic Tracker
 
 **Last checked:** {payload['last_checked_eastern']}  
-**Schedule:** 9:30 AM and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
+**Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
 ## Latest readings
@@ -214,7 +214,7 @@ report=f"""# Personal Economic Tracker
 
 ## Official data publication frequency
 
-The tracker **checks twice daily**, but that does not mean the underlying data is published twice daily.
+The tracker **checks four times daily**, but that does not mean the underlying data is published twice daily.
 
 | Metric | How often new data is published | Important detail |
 |---|---|---|
