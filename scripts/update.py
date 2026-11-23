@@ -112,13 +112,13 @@ def fomc_calendar():
         heading=f"{year} FOMC Meetings"
         try: start=next(i for i,v in enumerate(tokens) if v==heading)
         except StopIteration: continue
-        stop=next((i for i in range(start+1,len(tokens)) if re.fullmatch(r"20\\d{2} FOMC Meetings",tokens[i])),len(tokens))
+        stop=next((i for i in range(start+1,len(tokens)) if re.fullmatch(r"20\d{2} FOMC Meetings",tokens[i])),len(tokens))
         block=tokens[start+1:stop]
         for i,token in enumerate(block):
             if token not in MONTHS: continue
             # The official calendar displays a month followed by a day range, e.g. 8-9*.
             candidates=block[i+1:i+4]
-            day_text=next((x for x in candidates if re.fullmatch(r"\\d{1,2}-\\d{1,2}\\*?",x)),None)
+            day_text=next((x for x in candidates if re.fullmatch(r"\d{1,2}-\d{1,2}\*?",x)),None)
             if not day_text: continue
             days=day_text.rstrip("*").split("-")
             try:
