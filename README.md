@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 2026-11-22 09:56 PM EST  
+**Last checked:** 2026-11-22 09:57 PM EST  
 **Schedule:** Twice daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -8,13 +8,13 @@
 
 | Metric | Latest value | Change since last successful check | Observation date |
 |---|---:|---|---|
-| [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | Lower: 🆕 First reading; Upper: 🆕 First reading | 2026-11-22 |
-| Silver (USD/troy oz) | Unavailable | ⚠️ Source unavailable / last known value | — |
-| [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,175.83 | 🆕 First reading | 2026-11-19 |
-| [10-year Treasury yield (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 5.04 | 🆕 First reading | 2026-11-19 |
-| [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 28.44 | 🆕 First reading | 2026-11-19 |
-| [Core PCE inflation YoY (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.12 | 🆕 First reading | 2026-09-01 |
-| [Core PCE inflation MoM (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 0.32 | 🆕 First reading | 2026-09-01 |
+| [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-22 |
+| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 41.50 | 🆕 First reading | 2026-11-23 |
+| [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,175.83 | — No change | 2026-11-19 |
+| [10-year Treasury yield (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 5.04 | — No change | 2026-11-19 |
+| [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 28.44 | — No change | 2026-11-19 |
+| [Core PCE inflation YoY (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.12 | — No change | 2026-09-01 |
+| [Core PCE inflation MoM (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 0.32 | — No change | 2026-09-01 |
 
 ## FOMC meetings and decisions
 

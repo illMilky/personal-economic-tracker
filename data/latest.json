@@ -1,6 +1,6 @@
 {
-  "last_checked_utc": "2026-11-23T02:56:28.735859+00:00",
-  "last_checked_eastern": "2026-11-22 09:56 PM EST",
+  "last_checked_utc": "2026-11-23T02:57:40.865320+00:00",
+  "last_checked_eastern": "2026-11-22 09:57 PM EST",
   "metrics": {
     "fed_lower": {
       "label": "Fed target lower bound",
@@ -8,9 +8,9 @@
       "unit": "percent",
       "observation_date": "2026-11-22",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     },
     "fed_upper": {
@@ -19,20 +19,21 @@
       "unit": "percent",
       "observation_date": "2026-11-22",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     },
     "silver": {
-      "label": "Silver (XAG/USD daily close)",
-      "value": null,
+      "label": "Silver (XAG/USD indicative spot)",
+      "value": 41.502998,
       "unit": "USD/troy oz",
-      "observation_date": null,
-      "status": "unavailable",
+      "observation_date": "2026-11-23",
+      "source": "https://api.gold-api.com/price/XAG",
+      "status": "new",
       "delta": null,
-      "stale": true,
-      "error": "No Stooq daily close"
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
+      "stale": false
     },
     "sp500": {
       "label": "S&P 500 index",
@@ -40,9 +41,9 @@
       "unit": "index points",
       "observation_date": "2026-11-19",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     },
     "treasury10": {
@@ -51,9 +52,9 @@
       "unit": "percent",
       "observation_date": "2026-11-19",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     },
     "vix": {
@@ -62,9 +63,9 @@
       "unit": "index points",
       "observation_date": "2026-11-19",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     },
     "core_pce_index": {
@@ -73,9 +74,9 @@
       "unit": "index",
       "observation_date": "2026-09-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     },
     "core_pce_yoy": {
@@ -84,9 +85,9 @@
       "unit": "percent",
       "observation_date": "2026-09-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     },
     "core_pce_mom": {
@@ -95,9 +96,9 @@
       "unit": "percent",
       "observation_date": "2026-09-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
-      "status": "new",
-      "delta": null,
-      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-23T02:57:40.865320+00:00",
       "stale": false
     }
   }
