@@ -43,6 +43,22 @@ Dates checked against the official Federal Reserve calendar.
 - The Federal Reserve target range uses official upper/lower target bounds from FRED.
 - Core PCE YoY and MoM are computed from the monthly PCEPILFE price index, not from a live quote.
 
+## Official data publication frequency
+
+The tracker **checks twice daily**, but the underlying sources update on their own schedules.
+
+| Metric | Typical publication frequency |
+|---|---|
+| Federal Reserve target rate | Reviewed at eight scheduled FOMC meetings annually; changes only when the Fed decides, including possible unscheduled decisions |
+| FOMC meeting calendar | Published in advance and revised as needed; policy statements after meetings, minutes usually about three weeks later |
+| Silver price | Indicative market quotes refresh during trading; frequency depends on the API provider, not an official government schedule |
+| S&P 500 | Every U.S. stock-market trading day; index updates intraday, FRED daily readings may lag |
+| 10-year Treasury yield | Each U.S. government securities business day |
+| VIX | Every U.S. options-market trading day; FRED provides daily closing observations |
+| Core PCE inflation | Monthly, in BEA's Personal Income and Outlays release |
+
+**Important:** A successful twice-daily check does not mean the underlying observation changed. Use the observation date to see when the data applies.
+
 ## Data and history
 
 - [Latest machine-readable data](data/latest.json)
