@@ -48,7 +48,7 @@ def stooq(symbol):
 SOURCES=[
     ("fed_lower","Fed target lower bound","percent",lambda:fred("DFEDTARL")),
     ("fed_upper","Fed target upper bound","percent",lambda:fred("DFEDTARU")),
-    ("silver","Silver (XAG/USD daily close)","USD/troy oz",silver_spot),
+    ("silver","Silver (XAG/USD indicative spot)","USD/troy oz",silver_spot),
     ("sp500","S&P 500 index","index points",lambda:fred("SP500")),
     ("treasury10","10-year Treasury yield","percent",lambda:fred("DGS10")),
     ("vix","VIX index","index points",lambda:fred("VIXCLS")),
