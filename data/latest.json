@@ -1,0 +1,104 @@
+{
+  "last_checked_utc": "2026-11-23T02:56:28.735859+00:00",
+  "last_checked_eastern": "2026-11-22 09:56 PM EST",
+  "metrics": {
+    "fed_lower": {
+      "label": "Fed target lower bound",
+      "value": 3.75,
+      "unit": "percent",
+      "observation_date": "2026-11-22",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    },
+    "fed_upper": {
+      "label": "Fed target upper bound",
+      "value": 4.0,
+      "unit": "percent",
+      "observation_date": "2026-11-22",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    },
+    "silver": {
+      "label": "Silver (XAG/USD daily close)",
+      "value": null,
+      "unit": "USD/troy oz",
+      "observation_date": null,
+      "status": "unavailable",
+      "delta": null,
+      "stale": true,
+      "error": "No Stooq daily close"
+    },
+    "sp500": {
+      "label": "S&P 500 index",
+      "value": 7175.83,
+      "unit": "index points",
+      "observation_date": "2026-11-19",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    },
+    "treasury10": {
+      "label": "10-year Treasury yield",
+      "value": 5.04,
+      "unit": "percent",
+      "observation_date": "2026-11-19",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    },
+    "vix": {
+      "label": "VIX index",
+      "value": 28.44,
+      "unit": "index points",
+      "observation_date": "2026-11-19",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    },
+    "core_pce_index": {
+      "label": "Core PCE price index",
+      "value": 130.902,
+      "unit": "index",
+      "observation_date": "2026-09-01",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    },
+    "core_pce_yoy": {
+      "label": "Core PCE inflation (YoY)",
+      "value": 3.121,
+      "unit": "percent",
+      "observation_date": "2026-09-01",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    },
+    "core_pce_mom": {
+      "label": "Core PCE inflation (MoM)",
+      "value": 0.317,
+      "unit": "percent",
+      "observation_date": "2026-09-01",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+      "status": "new",
+      "delta": null,
+      "retrieved_at": "2026-11-23T02:56:28.735859+00:00",
+      "stale": false
+    }
+  }
+}
