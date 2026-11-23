@@ -47,7 +47,7 @@ for key,label in labels.items():
     warning=" (stale source)" if metric.get("stale") else ""
     lines.append(f"| {label} | {first[1]:,.3f} | {last[1]:,.3f} | {movement} | {last[2]}{warning} |")
 meetings=latest.get("fomc_meetings",[])
-upcoming="\\n".join(f"- {m['start']} to {m['end']}"+(" (projections indicated)" if m.get("projections") else "") for m in meetings[:3]) or "- Not available; check the official calendar."
+upcoming="\n".join(f"- {m['start']} to {m['end']}"+(" (projections indicated)" if m.get("projections") else "") for m in meetings[:3]) or "- Not available; check the official calendar."
 title="Friday Market Recap" if kind=="friday" else "Sunday Weekly Review"
 body=f"""# {title}
 
