@@ -171,7 +171,7 @@ calendar_warning="**Calendar refresh failed; dates may be stale.**" if calendar_
 report=f"""# Personal Economic Tracker
 
 **Last checked:** {payload['last_checked_eastern']}  
-**Schedule:** Twice daily (GitHub Actions; runs may be delayed)  
+**Schedule:** 9:30 AM and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
 ## Latest readings
