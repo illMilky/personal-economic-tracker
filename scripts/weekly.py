@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Friday/Sunday weekly snapshots from saved readings; no fabricated values."""
+"""Generate Sunday weekly snapshots from saved readings; no fabricated values."""
 import csv, json, os
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -9,8 +9,8 @@ DATA=ROOT/"data"
 REPORTS=ROOT/"reports"
 REPORTS.mkdir(exist_ok=True)
 now=datetime.now(ZoneInfo("America/New_York"))
-kind=os.environ.get("REPORT_KIND") or ("friday" if now.weekday()==4 else "sunday")
-if kind not in ("friday","sunday"): raise ValueError("REPORT_KIND must be friday or sunday")
+kind="sunday"
+
 latest=json.loads((DATA/"latest.json").read_text())
 rows=list(csv.DictReader((DATA/"history.csv").open(newline="")))
 cutoff=now-timedelta(days=7)
@@ -48,7 +48,7 @@ for key,label in labels.items():
     lines.append(f"| {label} | {first[1]:,.3f} | {last[1]:,.3f} | {movement} | {last[2]}{warning} |")
 meetings=latest.get("fomc_meetings",[])
 upcoming="\n".join(f"- {m['start']} to {m['end']}"+(" (projections indicated)" if m.get("projections") else "") for m in meetings[:3]) or "- Not available; check the official calendar."
-title="Friday Market Recap" if kind=="friday" else "Sunday Weekly Review"
+title="Sunday Weekly Review"
 body=f"""# {title}
 
 **Generated:** {now.strftime('%B %d, %Y at %I:%M %p %Z')}  
@@ -73,7 +73,7 @@ body=f"""# {title}
 - A change in a yield or inflation percentage is shown in percentage points (pp).
 - Silver uses an indicative spot quote; S&P 500 and VIX readings may lag live markets.
 - Values come from the repository's saved observations; missing values are not estimated.
-- Friday's recap captures the market week; Sunday's review uses the most recent available readings, which may be Friday's closing observations.
+- Sunday's review uses the most recent available readings, which may be Friday's closing observations.
 
 [Back to dashboard](../README.md)
 """
