@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 2026-11-22 10:01 PM EST  
+**Last checked:** 2026-11-22 10:03 PM EST  
 **Schedule:** Twice daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -9,14 +9,24 @@
 | Metric | Latest value | Change since last successful check | Observation date |
 |---|---:|---|---|
 | [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-22 |
-| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 41.59 | ↑ Increased (+0.062) | 2026-11-23 |
+| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 41.53 | ↓ Decreased (-0.057) | 2026-11-23 |
 | [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,175.83 | — No change | 2026-11-19 |
 | [10-year Treasury yield (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 5.04 | — No change | 2026-11-19 |
 | [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 28.44 | — No change | 2026-11-19 |
 | [Core PCE inflation YoY (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.12 | — No change | 2026-09-01 |
 | [Core PCE inflation MoM (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 0.32 | — No change | 2026-09-01 |
 
-## FOMC meetings and decisions
+## Upcoming FOMC meetings
+
+Dates checked against the official Federal Reserve calendar.
+
+| Meeting dates | Economic projections | Source |
+|---|---|---|
+| 2026-12-08 to 2026-12-09 | Yes | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-01-26 to 2027-01-27 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-03-16 to 2027-03-17 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-04-27 to 2027-04-28 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-06-08 to 2027-06-09 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-07-27 to 2027-07-28 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-09-14 to 2027-09-15 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-10-26 to 2027-10-27 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |\n| 2027-11-16 to 2027-11-17 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
+
+## FOMC decisions and announcements
+
+**Latest target rate:** 3.75%–4.00% (as of 2026-11-22). **Change:** — No change.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
@@ -29,7 +39,7 @@
 - — means the numeric value did not change.
 - ⚠️ means the latest fetch failed; any displayed value is **stale**.
 - Observation date is when the underlying data applies, **not** the time this script checked.
-- FRED's S&P 500 series may lag live market prices; silver is a daily closing quote, not a live spot feed.
+- FRED's S&P 500 series may lag live market prices; silver is an indicative spot quote, not a guaranteed executable price.
 - The Federal Reserve target range uses official upper/lower target bounds from FRED.
 - Core PCE YoY and MoM are computed from the monthly PCEPILFE price index, not from a live quote.
 

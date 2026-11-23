@@ -34,3 +34,12 @@ checked_utc,metric,value,observation_date,status,stale
 2026-11-23T03:01:45.045616+00:00,core_pce_index,130.902,2026-09-01,unchanged,False
 2026-11-23T03:01:45.045616+00:00,core_pce_yoy,3.121,2026-09-01,unchanged,False
 2026-11-23T03:01:45.045616+00:00,core_pce_mom,0.317,2026-09-01,unchanged,False
+2026-11-23T03:03:47.716118+00:00,fed_lower,3.75,2026-11-22,unchanged,False
+2026-11-23T03:03:47.716118+00:00,fed_upper,4.0,2026-11-22,unchanged,False
+2026-11-23T03:03:47.716118+00:00,silver,41.533001,2026-11-23,decreased,False
+2026-11-23T03:03:47.716118+00:00,sp500,7175.83,2026-11-19,unchanged,False
+2026-11-23T03:03:47.716118+00:00,treasury10,5.04,2026-11-19,unchanged,False
+2026-11-23T03:03:47.716118+00:00,vix,28.44,2026-11-19,unchanged,False
+2026-11-23T03:03:47.716118+00:00,core_pce_index,130.902,2026-09-01,unchanged,False
+2026-11-23T03:03:47.716118+00:00,core_pce_yoy,3.121,2026-09-01,unchanged,False
+2026-11-23T03:03:47.716118+00:00,core_pce_mom,0.317,2026-09-01,unchanged,False
