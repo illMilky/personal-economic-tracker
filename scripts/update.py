@@ -186,7 +186,17 @@ report=f"""# Personal Economic Tracker
 {line('Core PCE inflation YoY (%)','core_pce_yoy')}
 {line('Core PCE inflation MoM (%)','core_pce_mom')}
 
-## FOMC meetings and decisions
+## Upcoming FOMC meetings
+
+{calendar_warning}
+
+| Meeting dates | Economic projections | Source |
+|---|---|---|
+{meeting_rows}
+
+## FOMC decisions and announcements
+
+**Latest target rate:** {fed} (as of {fed_date}). **Change:** {fed_status}.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
@@ -198,7 +208,7 @@ report=f"""# Personal Economic Tracker
 - — means the numeric value did not change.
 - ⚠️ means the latest fetch failed; any displayed value is **stale**.
 - Observation date is when the underlying data applies, **not** the time this script checked.
-- FRED's S&P 500 series may lag live market prices; silver is a daily closing quote, not a live spot feed.
+- FRED's S&P 500 series may lag live market prices; silver is an indicative spot quote, not a guaranteed executable price.
 - The Federal Reserve target range uses official upper/lower target bounds from FRED.
 - Core PCE YoY and MoM are computed from the monthly PCEPILFE price index, not from a live quote.
 
