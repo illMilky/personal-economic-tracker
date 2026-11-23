@@ -1,7 +1,7 @@
 # Personal Economic Tracker
 
 **Last checked:** 2026-11-22 10:03 PM EST  
-**Schedule:** Twice daily (GitHub Actions; runs may be delayed)  
+**Schedule:** 9:30 AM and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
 ## Latest readings
