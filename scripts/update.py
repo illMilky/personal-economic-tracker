@@ -3,6 +3,8 @@
 import csv, io, json, os, re, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from html.parser import HTMLParser
+from datetime import date
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -91,7 +93,51 @@ except Exception as exc:
     for key,label in [("core_pce_yoy","Core PCE inflation (YoY)"),("core_pce_mom","Core PCE inflation (MoM)")]:
         metrics[key]={**old.get(key,{"label":label,"value":None,"unit":"percent","observation_date":None}),"status":"source error","stale":True,"delta":None,"error":str(exc)[:160]}
 
-payload={"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
+class CalendarText(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts=[]
+    def handle_data(self,data):
+        value=data.strip()
+        if value: self.parts.append(value)
+
+CALENDAR_URL="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+MONTHS={name:i for i,name in enumerate(("January","February","March","April","May","June","July","August","September","October","November","December"),1)}
+def fomc_calendar():
+    parser=CalendarText()
+    parser.feed(fetch(CALENDAR_URL))
+    tokens=parser.parts
+    meetings=[]
+    for year in (ET.year,ET.year+1):
+        heading=f"{year} FOMC Meetings"
+        try: start=next(i for i,v in enumerate(tokens) if v==heading)
+        except StopIteration: continue
+        stop=next((i for i in range(start+1,len(tokens)) if re.fullmatch(r"20\\d{2} FOMC Meetings",tokens[i])),len(tokens))
+        block=tokens[start+1:stop]
+        for i,token in enumerate(block):
+            if token not in MONTHS: continue
+            # The official calendar displays a month followed by a day range, e.g. 8-9*.
+            candidates=block[i+1:i+4]
+            day_text=next((x for x in candidates if re.fullmatch(r"\\d{1,2}-\\d{1,2}\\*?",x)),None)
+            if not day_text: continue
+            days=day_text.rstrip("*").split("-")
+            try:
+                end=date(year,MONTHS[token],int(days[1]))
+                begin=date(year,MONTHS[token],int(days[0]))
+            except ValueError: continue
+            if end<ET.date(): continue
+            meetings.append({"start":begin.isoformat(),"end":end.isoformat(),"projections":day_text.endswith("*"),"source":CALENDAR_URL})
+    return sorted(meetings,key=lambda x:x["start"])[:12]
+
+try:
+    meetings=fomc_calendar()
+    if not meetings: raise ValueError("No upcoming meetings parsed from official calendar")
+    calendar_error=None
+except Exception as exc:
+    meetings=previous.get("fomc_meetings",[])
+    calendar_error=str(exc)[:160]
+
+payload={"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
 with HISTORY.open("a",newline="") as f:
@@ -119,6 +165,9 @@ def line(label,key,digits=2):
 fed=f"{fmt('fed_lower')}%–{fmt('fed_upper')}%" if metrics["fed_lower"].get("value") is not None and metrics["fed_upper"].get("value") is not None else "Unavailable"
 fed_status="— No change" if metrics["fed_lower"]["status"]=="unchanged" and metrics["fed_upper"]["status"]=="unchanged" else f"Lower: {change('fed_lower')}; Upper: {change('fed_upper')}"
 fed_date=metrics["fed_upper"].get("observation_date") or "—"
+meeting_rows="\\n".join(f"| {m['start']} to {m['end']} | {'Yes' if m['projections'] else 'No / not indicated'} | [Official calendar]({CALENDAR_URL}) |" for m in meetings)
+if not meeting_rows: meeting_rows="| Unavailable | — | [Official calendar]("+CALENDAR_URL+") |"
+calendar_warning="**Calendar refresh failed; dates may be stale.**" if calendar_error else "Dates checked against the official Federal Reserve calendar."
 report=f"""# Personal Economic Tracker
 
 **Last checked:** {payload['last_checked_eastern']}  
@@ -141,7 +190,7 @@ report=f"""# Personal Economic Tracker
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
-- Meeting dates are linked to the official live calendar rather than guessed or copied from an outdated schedule.
+- Upcoming meeting dates are extracted from the official calendar on each run. A meeting may change; check the source for confirmation.\n- Rate decisions are represented by changes in the official target-rate bounds; the official statement provides the decision text and vote breakdown.
 
 ## How to interpret changes
 
