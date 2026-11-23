@@ -59,6 +59,13 @@ The tracker **checks four times daily**, but the underlying sources update on th
 
 **Important:** A successful scheduled check does not mean the underlying observation changed. Use the observation date to see when the data applies.
 
+## Weekly market summaries
+
+- [Friday Market Recap](reports/friday.md) — generated Fridays at **7:00 PM Eastern**.
+- [Sunday Weekly Review](reports/sunday.md) — generated Sundays at **7:00 PM Eastern**.
+
+Both reports compare saved observations from the preceding seven days and include upcoming FOMC meetings. The links will become available after their first scheduled runs. Market data may not change over the weekend.
+
 ## Data and history
 
 - [Latest machine-readable data](data/latest.json)
