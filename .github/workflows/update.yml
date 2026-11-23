@@ -1,7 +1,9 @@
 name: Update economic tracker
 on:
   schedule:
-    - cron: '15 13,23 * * *'
+    # UTC candidates for 9:30 AM and 6:15 PM America/New_York, across DST.
+    - cron: '30 13,14 * * *'
+    - cron: '15 22,23 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,13 +14,37 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      - name: Check Eastern Time schedule
+        id: schedule
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            local_time=$(TZ=America/New_York date +%H:%M)
+            # Scheduled jobs may start a few minutes late; match the intended UTC slot
+            # using its nominal scheduled hour and the current Eastern UTC offset.
+            scheduled="${{ github.event.schedule }}"
+            offset=$(TZ=America/New_York date +%z)
+            if [[ "$offset" == "-0400" && ( "$scheduled" == "30 13,14 * * *" && "$(date -u +%H)" == "13" || "$scheduled" == "15 22,23 * * *" && "$(date -u +%H)" == "22" ) ]] || \
+               [[ "$offset" == "-0500" && ( "$scheduled" == "30 13,14 * * *" && "$(date -u +%H)" == "14" || "$scheduled" == "15 22,23 * * *" && "$(date -u +%H)" == "23" ) ]]; then
+              echo "run=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "run=false" >> "$GITHUB_OUTPUT"
+              echo "Skipping DST alternate schedule ($local_time Eastern)."
+            fi
+          fi
       - uses: actions/checkout@v4
+        if: steps.schedule.outputs.run == 'true'
       - uses: actions/setup-python@v5
+        if: steps.schedule.outputs.run == 'true'
         with:
           python-version: '3.12'
       - name: Refresh economic data and README
+        if: steps.schedule.outputs.run == 'true'
         run: python scripts/update.py
       - name: Commit report and history
+        if: steps.schedule.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
