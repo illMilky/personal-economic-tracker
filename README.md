@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 2026-11-22 10:21 PM EST  
+**Last checked:** 2026-11-23 02:09 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -8,11 +8,11 @@
 
 | Metric | Latest value | Change since last successful check | Observation date |
 |---|---:|---|---|
-| [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-22 |
-| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 42.08 | ↑ Increased (+0.547) | 2026-11-23 |
-| [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,175.83 | — No change | 2026-11-19 |
+| [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-23 |
+| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 43.22 | ↑ Increased (+1.135) | 2026-11-23 |
+| [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 6,910.39 | ↓ Decreased (-265.44) | 2026-11-20 |
 | [10-year Treasury yield (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 5.04 | — No change | 2026-11-19 |
-| [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 28.44 | — No change | 2026-11-19 |
+| [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 35.89 | ↑ Increased (+7.45) | 2026-11-20 |
 | [Core PCE inflation YoY (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.12 | — No change | 2026-09-01 |
 | [Core PCE inflation MoM (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 0.32 | — No change | 2026-09-01 |
 
@@ -26,7 +26,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 3.75%–4.00% (as of 2026-11-22). **Change:** — No change.
+**Latest target rate:** 3.75%–4.00% (as of 2026-11-23). **Change:** — No change.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
