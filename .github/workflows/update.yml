@@ -1,9 +1,16 @@
 name: Update economic tracker
 on:
   schedule:
-    # UTC candidates for 9:30 AM and 6:15 PM America/New_York, across DST.
-    - cron: '30 13,14 * * *'
-    - cron: '15 22,23 * * *'
+    # Eastern targets: 9:30 AM, noon, 4:00 PM, 6:15 PM.
+    # UTC candidate slots for daylight and standard time.
+    - cron: '30 13 * * *'
+    - cron: '30 14 * * *'
+    - cron: '0 16 * * *'
+    - cron: '0 17 * * *'
+    - cron: '0 20 * * *'
+    - cron: '0 21 * * *'
+    - cron: '15 22 * * *'
+    - cron: '15 23 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,26 +21,29 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - name: Check Eastern Time schedule
+      - name: Select correct Eastern Time slot
         id: schedule
-        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            local_time=$(TZ=America/New_York date +%H:%M)
-            # Scheduled jobs may start a few minutes late; match the intended UTC slot
-            # using its nominal scheduled hour and the current Eastern UTC offset.
-            scheduled="${{ github.event.schedule }}"
-            offset=$(TZ=America/New_York date +%z)
-            if [[ "$offset" == "-0400" && ( "$scheduled" == "30 13,14 * * *" && "$(date -u +%H)" == "13" || "$scheduled" == "15 22,23 * * *" && "$(date -u +%H)" == "22" ) ]] || \
-               [[ "$offset" == "-0500" && ( "$scheduled" == "30 13,14 * * *" && "$(date -u +%H)" == "14" || "$scheduled" == "15 22,23 * * *" && "$(date -u +%H)" == "23" ) ]]; then
-              echo "run=true" >> "$GITHUB_OUTPUT"
-            else
-              echo "run=false" >> "$GITHUB_OUTPUT"
-              echo "Skipping DST alternate schedule ($local_time Eastern)."
-            fi
-          fi
+          python - <<'PY'
+          import datetime, os
+          from zoneinfo import ZoneInfo
+          if os.environ["EVENT_NAME"] == "workflow_dispatch":
+              allowed = True
+          else:
+              # Evaluate the *nominal UTC cron slot*, not the potentially
+              # delayed actual job start time.
+              minute, hour = map(int, os.environ["SCHEDULE"].split()[:2])
+              now = datetime.datetime.now(datetime.timezone.utc)
+              scheduled_utc = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+              local = scheduled_utc.astimezone(ZoneInfo("America/New_York"))
+              allowed = (local.hour, local.minute) in {(9,30), (12,0), (16,0), (18,15)}
+              print(f"Nominal scheduled slot: {local.isoformat()}, run={allowed}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              output.write(f"run={str(allowed).lower()}\n")
+          PY
       - uses: actions/checkout@v4
         if: steps.schedule.outputs.run == 'true'
       - uses: actions/setup-python@v5
