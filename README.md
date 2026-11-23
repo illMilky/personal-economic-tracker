@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 2026-11-22 10:03 PM EST  
+**Last checked:** 2026-11-22 10:21 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -9,7 +9,7 @@
 | Metric | Latest value | Change since last successful check | Observation date |
 |---|---:|---|---|
 | [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-22 |
-| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 41.53 | ↓ Decreased (-0.057) | 2026-11-23 |
+| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 42.08 | ↑ Increased (+0.547) | 2026-11-23 |
 | [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,175.83 | — No change | 2026-11-19 |
 | [10-year Treasury yield (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 5.04 | — No change | 2026-11-19 |
 | [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 28.44 | — No change | 2026-11-19 |
@@ -45,19 +45,19 @@ Dates checked against the official Federal Reserve calendar.
 
 ## Official data publication frequency
 
-The tracker **checks four times daily**, but the underlying sources update on their own schedules.
+The tracker **checks four times daily**, but that does not mean the underlying data is published twice daily.
 
-| Metric | Typical publication frequency |
-|---|---|
-| Federal Reserve target rate | Reviewed at eight scheduled FOMC meetings annually; changes only when the Fed decides, including possible unscheduled decisions |
-| FOMC meeting calendar | Published in advance and revised as needed; policy statements after meetings, minutes usually about three weeks later |
-| Silver price | Indicative market quotes refresh during trading; frequency depends on the API provider, not an official government schedule |
-| S&P 500 | Every U.S. stock-market trading day; index updates intraday, FRED daily readings may lag |
-| 10-year Treasury yield | Each U.S. government securities business day |
-| VIX | Every U.S. options-market trading day; FRED provides daily closing observations |
-| Core PCE inflation | Monthly, in BEA's Personal Income and Outlays release |
+| Metric | How often new data is published | Important detail |
+|---|---|---|
+| Federal Reserve target rate | **After FOMC policy decisions, when the rate changes** | Normally reviewed at eight scheduled meetings per year; unscheduled decisions are possible. The FRED target-bound series is daily, but values usually stay unchanged between decisions. |
+| FOMC meeting calendar | **As needed** | The Fed publishes its meeting schedule in advance and may revise it. Decisions/statements are generally published after each scheduled meeting; minutes usually follow about three weeks later. |
+| Silver price | **Frequently during market trading** | This tracker uses an indicative spot-price API, not an official government release. Quote refresh frequency depends on the provider and market activity. |
+| S&P 500 | **Every U.S. stock-market trading day** | The index changes throughout the trading session; this tracker uses FRED's daily series, which may lag live quotes. |
+| 10-year U.S. Treasury yield | **Each U.S. government securities business day** | The U.S. Treasury publishes daily par-yield estimates; the FRED DGS10 series may appear after publication. |
+| VIX volatility index | **Every U.S. options-market trading day** | VIX updates intraday; this tracker uses FRED's daily closing series. |
+| Core PCE inflation | **Monthly** | BEA generally publishes the PCE price index in its monthly Personal Income and Outlays report. YoY and MoM changes here are calculated from that index. |
 
-**Important:** A successful scheduled check does not mean the underlying observation changed. Use the observation date to see when the data applies.
+**Note:** An unchanged value is not a failed update. Always check the **observation date** to distinguish a newly published reading from a successful check of older data.
 
 ## Weekly market summaries
 
