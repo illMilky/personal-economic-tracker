@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0.0",
+  "tracker_id": "personal-economic",
+  "tracker_name": "Personal Economic Tracker",
+  "last_checked_at": "2026-11-24T16:45:59.902213Z",
+  "last_successful_update": "2026-11-24T16:45:53.537853Z",
+  "status": "healthy",
+  "sources": [
+    {
+      "id": "fomc",
+      "name": "Federal Reserve FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fred_dfedtarl",
+      "name": "FRED DFEDTARL",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL"
+    },
+    {
+      "id": "fred_dfedtaru",
+      "name": "FRED DFEDTARU",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU"
+    },
+    {
+      "id": "silver_spot",
+      "name": "Gold API indicative silver quote",
+      "url": "https://api.gold-api.com/price/XAG"
+    },
+    {
+      "id": "fred_sp500",
+      "name": "FRED SP500",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
+    },
+    {
+      "id": "fred_dgs10",
+      "name": "FRED DGS10",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+    },
+    {
+      "id": "fred_vixcls",
+      "name": "FRED VIXCLS",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
+    },
+    {
+      "id": "fred_pcepilfe",
+      "name": "FRED PCEPILFE",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "fed_lower",
+      "label": "Fed target lower bound",
+      "value": 3.75,
+      "unit": "percent",
+      "previous_value": 3.75,
+      "delta": 0.0,
+      "observation_date": "2026-11-24",
+      "source_id": "fred_dfedtarl",
+      "status": "current"
+    },
+    {
+      "id": "fed_upper",
+      "label": "Fed target upper bound",
+      "value": 4.0,
+      "unit": "percent",
+      "previous_value": 4.0,
+      "delta": 0.0,
+      "observation_date": "2026-11-24",
+      "source_id": "fred_dfedtaru",
+      "status": "current"
+    },
+    {
+      "id": "silver",
+      "label": "Silver (XAG/USD indicative spot)",
+      "value": 40.743,
+      "unit": "USD/troy oz",
+      "previous_value": 42.060001,
+      "delta": -1.317,
+      "observation_date": "2026-11-24",
+      "source_id": "silver_spot",
+      "status": "current"
+    },
+    {
+      "id": "sp500",
+      "label": "S&P 500 index",
+      "value": 6910.39,
+      "unit": "index points",
+      "previous_value": 6910.39,
+      "delta": 0.0,
+      "observation_date": "2026-11-20",
+      "source_id": "fred_sp500",
+      "status": "current"
+    },
+    {
+      "id": "treasury10",
+      "label": "10-year Treasury yield",
+      "value": 4.92,
+      "unit": "percent",
+      "previous_value": 4.92,
+      "delta": 0.0,
+      "observation_date": "2026-11-20",
+      "source_id": "fred_dgs10",
+      "status": "current"
+    },
+    {
+      "id": "vix",
+      "label": "VIX index",
+      "value": 26.62,
+      "unit": "index points",
+      "previous_value": 35.89,
+      "delta": -9.27,
+      "observation_date": "2026-11-23",
+      "source_id": "fred_vixcls",
+      "status": "current"
+    },
+    {
+      "id": "core_pce_index",
+      "label": "Core PCE price index",
+      "value": 130.902,
+      "unit": "index",
+      "previous_value": 130.902,
+      "delta": 0.0,
+      "observation_date": "2026-09-01",
+      "source_id": "fred_pcepilfe",
+      "status": "current"
+    },
+    {
+      "id": "core_pce_yoy",
+      "label": "Core PCE inflation (YoY)",
+      "value": 3.121,
+      "unit": "percent",
+      "previous_value": 3.121,
+      "delta": 0.0,
+      "observation_date": "2026-09-01",
+      "source_id": "fred_pcepilfe",
+      "status": "current"
+    },
+    {
+      "id": "core_pce_mom",
+      "label": "Core PCE inflation (MoM)",
+      "value": 0.317,
+      "unit": "percent",
+      "previous_value": 0.317,
+      "delta": 0.0,
+      "observation_date": "2026-09-01",
+      "source_id": "fred_pcepilfe",
+      "status": "current"
+    }
+  ],
+  "changes": [
+    {
+      "id": "silver:2026-11-24T16:45:53.537853Z",
+      "title": "Silver (XAG/USD indicative spot) changed",
+      "kind": "modified",
+      "detected_at": "2026-11-24T16:45:53.537853Z",
+      "source_id": "silver_spot",
+      "record_id": "silver"
+    },
+    {
+      "id": "vix:2026-11-24T16:45:53.537853Z",
+      "title": "VIX index changed",
+      "kind": "modified",
+      "detected_at": "2026-11-24T16:45:53.537853Z",
+      "source_id": "fred_vixcls",
+      "record_id": "vix"
+    }
+  ],
+  "events": [
+    {
+      "id": "fomc:2026-12-08",
+      "title": "FOMC meeting (economic projections)",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-01-26",
+      "title": "FOMC meeting",
+      "start": "2027-01-26",
+      "end": "2027-01-27",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-03-16",
+      "title": "FOMC meeting",
+      "start": "2027-03-16",
+      "end": "2027-03-17",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-04-27",
+      "title": "FOMC meeting",
+      "start": "2027-04-27",
+      "end": "2027-04-28",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-06-08",
+      "title": "FOMC meeting",
+      "start": "2027-06-08",
+      "end": "2027-06-09",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-07-27",
+      "title": "FOMC meeting",
+      "start": "2027-07-27",
+      "end": "2027-07-28",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-09-14",
+      "title": "FOMC meeting",
+      "start": "2027-09-14",
+      "end": "2027-09-15",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-10-26",
+      "title": "FOMC meeting",
+      "start": "2027-10-26",
+      "end": "2027-10-27",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "fomc:2027-11-16",
+      "title": "FOMC meeting",
+      "start": "2027-11-16",
+      "end": "2027-11-17",
+      "category": "fomc_meeting",
+      "source_id": "fomc",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ],
+  "data": {
+    "fomc_meetings": [
+      {
+        "start": "2026-12-08",
+        "end": "2026-12-09",
+        "projections": true,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-01-26",
+        "end": "2027-01-27",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-03-16",
+        "end": "2027-03-17",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-04-27",
+        "end": "2027-04-28",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-06-08",
+        "end": "2027-06-09",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-07-27",
+        "end": "2027-07-28",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-09-14",
+        "end": "2027-09-15",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-10-26",
+        "end": "2027-10-27",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "start": "2027-11-16",
+        "end": "2027-11-17",
+        "projections": false,
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      }
+    ],
+    "fomc_calendar_error": null,
+    "last_checked_utc": "2026-11-24T16:45:53.537853+00:00",
+    "last_checked_eastern": "2026-11-24 11:45 AM EST",
+    "metrics": {
+      "fed_lower": {
+        "label": "Fed target lower bound",
+        "value": 3.75,
+        "unit": "percent",
+        "observation_date": "2026-11-24",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "fed_upper": {
+        "label": "Fed target upper bound",
+        "value": 4.0,
+        "unit": "percent",
+        "observation_date": "2026-11-24",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "silver": {
+        "label": "Silver (XAG/USD indicative spot)",
+        "value": 40.743,
+        "unit": "USD/troy oz",
+        "observation_date": "2026-11-24",
+        "source": "https://api.gold-api.com/price/XAG",
+        "status": "decreased",
+        "delta": -1.317,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "sp500": {
+        "label": "S&P 500 index",
+        "value": 6910.39,
+        "unit": "index points",
+        "observation_date": "2026-11-20",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "treasury10": {
+        "label": "10-year Treasury yield",
+        "value": 4.92,
+        "unit": "percent",
+        "observation_date": "2026-11-20",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "vix": {
+        "label": "VIX index",
+        "value": 26.62,
+        "unit": "index points",
+        "observation_date": "2026-11-23",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+        "status": "decreased",
+        "delta": -9.27,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "core_pce_index": {
+        "label": "Core PCE price index",
+        "value": 130.902,
+        "unit": "index",
+        "observation_date": "2026-09-01",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "core_pce_yoy": {
+        "label": "Core PCE inflation (YoY)",
+        "value": 3.121,
+        "unit": "percent",
+        "observation_date": "2026-09-01",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      },
+      "core_pce_mom": {
+        "label": "Core PCE inflation (MoM)",
+        "value": 0.317,
+        "unit": "percent",
+        "observation_date": "2026-09-01",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+        "stale": false
+      }
+    }
+  },
+  "errors": []
+}
