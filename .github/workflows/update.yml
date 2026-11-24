@@ -53,9 +53,29 @@ jobs:
         if: steps.schedule.outputs.run == 'true'
         with:
           python-version: '3.12'
+      - name: Prepare UTS validation and preserve prior readings
+        if: steps.schedule.outputs.run == 'true'
+        run: |
+          pip install jsonschema==4.23.0
+          if [ -f data/latest.json ]; then cp data/latest.json "$RUNNER_TEMP/economic-prior.json"; fi
       - name: Refresh economic data and README
+        id: refresh
         if: steps.schedule.outputs.run == 'true'
         run: python scripts/update.py
+      - name: Export and validate UTS data
+        if: steps.schedule.outputs.run == 'true'
+        run: |
+          python scripts/export_uts.py "$RUNNER_TEMP/economic-prior.json"
+          python scripts/validate.py integration/latest.json
+      - name: Publish failed refresh health
+        if: failure() && steps.refresh.outcome == 'failure'
+        run: |
+          python scripts/export_uts.py "$RUNNER_TEMP/economic-prior.json" --failed
+          python scripts/validate.py integration/latest.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add integration/latest.json
+          if ! git diff --cached --quiet; then git commit -m 'Record failed economic refresh'; git push; fi
       - name: Generate Sunday weekly summary
         if: steps.schedule.outputs.run == 'true'
         env:
@@ -76,7 +96,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md data/
+          git add README.md data/ integration/latest.json
           if [ -d reports ]; then git add -A reports/; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh economic tracker"
