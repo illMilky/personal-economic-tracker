@@ -1,0 +1,71 @@
+"""Export native economic observations without changing collection or reports."""
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from validate import Draft202012Validator, FormatChecker
+
+ROOT = Path(__file__).resolve().parents[1]
+TARGET = ROOT / "integration/latest.json"
+FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
+CAL = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+SERIES = {"fed_lower":"DFEDTARL","fed_upper":"DFEDTARU","sp500":"SP500","treasury10":"DGS10","vix":"VIXCLS","core_pce_index":"PCEPILFE","core_pce_yoy":"PCEPILFE","core_pce_mom":"PCEPILFE"}
+def utc(value):
+    return datetime.fromisoformat(value.replace("Z","+00:00")).astimezone(timezone.utc).isoformat().replace("+00:00","Z")
+def build(report, previous, failed=False, native_previous=None):
+    now = utc(datetime.now(timezone.utc).isoformat())
+    stamp = utc(report["last_checked_utc"])
+    sources = {"fomc":dict(id="fomc",name="Federal Reserve FOMC calendar",url=CAL)}
+    metrics, changes, errors = [], [], []
+    old = {m["id"]:m for m in previous.get("metrics",[])}
+    prior_native = (native_previous or previous.get("data",{})).get("metrics",{})
+    same = previous.get("data",{}).get("last_checked_utc") == report["last_checked_utc"]
+    for key,m in report["metrics"].items():
+        sid = "silver_spot" if key=="silver" else "fred_"+SERIES[key].lower()
+        url = m.get("source") or ("https://api.gold-api.com/price/XAG" if key=="silver" else FRED+SERIES[key])
+        sources[sid] = dict(id=sid,name="Gold API indicative silver quote" if key=="silver" else "FRED "+SERIES[key],url=url)
+        value = m.get("value")
+        stale = failed or m.get("stale",False)
+        prior = old.get(key,{}).get("previous_value") if same else prior_native.get(key,{}).get("value")
+        delta = None if stale or prior is None or value is None else round(value-prior,5)
+        metrics.append(dict(id=key,label=m["label"],value=value,unit=m["unit"],previous_value=prior,delta=delta,observation_date=m.get("observation_date"),source_id=sid,status=("missing" if value is None else "stale") if stale else "current"))
+        if stale:
+            errors.append(dict(code="source_unavailable",message="Metric refresh unsuccessful: "+key,source_id=sid,occurred_at=now))
+        elif not same and prior is not None and delta != 0:
+            revised = key!="silver" and m.get("observation_date")==prior_native.get(key,{}).get("observation_date")
+            changes.append(dict(id=key+":"+stamp,title=m["label"]+" changed",kind="revised" if revised else "modified",detected_at=stamp,source_id=sid,record_id=key))
+    calendar_failed = failed or bool(report.get("fomc_calendar_error"))
+    if calendar_failed:
+        errors.append(dict(code="calendar_unavailable",message="FOMC calendar refresh unsuccessful; retained dates may be stale.",source_id="fomc",occurred_at=now))
+    events = [dict(id="fomc:"+m["start"],title="FOMC meeting"+(" (economic projections)" if m.get("projections") else ""),start=m["start"],end=m["end"],category="fomc_meeting",source_id="fomc",url=m["source"]) for m in report["fomc_meetings"]]
+    if not calendar_failed and not same and (native_previous or previous.get("data")):
+        before = {m["start"]:m for m in (native_previous or previous["data"]).get("fomc_meetings",[])}
+        after = {m["start"]:m for m in report["fomc_meetings"]}
+        for day,m in after.items():
+            if before.get(day)!=m:
+                changes.append(dict(id="fomc:"+day+":"+stamp,title="FOMC calendar entry "+("added" if day not in before else "changed"),kind="added" if day not in before else "modified",detected_at=stamp,source_id="fomc",record_id="fomc:"+day))
+        for day,m in before.items():
+            if day not in after and m["end"]>=stamp[:10]:
+                changes.append(dict(id="fomc:"+day+":"+stamp,title="Future FOMC calendar entry removed",kind="removed",detected_at=stamp,source_id="fomc",record_id="fomc:"+day))
+    status = "failed" if failed or (calendar_failed and all(m["status"]!="current" for m in metrics)) else "degraded" if errors else "healthy"
+    last_success = stamp if status=="healthy" else previous.get("last_successful_update")
+    if last_success is None and native_previous and not native_previous.get("fomc_calendar_error") and native_previous.get("metrics") and all(not m.get("stale") for m in native_previous["metrics"].values()):
+        last_success = utc(native_previous["last_checked_utc"])
+    return dict(schema_version="1.0.0",tracker_id="personal-economic",tracker_name="Personal Economic Tracker",last_checked_at=now,last_successful_update=last_success,status=status,sources=list(sources.values()),metrics=metrics,changes=changes,events=events,data=report,errors=errors)
+def main():
+    previous = json.loads(TARGET.read_text()) if TARGET.exists() else {}
+    report = json.loads((ROOT/"data/latest.json").read_text())
+    prior_path = Path(sys.argv[1]) if len(sys.argv)>1 and sys.argv[1]!="--failed" else None
+    prior = json.loads(prior_path.read_text()) if prior_path and prior_path.exists() else None
+    failed = "--failed" in sys.argv
+    if failed and prior:
+        report = prior
+    result = build(report,previous,failed,prior)
+    schema = json.loads((ROOT/"schemas/1.0.0.json").read_text())
+    Draft202012Validator(schema,format_checker=FormatChecker()).validate(result)
+    TARGET.parent.mkdir(exist_ok=True)
+    temp = TARGET.with_suffix(".tmp")
+    temp.write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n")
+    temp.replace(TARGET)
+if __name__=="__main__":
+    main()
