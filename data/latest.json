@@ -56,8 +56,8 @@
     }
   ],
   "fomc_calendar_error": null,
-  "last_checked_utc": "2026-11-24T16:45:53.537853+00:00",
-  "last_checked_eastern": "2026-11-24 11:45 AM EST",
+  "last_checked_utc": "2026-11-24T23:36:58.495143+00:00",
+  "last_checked_eastern": "2026-11-24 06:36 PM EST",
   "metrics": {
     "fed_lower": {
       "label": "Fed target lower bound",
@@ -67,7 +67,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "fed_upper": {
@@ -78,40 +78,40 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "silver": {
       "label": "Silver (XAG/USD indicative spot)",
-      "value": 40.743,
+      "value": 40.838001,
       "unit": "USD/troy oz",
       "observation_date": "2026-11-24",
       "source": "https://api.gold-api.com/price/XAG",
-      "status": "decreased",
-      "delta": -1.317,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "status": "increased",
+      "delta": 0.095,
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "sp500": {
       "label": "S&P 500 index",
-      "value": 6910.39,
+      "value": 7237.17,
       "unit": "index points",
-      "observation_date": "2026-11-20",
+      "observation_date": "2026-11-23",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "status": "increased",
+      "delta": 326.78,
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "treasury10": {
       "label": "10-year Treasury yield",
       "value": 4.92,
       "unit": "percent",
-      "observation_date": "2026-11-20",
+      "observation_date": "2026-11-23",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "vix": {
@@ -120,9 +120,9 @@
       "unit": "index points",
       "observation_date": "2026-11-23",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "status": "decreased",
-      "delta": -9.27,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "core_pce_index": {
@@ -133,7 +133,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "core_pce_yoy": {
@@ -144,7 +144,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     },
     "core_pce_mom": {
@@ -155,7 +155,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T16:45:53.537853+00:00",
+      "retrieved_at": "2026-11-24T23:36:58.495143+00:00",
       "stale": false
     }
   }
