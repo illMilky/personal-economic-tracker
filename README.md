@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 2026-11-24 01:56 AM EST  
+**Last checked:** 2026-11-24 09:42 AM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -8,8 +8,8 @@
 
 | Metric | Latest value | Change since last successful check | Observation date |
 |---|---:|---|---|
-| [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-23 |
-| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 42.22 | ↓ Decreased (-0.25) | 2026-11-24 |
+| [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 3.75%–4.00% | — No change | 2026-11-24 |
+| [Silver (USD/troy oz)](https://api.gold-api.com/price/XAG) | 42.06 | ↓ Decreased (-0.16) | 2026-11-24 |
 | [S&P 500](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 6,910.39 | — No change | 2026-11-20 |
 | [10-year Treasury yield (%)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 4.92 | — No change | 2026-11-20 |
 | [VIX](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 35.89 | — No change | 2026-11-20 |
@@ -26,7 +26,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 3.75%–4.00% (as of 2026-11-23). **Change:** — No change.
+**Latest target rate:** 3.75%–4.00% (as of 2026-11-24). **Change:** — No change.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
