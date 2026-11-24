@@ -56,8 +56,8 @@
     }
   ],
   "fomc_calendar_error": null,
-  "last_checked_utc": "2026-11-24T01:49:55.855531+00:00",
-  "last_checked_eastern": "2026-11-23 08:49 PM EST",
+  "last_checked_utc": "2026-11-24T03:13:14.825644+00:00",
+  "last_checked_eastern": "2026-11-23 10:13 PM EST",
   "metrics": {
     "fed_lower": {
       "label": "Fed target lower bound",
@@ -67,7 +67,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "fed_upper": {
@@ -78,18 +78,18 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "silver": {
       "label": "Silver (XAG/USD indicative spot)",
-      "value": 43.313,
+      "value": 42.647999,
       "unit": "USD/troy oz",
       "observation_date": "2026-11-24",
       "source": "https://api.gold-api.com/price/XAG",
-      "status": "increased",
-      "delta": 0.098,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "status": "decreased",
+      "delta": -0.665,
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "sp500": {
@@ -100,7 +100,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "treasury10": {
@@ -109,9 +109,9 @@
       "unit": "percent",
       "observation_date": "2026-11-20",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "status": "decreased",
-      "delta": -0.12,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "vix": {
@@ -122,7 +122,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "core_pce_index": {
@@ -133,7 +133,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "core_pce_yoy": {
@@ -144,7 +144,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     },
     "core_pce_mom": {
@@ -155,7 +155,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-11-24T01:49:55.855531+00:00",
+      "retrieved_at": "2026-11-24T03:13:14.825644+00:00",
       "stale": false
     }
   }
