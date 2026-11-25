@@ -348,5 +348,7 @@ The report compares saved observations from the preceding seven days and include
 
 *Personal information dashboard, not investment advice.*
 """
+# Display dates as M/D only; retain ISO dates in machine-readable records.
+report=re.sub(r"(?<![\w/])20\d{2}-(\d{2})-(\d{2})(?![\w/])",lambda m:f"{int(m[1])}/{int(m[2])}",report)
 (ROOT/"README.md").write_text(report)
 print("Updated",len(metrics),"series;",sum(not x.get("stale") for x in metrics.values()),"successful")
