@@ -1,106 +1,107 @@
 # Personal Economic Tracker
 
-**Last checked:** 11/24 07:47 PM EST  
+**Last checked:** 11/24 08:19 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 3.75%–4.00%** — FOMC policy target.  
-  Observation: 11/24
+  Observation: 11/24 · — No change
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 3.88%** — Actual overnight unsecured federal funds rate.  
-  Observation: 11/23 · new
+  Observation: 11/23 · — No change
 - **[Federal funds target midpoint](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 3.875%** — Center of the target range.  
-  Observation: 11/24 · new
+  Observation: 11/24 · — No change
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.23%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
-  Observation: 9/1 · new
+  Observation: 9/1 · — No change
 
 ## 02 — Inflation & Price Stability
 
 - **[Fed inflation objective](https://www.federalreserve.gov/monetarypolicy.htm): 2%** — Longer-run headline PCE inflation objective.
 - **[Headline PCE YoY](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 3.65%** — Annual overall consumer price growth.  
-  Observation: 9/1 · new
+  Observation: 9/1 · — No change
 - **[Headline PCE MoM](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 0.49%** — Monthly overall consumer price growth.  
-  Observation: 9/1 · new
+  Observation: 9/1 · — No change
 - **[Core PCE inflation (YoY)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.12%** — Annual inflation excluding food and energy.  
-  Observation: 9/1 · unchanged
+  Observation: 9/1 · — No change
 - **[Core PCE inflation (MoM)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 0.32%** — Monthly inflation excluding food and energy.  
-  Observation: 9/1 · unchanged
+  Observation: 9/1 · — No change
 - **[Headline PCE minus 2% objective](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 1.65 pp** — Headline PCE minus the 2% objective.  
-  Observation: 9/1 · new
+  Observation: 9/1 · — No change
 - **[Core PCE 3-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.90%** — Three-month inflation compounded annually.  
-  Observation: 9/1 · new
+  Observation: 9/1 · — No change
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.92%** — Six-month inflation compounded annually.  
-  Observation: 9/1 · new
+  Observation: 9/1 · — No change
 - **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.11%** — Market inflation compensation over five years.  
-  Observation: 11/24 · new
+  Observation: 11/24 · — No change
 
 ## 03 — Labor Market & Employment
 
 - **[Unemployment rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE): 4.10%** — Share of labor force unemployed.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 - **[Nonfarm payrolls](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): 159,293 thousand jobs** — Total nonfarm employment.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 - **[Monthly payroll change](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): 165,000 jobs** — Net jobs added or lost in a month.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 - **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 203,000 claims** — New unemployment insurance claims.  
-  Observation: 11/14 · new
+  Observation: 11/14 · — No change
 - **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,763,000 claims** — Ongoing unemployment insurance claims.  
-  Observation: 11/7 · new
+  Observation: 11/7 · — No change
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): 0.00 pp** — Historical recession signal triggered at 0.50 pp.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,523 thousand jobs** — Unfilled job positions.  
-  Observation: 9/1 · new
+  Observation: 9/1 · — No change
 - **[Employment Cost Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV): 178.57 index** — Employer compensation cost index.  
-  Observation: 7/1 · new
+  Observation: 7/1 · — No change
 
 ## 04 — Economic Growth & Activity
 
 - **[Real GDP growth (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA): 3.40%** — Official annualized quarterly real GDP growth.  
-  Observation: 7/1 · new
+  Observation: 7/1 · — No change
 - **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 3.21%** — Model estimate of quarterly GDP growth.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 - **[Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1): 24,611.08 billions chained dollars** — Inflation-adjusted output.  
-  Observation: 7/1 · new
+  Observation: 7/1 · — No change
 - **[Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS): 748,220 million USD** — Nominal retail and food services sales.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 - **[Industrial production](https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO): 102.24 index** — Manufacturing mining and utility output index.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 - **[Housing starts (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST): 1,309 thousand units** — Annualized new residential construction starts.  
-  Observation: 10/1 · new
+  Observation: 10/1 · — No change
 
 ## 05 — Financial Conditions & Economic Stress
 
 - **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.37%** — Short-term government yield.  
-  Observation: 11/23 · new
+  Observation: 11/23 · — No change
 - **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.63%** — Yield sensitive to expected policy rates.  
-  Observation: 11/23 · new
+  Observation: 11/23 · — No change
 - **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 4.92%** — Long-term government yield.  
-  Observation: 11/23 · unchanged
+  Observation: 11/23 · — No change
 - **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.28 pp** — Yield curve slope; negative means inversion.  
-  Observation: 11/24 · new
+  Observation: 11/24 · — No change
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.55 pp** — Yield curve slope; negative means inversion.  
-  Observation: 11/24 · new
+  Observation: 11/24 · — No change
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.92%** — Overnight Treasury-secured funding rate.  
-  Observation: 11/23 · new
+  Observation: 11/23 · — No change
 - **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.63 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 11/23 · new
+  Observation: 11/23 · — No change
 - **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 26.62 index points** — Expected 30-day equity volatility.  
-  Observation: 11/23 · unchanged
+  Observation: 11/23 · — No change
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.478 index** — Positive means tighter-than-average financial conditions.  
-  Observation: 11/13 · new
+  Observation: 11/13 · — No change
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.866 index** — Positive means above-average financial stress.  
-  Observation: 11/13 · new
+  Observation: 11/13 · — No change
 
 ## 06 — Financial Markets & Commodities
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,237.17 index points** — Large-cap US equity index.  
-  Observation: 11/23 · unchanged
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 40.70 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 11/25 · decreased (-0.14)
+  Observation: 11/23 · — No change
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 40.47 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 11/25 · ↓ Decreased (-0.233)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 89.53 USD/barrel** — Cushing WTI crude oil spot price.  
-  Observation: 11/17 · new
+  Observation: 11/17 · — No change
+
 
 ## Upcoming FOMC meetings
 
