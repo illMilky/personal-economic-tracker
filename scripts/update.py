@@ -21,12 +21,19 @@ def fetch(url):
     with urllib.request.urlopen(req,timeout=25) as response:
         return response.read().decode("utf-8-sig")
 
-def fred(series):
+from functools import lru_cache
+
+@lru_cache(maxsize=None)
+def fred_rows(series):
     url="https://fred.stlouisfed.org/graph/fredgraph.csv?id="+series
     rows=list(csv.DictReader(io.StringIO(fetch(url))))
     valid=[(r.get("observation_date") or r.get("DATE"),r.get(series)) for r in rows]
     valid=[(d,float(v)) for d,v in valid if d and v not in (None,"",".")]
     if not valid: raise ValueError("No numeric FRED observations")
+    return valid,url
+
+def fred(series):
+    valid,url=fred_rows(series)
     return valid[-1][1],valid[-1][0],url
 
 def silver_spot():
@@ -56,6 +63,34 @@ SOURCES=[
     ("vix","VIX index","index points",lambda:fred("VIXCLS")),
     ("core_pce_index","Core PCE price index","index",lambda:fred("PCEPILFE")),
 ]
+SOURCES += [
+    ("effr","Effective Federal Funds Rate","percent",lambda:fred("EFFR")),
+    ("headline_pce_index","Headline PCE price index","index",lambda:fred("PCEPI")),
+    ("breakeven5","5-year breakeven inflation","percent",lambda:fred("T5YIE")),
+    ("unemployment","Unemployment rate","percent",lambda:fred("UNRATE")),
+    ("payrolls","Nonfarm payrolls","thousand jobs",lambda:fred("PAYEMS")),
+    ("initial_claims","Initial jobless claims","claims",lambda:fred("ICSA")),
+    ("continuing_claims","Continuing jobless claims","claims",lambda:fred("CCSA")),
+    ("sahm","Sahm Rule","percentage points",lambda:fred("SAHMREALTIME")),
+    ("jolts","JOLTS job openings","thousand jobs",lambda:fred("JTSJOL")),
+    ("eci","Employment Cost Index","index",lambda:fred("ECIALLCIV")),
+    ("gdp_growth","Real GDP growth (annualized)","percent",lambda:fred("A191RL1Q225SBEA")),
+    ("gdpnow","GDPNow estimate","percent",lambda:fred("GDPNOW")),
+    ("real_gdp","Real GDP","billions chained dollars",lambda:fred("GDPC1")),
+    ("potential_gdp","Potential real GDP","billions chained dollars",lambda:fred("GDPPOT")),
+    ("retail_sales","Retail sales","million USD",lambda:fred("RSAFS")),
+    ("industrial_production","Industrial production","index",lambda:fred("INDPRO")),
+    ("housing_starts","Housing starts (annualized)","thousand units",lambda:fred("HOUST")),
+    ("treasury3m","3-month Treasury yield","percent",lambda:fred("DGS3MO")),
+    ("treasury2","2-year Treasury yield","percent",lambda:fred("DGS2")),
+    ("spread10_2","10-year minus 2-year spread","percentage points",lambda:fred("T10Y2Y")),
+    ("spread10_3m","10-year minus 3-month spread","percentage points",lambda:fred("T10Y3M")),
+    ("sofr","SOFR","percent",lambda:fred("SOFR")),
+    ("credit_spread","High-yield option-adjusted spread","percentage points",lambda:fred("BAMLH0A0HYM2")),
+    ("nfci","National Financial Conditions Index","index",lambda:fred("NFCI")),
+    ("stlfsi","St. Louis Fed Financial Stress Index","index",lambda:fred("STLFSI4")),
+    ("wti","WTI crude oil spot","USD/barrel",lambda:fred("DCOILWTICO")),
+]
 previous=json.loads(LATEST.read_text()) if LATEST.exists() else {}
 old=previous.get("metrics",{})
 metrics={}
@@ -79,8 +114,7 @@ for key,label,unit,loader in SOURCES:
 # Compute Core PCE YoY and MoM from the actual monthly index observations.
 try:
     url="https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE"
-    rows=list(csv.DictReader(io.StringIO(fetch(url))))
-    vals=[(r.get("observation_date") or r.get("DATE"),float(r["PCEPILFE"])) for r in rows if r.get("PCEPILFE") not in (None,"",".")]
+    vals,url=fred_rows("PCEPILFE")
     if len(vals)<13: raise ValueError("Insufficient history")
     pce_date,latest=vals[-1]
     for key,label,base in [("core_pce_yoy","Core PCE inflation (YoY)",vals[-13][1]),("core_pce_mom","Core PCE inflation (MoM)",vals[-2][1])]:
@@ -92,6 +126,65 @@ try:
 except Exception as exc:
     for key,label in [("core_pce_yoy","Core PCE inflation (YoY)"),("core_pce_mom","Core PCE inflation (MoM)")]:
         metrics[key]={**old.get(key,{"label":label,"value":None,"unit":"percent","observation_date":None}),"status":"source error","stale":True,"delta":None,"error":str(exc)[:160]}
+
+
+# Expanded calculations. Preserve prior verified values on independent failures.
+def derived(key,label,unit,loader):
+    try:
+        value,obs,source=loader()
+        prior=old.get(key,{})
+        delta=round(value-prior["value"],6) if isinstance(prior.get("value"),(int,float)) else None
+        metrics[key]={"label":label,"unit":unit,"value":value,"observation_date":obs,"source":source,"delta":delta,"status":"new" if delta is None else "unchanged" if delta==0 else "increased" if delta>0 else "decreased","retrieved_at":NOW.isoformat(),"stale":False}
+    except Exception as exc:
+        metrics[key]={**old.get(key,{"label":label,"unit":unit,"value":None,"observation_date":None}),"status":"source error","stale":True,"delta":None,"error":str(exc)[:160]}
+
+def inflation(series,months,power=1):
+    vals,url=fred_rows(series)
+    d,v=vals[-1]
+    y,m=map(int,d[:7].split("-"))
+    n=y*12+m-1-months
+    base_date=f"{n//12:04d}-{n%12+1:02d}"
+    base=next(v for day,v in vals if day.startswith(base_date))
+    return ((v/base)**power-1)*100,d,url
+
+def current(key):
+    m=metrics[key]
+    if m.get("stale") or m.get("value") is None: raise ValueError("Input unavailable: "+key)
+    return m["value"],m["observation_date"],m["source"]
+
+def midpoint():
+    a,d,u=current("fed_lower")
+    b,e,w=current("fed_upper")
+    if d!=e: raise ValueError("Target bounds have different dates")
+    return (a+b)/2,d,u
+
+def difference(a,b):
+    x,d,u=current(a)
+    y,e,w=current(b)
+    return x-y,min(d,e),u
+
+def payroll_growth():
+    vals,url=fred_rows("PAYEMS")
+    return round((vals[-1][1]-vals[-2][1])*1000),vals[-1][0],url
+
+def output_gap():
+    a,url=fred_rows("GDPC1")
+    b,_=fred_rows("GDPPOT")
+    common=sorted(set(dict(a)) & set(dict(b)))
+    d=common[-1]
+    return (dict(a)[d]/dict(b)[d]-1)*100,d,url
+
+for key,label,series,months,power in [
+    ("headline_pce_yoy","Headline PCE YoY","PCEPI",12,1),
+    ("headline_pce_mom","Headline PCE MoM","PCEPI",1,1),
+    ("core_pce_3m","Core PCE 3-month annualized","PCEPILFE",3,4),
+    ("core_pce_6m","Core PCE 6-month annualized","PCEPILFE",6,2)]:
+    derived(key,label,"percent",lambda s=series,m=months,p=power:inflation(s,m,p))
+derived("fed_midpoint","Federal funds target midpoint","percent",midpoint)
+derived("inflation_gap","Headline PCE minus 2% objective","percentage points",lambda:(current("headline_pce_yoy")[0]-2,current("headline_pce_yoy")[1],current("headline_pce_yoy")[2]))
+derived("real_policy_rate","Backward-looking real policy rate proxy","percent",lambda:difference("fed_midpoint","headline_pce_yoy"))
+derived("payroll_growth","Monthly payroll change","jobs",payroll_growth)
+# Output gap deliberately deferred until compatible chained-dollar bases are verified.
 
 class CalendarText(HTMLParser):
     def __init__(self):
