@@ -10,6 +10,8 @@ TARGET = ROOT / "integration/latest.json"
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
 CAL = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
 SERIES = {"fed_lower":"DFEDTARL","fed_upper":"DFEDTARU","sp500":"SP500","treasury10":"DGS10","vix":"VIXCLS","core_pce_index":"PCEPILFE","core_pce_yoy":"PCEPILFE","core_pce_mom":"PCEPILFE"}
+SERIES.update({"effr":"EFFR","headline_pce_index":"PCEPI","breakeven5":"T5YIE","unemployment":"UNRATE","payrolls":"PAYEMS","initial_claims":"ICSA","continuing_claims":"CCSA","sahm":"SAHMREALTIME","jolts":"JTSJOL","eci":"ECIALLCIV","gdp_growth":"A191RL1Q225SBEA","gdpnow":"GDPNOW","real_gdp":"GDPC1","potential_gdp":"GDPPOT","retail_sales":"RSAFS","industrial_production":"INDPRO","housing_starts":"HOUST","treasury3m":"DGS3MO","treasury2":"DGS2","spread10_2":"T10Y2Y","spread10_3m":"T10Y3M","sofr":"SOFR","credit_spread":"BAMLH0A0HYM2","nfci":"NFCI","stlfsi":"STLFSI4","wti":"DCOILWTICO","headline_pce_yoy":"PCEPI","headline_pce_mom":"PCEPI","core_pce_3m":"PCEPILFE","core_pce_6m":"PCEPILFE","fed_midpoint":"DFEDTARU","inflation_gap":"PCEPI","real_policy_rate":"DFEDTARU","payroll_growth":"PAYEMS"})
+DERIVED = {"fed_midpoint": ("Federal funds target midpoint (derived)", FRED+"DFEDTARL,DFEDTARU"), "real_policy_rate": ("Real policy rate proxy (derived)", FRED+"DFEDTARL,DFEDTARU,PCEPI"), "inflation_gap": ("Headline PCE minus policy objective (derived)", FRED+"PCEPI")}
 def utc(value):
     return datetime.fromisoformat(value.replace("Z","+00:00")).astimezone(timezone.utc).isoformat().replace("+00:00","Z")
 def build(report, previous, failed=False, native_previous=None):
@@ -24,6 +26,10 @@ def build(report, previous, failed=False, native_previous=None):
         sid = "silver_spot" if key=="silver" else "fred_"+SERIES[key].lower()
         url = m.get("source") or ("https://api.gold-api.com/price/XAG" if key=="silver" else FRED+SERIES[key])
         sources[sid] = dict(id=sid,name="Gold API indicative silver quote" if key=="silver" else "FRED "+SERIES[key],url=url)
+        if key in DERIVED:
+            name, url = DERIVED[key]
+            sid = "derived_"+key
+            sources[sid] = dict(id=sid,name=name,url=url)
         value = m.get("value")
         stale = failed or m.get("stale",False)
         prior = old.get(key,{}).get("previous_value") if same else prior_native.get(key,{}).get("value")
