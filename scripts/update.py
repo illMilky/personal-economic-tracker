@@ -258,26 +258,38 @@ def line(label,key,digits=2):
 fed=f"{fmt('fed_lower')}%–{fmt('fed_upper')}%" if metrics["fed_lower"].get("value") is not None and metrics["fed_upper"].get("value") is not None else "Unavailable"
 fed_status="— No change" if metrics["fed_lower"]["status"]=="unchanged" and metrics["fed_upper"]["status"]=="unchanged" else f"Lower: {change('fed_lower')}; Upper: {change('fed_upper')}"
 fed_date=metrics["fed_upper"].get("observation_date") or "—"
-meeting_rows="\\n".join(f"| {m['start']} to {m['end']} | {'Yes' if m['projections'] else 'No / not indicated'} | [Official calendar]({CALENDAR_URL}) |" for m in meetings)
+meeting_rows="\n".join(f"| {m['start']} to {m['end']} | {'Yes' if m['projections'] else 'No / not indicated'} | [Official calendar]({CALENDAR_URL}) |" for m in meetings)
 if not meeting_rows: meeting_rows="| Unavailable | — | [Official calendar]("+CALENDAR_URL+") |"
 calendar_warning="**Calendar refresh failed; dates may be stale.**" if calendar_error else "Dates checked against the official Federal Reserve calendar."
+GROUPS=[["01 — Monetary Policy",[["effr","Actual overnight unsecured federal funds rate."],["fed_midpoint","Center of the target range."],["real_policy_rate","Target midpoint minus historical headline PCE inflation (backward-looking proxy)."]]],["02 — Inflation & Price Stability",[["headline_pce_yoy","Annual overall consumer price growth."],["headline_pce_mom","Monthly overall consumer price growth."],["core_pce_yoy","Annual inflation excluding food and energy."],["core_pce_mom","Monthly inflation excluding food and energy."],["inflation_gap","Headline PCE minus the 2% objective."],["core_pce_3m","Three-month inflation compounded annually."],["core_pce_6m","Six-month inflation compounded annually."],["breakeven5","Market inflation compensation over five years."]]],["03 — Labor Market & Employment",[["unemployment","Share of labor force unemployed."],["payrolls","Total nonfarm employment."],["payroll_growth","Net jobs added or lost in a month."],["initial_claims","New unemployment insurance claims."],["continuing_claims","Ongoing unemployment insurance claims."],["sahm","Historical recession signal triggered at 0.50 pp."],["jolts","Unfilled job positions."],["eci","Employer compensation cost index."]]],["04 — Economic Growth & Activity",[["gdp_growth","Official annualized quarterly real GDP growth."],["gdpnow","Model estimate of quarterly GDP growth."],["real_gdp","Inflation-adjusted output."],["retail_sales","Nominal retail and food services sales."],["industrial_production","Manufacturing mining and utility output index."],["housing_starts","Annualized new residential construction starts."]]],["05 — Financial Conditions & Economic Stress",[["treasury3m","Short-term government yield."],["treasury2","Yield sensitive to expected policy rates."],["treasury10","Long-term government yield."],["spread10_2","Yield curve slope; negative means inversion."],["spread10_3m","Yield curve slope; negative means inversion."],["sofr","Overnight Treasury-secured funding rate."],["credit_spread","Extra yield on below-investment-grade corporate bonds."],["vix","Expected 30-day equity volatility."],["nfci","Positive means tighter-than-average financial conditions."],["stlfsi","Positive means above-average financial stress."]]],["06 — Financial Markets & Commodities",[["sp500","Large-cap US equity index."],["silver","Indicative silver spot quote."],["wti","Cushing WTI crude oil spot price."]]]]
+def render_sections():
+    out=[]
+    for heading, entries in GROUPS:
+        out.extend(["## "+heading,""])
+        if heading.startswith("01"):
+            out.append(f"- **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): {fed}** — FOMC policy target.  \n  Observation: {fed_date} · {fed_status}")
+            out.append("- **[FOMC meeting schedule]("+CALENDAR_URL+")** — Upcoming policy decision meetings; see calendar below.")
+        if heading.startswith("02"):
+            out.append("- **[Fed inflation objective](https://www.federalreserve.gov/monetarypolicy.htm): 2%** — Longer-run headline PCE inflation objective.")
+        for key,desc in entries:
+            m=metrics[key]
+            unit=m.get("unit","")
+            suffix="%" if unit=="percent" else " pp" if unit=="percentage points" else " "+unit
+            digits=0 if unit in ("jobs","claims","thousand jobs","million USD","thousand units") else 3 if key in ("nfci","stlfsi","fed_midpoint") else 2
+            value=m.get("value")
+            reading="Unavailable" if value is None else f"{value:,.{digits}f}"+suffix
+            label=m["label"]
+            name=f"[{label}]({m['source']})" if m.get("source") else label
+            out.append(f"- **{name}: {reading}** — {desc}  \n  Observation: {m.get('observation_date') or '—'} · {change(key)}")
+        out.append("")
+    return "\n".join(out)
 report=f"""# Personal Economic Tracker
 
 **Last checked:** {payload['last_checked_eastern']}  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
-## Latest readings
-
-| Metric | Latest value | Change since last successful check | Observation date |
-|---|---:|---|---|
-| [Federal Reserve target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | {fed} | {fed_status} | {fed_date} |
-{line('Silver (USD/troy oz)','silver')}
-{line('S&P 500','sp500')}
-{line('10-year Treasury yield (%)','treasury10')}
-{line('VIX','vix')}
-{line('Core PCE inflation YoY (%)','core_pce_yoy')}
-{line('Core PCE inflation MoM (%)','core_pce_mom')}
+{render_sections()}
 
 ## Upcoming FOMC meetings
 
@@ -323,7 +335,6 @@ The tracker **checks four times daily**, but that does not mean the underlying d
 
 ## Weekly market summaries
 
-- [Friday Market Recap](reports/friday.md) — generated Fridays at **7:00 PM Eastern**.
 - [Sunday Weekly Review](reports/sunday.md) — generated Sundays at **7:00 PM Eastern**.
 
 The report compares saved observations from the preceding seven days and includes upcoming FOMC meetings. The link will become available after the first scheduled run. Market data may not change over the weekend.
