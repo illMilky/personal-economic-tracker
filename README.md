@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 11/25 06:15 PM EST  
+**Last checked:** 11/25 07:53 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -34,7 +34,7 @@
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.98%** — Six-month inflation compounded annually.  
   Observation: 10/1 · — No change
 - **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.13%** — Market inflation compensation over five years.  
-  Observation: 11/25 · ↑ Increased (+0.02)
+  Observation: 11/25 · — No change
 
 ## 03 — Labor Market & Employment
 
@@ -73,15 +73,15 @@
 ## 05 — Financial Conditions & Economic Stress
 
 - **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.36%** — Short-term government yield.  
-  Observation: 11/24 · ↓ Decreased (-0.01)
+  Observation: 11/24 · — No change
 - **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.63%** — Yield sensitive to expected policy rates.  
   Observation: 11/24 · — No change
 - **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 4.91%** — Long-term government yield.  
-  Observation: 11/24 · ↓ Decreased (-0.01)
+  Observation: 11/24 · — No change
 - **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.24 pp** — Yield curve slope; negative means inversion.  
-  Observation: 11/25 · ↓ Decreased (-0.04)
+  Observation: 11/25 · — No change
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.51 pp** — Yield curve slope; negative means inversion.  
-  Observation: 11/25 · ↓ Decreased (-0.04)
+  Observation: 11/25 · — No change
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.94%** — Overnight Treasury-secured funding rate.  
   Observation: 11/24 · — No change
 - **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.72 pp** — Extra yield on below-investment-grade corporate bonds.  
@@ -91,16 +91,16 @@
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.444 index** — Positive means tighter-than-average financial conditions.  
   Observation: 11/20 · — No change
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.070 index** — Positive means above-average financial stress.  
-  Observation: 11/20 · ↑ Increased (+0.7958)
+  Observation: 11/20 · — No change
 
 ## 06 — Financial Markets & Commodities
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,201.09 index points** — Large-cap US equity index.  
   Observation: 11/24 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 40.88 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 11/25 · ↑ Increased (+2.065)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 41.26 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 11/26 · ↑ Increased (+0.375)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 82.24 USD/barrel** — Cushing WTI crude oil spot price.  
-  Observation: 11/24 · ↓ Decreased (-7.29)
+  Observation: 11/24 · — No change
 
 
 ## Upcoming FOMC meetings
