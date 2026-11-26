@@ -1,18 +1,18 @@
 # Personal Economic Tracker
 
-**Last checked:** 11/25 11:59 PM EST  
+**Last checked:** 11/26 06:13 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 3.75%–4.00%** — FOMC policy target.  
-  Observation: 11/25 · — No change
+  Observation: 11/26 · — No change
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 3.88%** — Actual overnight unsecured federal funds rate.  
   Observation: 11/24 · — No change
 - **[Federal funds target midpoint](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 3.875%** — Center of the target range.  
-  Observation: 11/25 · — No change
+  Observation: 11/26 · — No change
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 10/1 · — No change
 
@@ -97,8 +97,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,201.09 index points** — Large-cap US equity index.  
   Observation: 11/24 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 41.62 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 11/26 · ↑ Increased (+0.252)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 41.20 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 11/26 · ↓ Decreased (-0.422)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 82.24 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 11/24 · — No change
 
@@ -121,7 +121,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 3.75%–4.00% (as of 11/25). **Change:** — No change.
+**Latest target rate:** 3.75%–4.00% (as of 11/26). **Change:** — No change.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
