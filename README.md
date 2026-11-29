@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 11/28 05:43 PM EST  
+**Last checked:** 11/28 08:56 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -98,7 +98,7 @@
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,182.78 index points** — Large-cap US equity index.  
   Observation: 11/25 · — No change
 - **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 43.23 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 11/28 · — No change
+  Observation: 11/29 · — No change
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 82.24 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 11/24 · — No change
 
