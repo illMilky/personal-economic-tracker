@@ -1,6 +1,6 @@
 # Sunday Weekly Review
 
-**Generated:** November 29, 2026 at 09:35 PM EST  
+**Generated:** November 29, 2026 at 11:12 PM EST  
 **Window:** trailing 7 days of successfully retrieved tracker readings  
 **Note:** The first value is the earliest saved check within the window, not necessarily the prior Friday's official close. Market holidays and release delays affect coverage.
 
@@ -10,10 +10,10 @@
 |---|---:|---:|---|---|
 | Fed target lower bound (%) | 3.750 | 3.750 | No change | 2026-11-29 |
 | Fed target upper bound (%) | 4.000 | 4.000 | No change | 2026-11-29 |
-| Silver (USD/troy oz) | 41.503 | 44.105 | +2.602 units | 2026-11-30 |
-| S&P 500 | 7,175.830 | 7,182.780 | +6.950 units | 2026-11-25 |
+| Silver (USD/troy oz) | 43.215 | 44.605 | +1.390 units | 2026-11-30 |
+| S&P 500 | 6,910.390 | 7,182.780 | +272.390 units | 2026-11-25 |
 | 10-year Treasury yield (%) | 5.040 | 4.850 | -0.190 pp | 2026-11-25 |
-| VIX | 28.440 | 26.800 | -1.640 units | 2026-11-26 |
+| VIX | 35.890 | 26.800 | -9.090 units | 2026-11-26 |
 | Core PCE YoY (%) | 3.121 | 3.261 | +0.140 pp | 2026-10-01 |
 | Core PCE MoM (%) | 0.317 | 0.293 | -0.024 pp | 2026-10-01 |
 
