@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "personal-economic",
   "tracker_name": "Personal Economic Tracker",
-  "last_checked_at": "2026-12-01T04:55:05.795085Z",
-  "last_successful_update": "2026-12-01T04:54:58.064949Z",
+  "last_checked_at": "2026-12-01T07:36:02.606746Z",
+  "last_successful_update": "2026-12-01T07:35:58.214735Z",
   "status": "healthy",
   "sources": [
     {
@@ -218,10 +218,10 @@
     {
       "id": "silver",
       "label": "Silver (XAG/USD indicative spot)",
-      "value": 43.785,
+      "value": 43.744999,
       "unit": "USD/troy oz",
-      "previous_value": 44.395,
-      "delta": -0.61,
+      "previous_value": 43.785,
+      "delta": -0.04,
       "observation_date": "2026-12-01",
       "source_id": "silver_spot",
       "status": "current"
@@ -231,8 +231,8 @@
       "label": "S&P 500 index",
       "value": 7344.73,
       "unit": "index points",
-      "previous_value": 7182.78,
-      "delta": 161.95,
+      "previous_value": 7344.73,
+      "delta": 0.0,
       "observation_date": "2026-11-30",
       "source_id": "fred_sp500",
       "status": "current"
@@ -242,8 +242,8 @@
       "label": "10-year Treasury yield",
       "value": 4.94,
       "unit": "percent",
-      "previous_value": 4.85,
-      "delta": 0.09,
+      "previous_value": 4.94,
+      "delta": 0.0,
       "observation_date": "2026-11-27",
       "source_id": "fred_dgs10",
       "status": "current"
@@ -253,8 +253,8 @@
       "label": "VIX index",
       "value": 23.81,
       "unit": "index points",
-      "previous_value": 26.8,
-      "delta": -2.99,
+      "previous_value": 23.81,
+      "delta": 0.0,
       "observation_date": "2026-11-27",
       "source_id": "fred_vixcls",
       "status": "current"
@@ -297,8 +297,8 @@
       "label": "5-year breakeven inflation",
       "value": 2.17,
       "unit": "percent",
-      "previous_value": 2.16,
-      "delta": 0.01,
+      "previous_value": 2.17,
+      "delta": 0.0,
       "observation_date": "2026-11-30",
       "source_id": "fred_t5yie",
       "status": "current"
@@ -462,8 +462,8 @@
       "label": "3-month Treasury yield",
       "value": 4.35,
       "unit": "percent",
-      "previous_value": 4.34,
-      "delta": 0.01,
+      "previous_value": 4.35,
+      "delta": 0.0,
       "observation_date": "2026-11-27",
       "source_id": "fred_dgs3mo",
       "status": "current"
@@ -473,8 +473,8 @@
       "label": "2-year Treasury yield",
       "value": 4.69,
       "unit": "percent",
-      "previous_value": 4.61,
-      "delta": 0.08,
+      "previous_value": 4.69,
+      "delta": 0.0,
       "observation_date": "2026-11-27",
       "source_id": "fred_dgs2",
       "status": "current"
@@ -484,8 +484,8 @@
       "label": "10-year minus 2-year spread",
       "value": 0.19,
       "unit": "percentage points",
-      "previous_value": 0.25,
-      "delta": -0.06,
+      "previous_value": 0.19,
+      "delta": 0.0,
       "observation_date": "2026-11-30",
       "source_id": "fred_t10y2y",
       "status": "current"
@@ -495,8 +495,8 @@
       "label": "10-year minus 3-month spread",
       "value": 0.61,
       "unit": "percentage points",
-      "previous_value": 0.59,
-      "delta": 0.02,
+      "previous_value": 0.61,
+      "delta": 0.0,
       "observation_date": "2026-11-30",
       "source_id": "fred_t10y3m",
       "status": "current"
@@ -506,8 +506,8 @@
       "label": "SOFR",
       "value": 3.98,
       "unit": "percent",
-      "previous_value": 3.95,
-      "delta": 0.03,
+      "previous_value": 3.98,
+      "delta": 0.0,
       "observation_date": "2026-11-27",
       "source_id": "fred_sofr",
       "status": "current"
@@ -517,8 +517,8 @@
       "label": "High-yield option-adjusted spread",
       "value": 3.68,
       "unit": "percentage points",
-      "previous_value": 3.77,
-      "delta": -0.09,
+      "previous_value": 3.68,
+      "delta": 0.0,
       "observation_date": "2026-11-27",
       "source_id": "fred_bamlh0a0hym2",
       "status": "current"
@@ -669,92 +669,12 @@
   ],
   "changes": [
     {
-      "id": "silver:2026-12-01T04:54:58.064949Z",
+      "id": "silver:2026-12-01T07:35:58.214735Z",
       "title": "Silver (XAG/USD indicative spot) changed",
       "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
+      "detected_at": "2026-12-01T07:35:58.214735Z",
       "source_id": "silver_spot",
       "record_id": "silver"
-    },
-    {
-      "id": "sp500:2026-12-01T04:54:58.064949Z",
-      "title": "S&P 500 index changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_sp500",
-      "record_id": "sp500"
-    },
-    {
-      "id": "treasury10:2026-12-01T04:54:58.064949Z",
-      "title": "10-year Treasury yield changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_dgs10",
-      "record_id": "treasury10"
-    },
-    {
-      "id": "vix:2026-12-01T04:54:58.064949Z",
-      "title": "VIX index changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_vixcls",
-      "record_id": "vix"
-    },
-    {
-      "id": "breakeven5:2026-12-01T04:54:58.064949Z",
-      "title": "5-year breakeven inflation changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_t5yie",
-      "record_id": "breakeven5"
-    },
-    {
-      "id": "treasury3m:2026-12-01T04:54:58.064949Z",
-      "title": "3-month Treasury yield changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_dgs3mo",
-      "record_id": "treasury3m"
-    },
-    {
-      "id": "treasury2:2026-12-01T04:54:58.064949Z",
-      "title": "2-year Treasury yield changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_dgs2",
-      "record_id": "treasury2"
-    },
-    {
-      "id": "spread10_2:2026-12-01T04:54:58.064949Z",
-      "title": "10-year minus 2-year spread changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_t10y2y",
-      "record_id": "spread10_2"
-    },
-    {
-      "id": "spread10_3m:2026-12-01T04:54:58.064949Z",
-      "title": "10-year minus 3-month spread changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_t10y3m",
-      "record_id": "spread10_3m"
-    },
-    {
-      "id": "sofr:2026-12-01T04:54:58.064949Z",
-      "title": "SOFR changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_sofr",
-      "record_id": "sofr"
-    },
-    {
-      "id": "credit_spread:2026-12-01T04:54:58.064949Z",
-      "title": "High-yield option-adjusted spread changed",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:54:58.064949Z",
-      "source_id": "fred_bamlh0a0hym2",
-      "record_id": "credit_spread"
     }
   ],
   "events": [
@@ -898,8 +818,8 @@
       }
     ],
     "fomc_calendar_error": null,
-    "last_checked_utc": "2026-12-01T04:54:58.064949+00:00",
-    "last_checked_eastern": "2026-11-30 11:54 PM EST",
+    "last_checked_utc": "2026-12-01T07:35:58.214735+00:00",
+    "last_checked_eastern": "2026-12-01 02:35 AM EST",
     "metrics": {
       "fed_lower": {
         "label": "Fed target lower bound",
@@ -909,7 +829,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "fed_upper": {
@@ -920,18 +840,18 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "silver": {
         "label": "Silver (XAG/USD indicative spot)",
-        "value": 43.785,
+        "value": 43.744999,
         "unit": "USD/troy oz",
         "observation_date": "2026-12-01",
         "source": "https://api.gold-api.com/price/XAG",
         "status": "decreased",
-        "delta": -0.61,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "delta": -0.04,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "sp500": {
@@ -940,9 +860,9 @@
         "unit": "index points",
         "observation_date": "2026-11-30",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "status": "increased",
-        "delta": 161.95,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "treasury10": {
@@ -951,9 +871,9 @@
         "unit": "percent",
         "observation_date": "2026-11-27",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-        "status": "increased",
-        "delta": 0.09,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "vix": {
@@ -962,9 +882,9 @@
         "unit": "index points",
         "observation_date": "2026-11-27",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-        "status": "decreased",
-        "delta": -2.99,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "core_pce_index": {
@@ -975,7 +895,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "effr": {
@@ -986,7 +906,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "headline_pce_index": {
@@ -997,7 +917,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "breakeven5": {
@@ -1006,9 +926,9 @@
         "unit": "percent",
         "observation_date": "2026-11-30",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE",
-        "status": "increased",
-        "delta": 0.01,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "unemployment": {
@@ -1019,7 +939,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "payrolls": {
@@ -1030,7 +950,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "initial_claims": {
@@ -1041,7 +961,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "continuing_claims": {
@@ -1052,7 +972,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "sahm": {
@@ -1063,7 +983,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "jolts": {
@@ -1074,7 +994,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "eci": {
@@ -1085,7 +1005,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "gdp_growth": {
@@ -1096,7 +1016,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "gdpnow": {
@@ -1107,7 +1027,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "real_gdp": {
@@ -1118,7 +1038,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "potential_gdp": {
@@ -1129,7 +1049,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPPOT",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "retail_sales": {
@@ -1140,7 +1060,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "industrial_production": {
@@ -1151,7 +1071,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "housing_starts": {
@@ -1162,7 +1082,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "treasury3m": {
@@ -1171,9 +1091,9 @@
         "unit": "percent",
         "observation_date": "2026-11-27",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-        "status": "increased",
-        "delta": 0.01,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "treasury2": {
@@ -1182,9 +1102,9 @@
         "unit": "percent",
         "observation_date": "2026-11-27",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-        "status": "increased",
-        "delta": 0.08,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "spread10_2": {
@@ -1193,9 +1113,9 @@
         "unit": "percentage points",
         "observation_date": "2026-11-30",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
-        "status": "decreased",
-        "delta": -0.06,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "spread10_3m": {
@@ -1204,9 +1124,9 @@
         "unit": "percentage points",
         "observation_date": "2026-11-30",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M",
-        "status": "increased",
-        "delta": 0.02,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "sofr": {
@@ -1215,9 +1135,9 @@
         "unit": "percent",
         "observation_date": "2026-11-27",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-        "status": "increased",
-        "delta": 0.03,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "credit_spread": {
@@ -1226,9 +1146,9 @@
         "unit": "percentage points",
         "observation_date": "2026-11-27",
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-        "status": "decreased",
-        "delta": -0.09,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "status": "unchanged",
+        "delta": 0.0,
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "nfci": {
@@ -1239,7 +1159,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "stlfsi": {
@@ -1250,7 +1170,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "wti": {
@@ -1261,7 +1181,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "core_pce_yoy": {
@@ -1272,7 +1192,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "core_pce_mom": {
@@ -1283,7 +1203,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
         "status": "unchanged",
         "delta": 0.0,
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "headline_pce_yoy": {
@@ -1294,7 +1214,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
         "delta": 0.0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "headline_pce_mom": {
@@ -1305,7 +1225,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
         "delta": 0.0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "core_pce_3m": {
@@ -1316,7 +1236,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
         "delta": 0.0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "core_pce_6m": {
@@ -1327,7 +1247,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
         "delta": 0.0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "fed_midpoint": {
@@ -1338,7 +1258,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
         "delta": 0.0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "inflation_gap": {
@@ -1349,7 +1269,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
         "delta": 0.0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "real_policy_rate": {
@@ -1360,7 +1280,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
         "delta": 0.0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       },
       "payroll_growth": {
@@ -1371,7 +1291,7 @@
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
         "delta": 0,
         "status": "unchanged",
-        "retrieved_at": "2026-12-01T04:54:58.064949+00:00",
+        "retrieved_at": "2026-12-01T07:35:58.214735+00:00",
         "stale": false
       }
     }
