@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/2 09:22 AM EST  
+**Last checked:** 12/2 11:40 AM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -83,22 +83,22 @@
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.61 pp** — Yield curve slope; negative means inversion.  
   Observation: 11/30 · — No change
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.02%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/1 · ↓ Decreased (-0.01)
-- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.60 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 11/30 · — No change
-- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 21.96 index points** — Expected 30-day equity volatility.  
-  Observation: 11/30 · — No change
+  Observation: 12/1 · — No change
+- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.51 pp** — Extra yield on below-investment-grade corporate bonds.  
+  Observation: 12/1 · ↓ Decreased (-0.09)
+- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 19.26 index points** — Expected 30-day equity volatility.  
+  Observation: 12/1 · ↓ Decreased (-2.7)
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.407 index** — Positive means tighter-than-average financial conditions.  
-  Observation: 11/27 · ↑ Increased (+0.037)
+  Observation: 11/27 · — No change
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.070 index** — Positive means above-average financial stress.  
   Observation: 11/20 · — No change
 
 ## 06 — Financial Markets & Commodities
 
-- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,344.73 index points** — Large-cap US equity index.  
-  Observation: 11/30 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 44.38 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/2 · ↑ Increased (+0.546)
+- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,404.20 index points** — Large-cap US equity index.  
+  Observation: 12/1 · ↑ Increased (+59.47)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 44.11 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/2 · ↓ Decreased (-0.271)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 82.24 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 11/24 · — No change
 
