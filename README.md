@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/2 11:40 AM EST  
+**Last checked:** 12/2 01:12 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -85,9 +85,9 @@
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.02%** — Overnight Treasury-secured funding rate.  
   Observation: 12/1 · — No change
 - **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.51 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 12/1 · ↓ Decreased (-0.09)
+  Observation: 12/1 · — No change
 - **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 19.26 index points** — Expected 30-day equity volatility.  
-  Observation: 12/1 · ↓ Decreased (-2.7)
+  Observation: 12/1 · — No change
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.407 index** — Positive means tighter-than-average financial conditions.  
   Observation: 11/27 · — No change
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.070 index** — Positive means above-average financial stress.  
@@ -96,9 +96,9 @@
 ## 06 — Financial Markets & Commodities
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,404.20 index points** — Large-cap US equity index.  
-  Observation: 12/1 · ↑ Increased (+59.47)
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 44.11 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/2 · ↓ Decreased (-0.271)
+  Observation: 12/1 · — No change
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 44.57 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/2 · ↑ Increased (+0.4575)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 82.24 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 11/24 · — No change
 
