@@ -1,18 +1,18 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/2 07:37 AM EST  
+**Last checked:** 12/2 09:22 AM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 3.75%–4.00%** — FOMC policy target.  
-  Observation: 12/1 · — No change
+  Observation: 12/2 · — No change
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 3.89%** — Actual overnight unsecured federal funds rate.  
-  Observation: 11/30 · ↑ Increased (+0.01)
-- **[Federal funds target midpoint](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 3.875%** — Center of the target range.  
   Observation: 12/1 · — No change
+- **[Federal funds target midpoint](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 3.875%** — Center of the target range.  
+  Observation: 12/2 · — No change
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 10/1 · — No change
 
@@ -51,7 +51,7 @@
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): 0.00 pp** — Historical recession signal triggered at 0.50 pp.  
   Observation: 10/1 · — No change
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
-  Observation: 10/1 · ↑ Increased (+216)
+  Observation: 10/1 · — No change
 - **[Employment Cost Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV): 178.57 index** — Employer compensation cost index.  
   Observation: 7/1 · — No change
 
@@ -60,7 +60,7 @@
 - **[Real GDP growth (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA): 4.30%** — Official annualized quarterly real GDP growth.  
   Observation: 7/1 · — No change
 - **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 3.10%** — Model estimate of quarterly GDP growth.  
-  Observation: 10/1 · ↑ Increased (+0.2017)
+  Observation: 10/1 · — No change
 - **[Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1): 24,665.20 billions chained dollars** — Inflation-adjusted output.  
   Observation: 7/1 · — No change
 - **[Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS): 748,220 million USD** — Nominal retail and food services sales.  
@@ -73,23 +73,23 @@
 ## 05 — Financial Conditions & Economic Stress
 
 - **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.32%** — Short-term government yield.  
-  Observation: 11/30 · ↓ Decreased (-0.03)
+  Observation: 11/30 · — No change
 - **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.74%** — Yield sensitive to expected policy rates.  
-  Observation: 11/30 · ↑ Increased (+0.05)
+  Observation: 11/30 · — No change
 - **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 4.93%** — Long-term government yield.  
-  Observation: 11/30 · ↓ Decreased (-0.01)
+  Observation: 11/30 · — No change
 - **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.19 pp** — Yield curve slope; negative means inversion.  
   Observation: 11/30 · — No change
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.61 pp** — Yield curve slope; negative means inversion.  
   Observation: 11/30 · — No change
-- **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.03%** — Overnight Treasury-secured funding rate.  
-  Observation: 11/30 · ↑ Increased (+0.05)
+- **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.02%** — Overnight Treasury-secured funding rate.  
+  Observation: 12/1 · ↓ Decreased (-0.01)
 - **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.60 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 11/30 · ↓ Decreased (-0.08)
+  Observation: 11/30 · — No change
 - **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 21.96 index points** — Expected 30-day equity volatility.  
-  Observation: 11/30 · ↓ Decreased (-1.85)
-- **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.444 index** — Positive means tighter-than-average financial conditions.  
-  Observation: 11/20 · — No change
+  Observation: 11/30 · — No change
+- **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.407 index** — Positive means tighter-than-average financial conditions.  
+  Observation: 11/27 · ↑ Increased (+0.037)
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.070 index** — Positive means above-average financial stress.  
   Observation: 11/20 · — No change
 
@@ -97,8 +97,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,344.73 index points** — Large-cap US equity index.  
   Observation: 11/30 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 43.84 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/2 · ↓ Decreased (-0.7475)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 44.38 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/2 · ↑ Increased (+0.546)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 82.24 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 11/24 · — No change
 
@@ -121,7 +121,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 3.75%–4.00% (as of 12/1). **Change:** — No change.
+**Latest target rate:** 3.75%–4.00% (as of 12/2). **Change:** — No change.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
