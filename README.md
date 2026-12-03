@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/3 03:57 PM EST  
+**Last checked:** 12/3 05:05 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -72,14 +72,14 @@
 
 ## 05 — Financial Conditions & Economic Stress
 
-- **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.32%** — Short-term government yield.  
-  Observation: 12/1 · — No change
-- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.84%** — Yield sensitive to expected policy rates.  
-  Observation: 12/1 · — No change
-- **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 5.06%** — Long-term government yield.  
-  Observation: 12/1 · — No change
-- **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.21 pp** — Yield curve slope; negative means inversion.  
-  Observation: 12/2 · — No change
+- **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.33%** — Short-term government yield.  
+  Observation: 12/2 · ↑ Increased (+0.01)
+- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.86%** — Yield sensitive to expected policy rates.  
+  Observation: 12/2 · ↑ Increased (+0.02)
+- **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 5.07%** — Long-term government yield.  
+  Observation: 12/2 · ↑ Increased (+0.01)
+- **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.22 pp** — Yield curve slope; negative means inversion.  
+  Observation: 12/3 · ↑ Increased (+0.01)
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.74 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/2 · — No change
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.99%** — Overnight Treasury-secured funding rate.  
@@ -97,8 +97,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,401.26 index points** — Large-cap US equity index.  
   Observation: 12/2 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.01 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/3 · ↓ Decreased (-0.329)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 45.93 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/3 · ↓ Decreased (-0.0835)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.72 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/1 · — No change
 
