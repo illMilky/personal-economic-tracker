@@ -100,9 +100,16 @@ def policy_delta(m,rows,decisions):
     day=date.fromisoformat(decisions[-1])
     before=(day-timedelta(days=1)).isoformat()
     after=(day+timedelta(days=1)).isoformat()
+    item["decision_date"]=day.isoformat()
     if before not in rows or after not in rows: return item
+    # A change on announcement day or the following day is observable.
+    # Do not infer a hold if the latest target differs from the comparison.
+    if abs(rows[after]-m["value"])>1e-9: return item
     change=round((rows[after]-rows[before])*100,8)
-    item.update(value=change,direction="up" if change>0 else "down" if change<0 else "unchanged",baseline_date=before,baseline_value=rows[before],decision_date=day.isoformat(),comparison_date=after)
+    item.update(value=change,direction="up" if change>0 else "down" if change<0 else "unchanged",baseline_date=before,baseline_value=rows[before],comparison_date=after)
+    if change:
+        item["observed_effective_date"]=day.isoformat() if day.isoformat() in rows and abs(rows[day.isoformat()]-rows[before])>1e-9 else after
+
     return item
 
 def apply(metrics,registry,history,fred_rows,as_of):
@@ -168,5 +175,5 @@ def apply(metrics,registry,history,fred_rows,as_of):
             kind:{"period":rule[kind],"unit":rule["delta_unit"],"value":None,"direction":"unavailable","baseline_date":None,"baseline_value":None} for kind in ("primary","secondary")}
 
         if key in ("fed_lower","fed_upper","fed_midpoint"):
-            m["last_actual_rate_change"]=m["period_deltas"]["primary"]
+            m["last_actual_rate_change"]=calculate(m["value"],observed,rows.items(),{**rule,"primary":"previous_distinct_decision"})["primary"] if usable else {**m["period_deltas"]["primary"],"period":"previous_distinct_decision"}
             m["period_deltas"]["primary"]=policy_delta(m,rows,decisions)
