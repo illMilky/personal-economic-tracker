@@ -68,6 +68,22 @@ def apply(metrics,registry,history,fred_rows,as_of):
             elif not m.get("stale") and key=="fed_midpoint":
                 a=dict(fred_rows("DFEDTARL")[0]); b=dict(fred_rows("DFEDTARU")[0])
                 rows.update({d:(a[d]+b[d])/2 for d in a.keys() & b.keys()})
+            elif not m.get("stale") and key=="real_policy_rate":
+                pce=dict(fred_rows("PCEPI")[0])
+                lower=dict(fred_rows("DFEDTARL")[0])
+                upper=dict(fred_rows("DFEDTARU")[0])
+                common=sorted(lower.keys() & upper.keys())
+                from bisect import bisect_right
+                for day,v in pce.items():
+                    month=date.fromisoformat(day)
+                    base=pce.get(shift_month(month,12).isoformat())
+                    if base is None or base==0: continue
+                    end=shift_month(month,-1)-timedelta(days=1)
+                    i=bisect_right(common,end.isoformat())-1
+                    if i<0: continue
+                    rate_day=common[i]
+                    if (end-date.fromisoformat(rate_day)).days>7: continue
+                    rows[day]=(lower[rate_day]+upper[rate_day])/2-(v/base-1)*100
             elif not m.get("stale") and key in derived-{"fed_midpoint","real_policy_rate"}:
                 series="PAYEMS" if key=="payroll_growth" else "PCEPI" if key.startswith("headline") or key=="inflation_gap" else "PCEPILFE"
                 data=dict(fred_rows(series)[0])
