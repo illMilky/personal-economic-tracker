@@ -76,7 +76,41 @@ def nowcast_delta(m,rule,history):
             break
     return {"primary":item,"secondary":secondary}
 
+def policy_decisions(as_of):
+    import re
+    from urllib.request import urlopen, Request
+    from html import unescape
+    dates=[]
+    for year in (int(as_of[:4])-1,int(as_of[:4])):
+        url=f"https://www.federalreserve.gov/newsevents/pressreleases/{year}-press-fomc.htm"
+        with urlopen(Request(url,headers={"User-Agent":"EconomicTracker/1.0"}),timeout=20) as response:
+            html=response.read().decode("utf-8")
+        for href,label in re.findall(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',html,re.I|re.S):
+            label=" ".join(unescape(re.sub(r"<[^>]+>"," ",label)).split()).lower()
+            match=re.search(r"monetary(\d{8})a?\.htm",href,re.I)
+            if match and label=="federal reserve issues fomc statement":
+                raw=match.group(1)
+                day=date(int(raw[:4]),int(raw[4:6]),int(raw[6:])).isoformat()
+                if day<=as_of: dates.append(day)
+    return sorted(set(dates))
+
+def policy_delta(m,rows,decisions):
+    item={"period":"last_fomc_decision","unit":"bps","value":None,"direction":"unavailable","baseline_date":None,"baseline_value":None}
+    if not decisions or m.get("stale"): return item
+    day=date.fromisoformat(decisions[-1])
+    before=(day-timedelta(days=1)).isoformat()
+    after=(day+timedelta(days=1)).isoformat()
+    if before not in rows or after not in rows: return item
+    change=round((rows[after]-rows[before])*100,8)
+    item.update(value=change,direction="up" if change>0 else "down" if change<0 else "unchanged",baseline_date=before,baseline_value=rows[before],decision_date=day.isoformat(),comparison_date=after)
+    return item
+
 def apply(metrics,registry,history,fred_rows,as_of):
+    try:
+        decisions=policy_decisions(as_of)
+    except Exception as exc:
+        print("FOMC archive unavailable:",exc)
+        decisions=[]
     saved=saved_rows(history)
     for key,m in metrics.items():
         rule=registry[key]
@@ -125,3 +159,7 @@ def apply(metrics,registry,history,fred_rows,as_of):
         usable=observed and observed<=as_of and not m.get("stale") and m.get("value") is not None
         m["period_deltas"]=calculate(m["value"],observed,rows.items(),rule) if usable else {
             kind:{"period":rule[kind],"unit":rule["delta_unit"],"value":None,"direction":"unavailable","baseline_date":None,"baseline_value":None} for kind in ("primary","secondary")}
+
+        if key in ("fed_lower","fed_upper","fed_midpoint"):
+            m["last_actual_rate_change"]=m["period_deltas"]["primary"]
+            m["period_deltas"]["primary"]=policy_delta(m,rows,decisions)
