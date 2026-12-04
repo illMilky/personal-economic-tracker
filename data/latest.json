@@ -56,74 +56,182 @@
     }
   ],
   "fomc_calendar_error": null,
-  "last_checked_utc": "2026-12-04T11:31:28.331001+00:00",
-  "last_checked_eastern": "2026-12-04 06:31 AM EST",
+  "last_checked_utc": "2026-12-04T21:53:15.772505+00:00",
+  "last_checked_eastern": "2026-12-04 04:53 PM EST",
   "metrics": {
     "fed_lower": {
       "label": "Fed target lower bound",
       "value": 3.75,
       "unit": "percent",
-      "observation_date": "2026-12-03",
+      "observation_date": "2026-12-04",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_distinct_decision",
+          "unit": "bps",
+          "value": 25.0,
+          "direction": "up",
+          "baseline_date": "2026-09-16",
+          "baseline_value": 3.5
+        },
+        "secondary": {
+          "period": "year_start",
+          "unit": "bps",
+          "value": 25.0,
+          "direction": "up",
+          "baseline_date": "2025-12-31",
+          "baseline_value": 3.5
+        }
+      }
     },
     "fed_upper": {
       "label": "Fed target upper bound",
       "value": 4.0,
       "unit": "percent",
-      "observation_date": "2026-12-03",
+      "observation_date": "2026-12-04",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_distinct_decision",
+          "unit": "bps",
+          "value": 25.0,
+          "direction": "up",
+          "baseline_date": "2026-09-16",
+          "baseline_value": 3.75
+        },
+        "secondary": {
+          "period": "year_start",
+          "unit": "bps",
+          "value": 25.0,
+          "direction": "up",
+          "baseline_date": "2025-12-31",
+          "baseline_value": 3.75
+        }
+      }
     },
     "silver": {
       "label": "Silver (XAG/USD indicative spot)",
-      "value": 43.665501,
+      "value": 46.331001,
       "unit": "USD/troy oz",
       "observation_date": "2026-12-04",
       "source": "https://api.gold-api.com/price/XAG",
       "status": "increased",
-      "delta": 0.189,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "delta": 2.6655,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "percent_change",
+          "value": 0.87306989,
+          "direction": "up",
+          "baseline_date": "2026-12-03",
+          "baseline_value": 45.93
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "percent_change",
+          "value": 7.17326162,
+          "direction": "up",
+          "baseline_date": "2026-11-27",
+          "baseline_value": 43.23
+        }
+      }
     },
     "sp500": {
       "label": "S&P 500 index",
-      "value": 7401.26,
+      "value": 7405.98,
       "unit": "index points",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "increased",
+      "delta": 4.72,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "percent_change",
+          "value": 0.06377293,
+          "direction": "up",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 7401.26
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "percent_change",
+          "value": 3.10743194,
+          "direction": "up",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 7182.78
+        }
+      }
     },
     "treasury10": {
       "label": "10-year Treasury yield",
-      "value": 5.07,
+      "value": 5.08,
       "unit": "percent",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "increased",
+      "delta": 0.01,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": 1.0,
+          "direction": "up",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 5.07
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": 23.0,
+          "direction": "up",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 4.85
+        }
+      }
     },
     "vix": {
       "label": "VIX index",
-      "value": 18.38,
+      "value": 18.46,
       "unit": "index points",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "increased",
+      "delta": 0.08,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "index points",
+          "value": 0.08,
+          "direction": "up",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 18.38
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "index points",
+          "value": -8.34,
+          "direction": "down",
+          "baseline_date": "2026-11-26",
+          "baseline_value": 26.8
+        }
+      }
     },
     "core_pce_index": {
       "label": "Core PCE price index",
@@ -133,19 +241,55 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "percent_change",
+          "value": 0.29252496,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 130.929
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "percent_change",
+          "value": 0.89436641,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 130.148
+        }
+      }
     },
     "effr": {
       "label": "Effective Federal Funds Rate",
       "value": 3.89,
       "unit": "percent",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": 0.0,
+          "direction": "unchanged",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 3.89
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": 1.0,
+          "direction": "up",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 3.88
+        }
+      }
     },
     "headline_pce_index": {
       "label": "Headline PCE price index",
@@ -155,8 +299,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "percent_change",
+          "value": 0.31750112,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 132.283
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "percent_change",
+          "value": 1.15714449,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 131.185
+        }
+      }
     },
     "breakeven5": {
       "label": "5-year breakeven inflation",
@@ -166,30 +328,84 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": -4.0,
+          "direction": "down",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 2.19
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": 2.0,
+          "direction": "up",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 2.13
+        }
+      }
     },
     "unemployment": {
       "label": "Unemployment rate",
-      "value": 4.1,
+      "value": 4.0,
       "unit": "percent",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "decreased",
+      "delta": -0.1,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": -0.1,
+          "direction": "down",
+          "baseline_date": "2026-10-01",
+          "baseline_value": 4.1
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": -0.1,
+          "direction": "down",
+          "baseline_date": "2026-08-01",
+          "baseline_value": 4.1
+        }
+      }
     },
     "payrolls": {
       "label": "Nonfarm payrolls",
-      "value": 159293.0,
+      "value": 159209.0,
       "unit": "thousand jobs",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "decreased",
+      "delta": -84.0,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "jobs",
+          "value": -6000.0,
+          "direction": "down",
+          "baseline_date": "2026-10-01",
+          "baseline_value": 159215.0
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "jobs",
+          "value": 141000.0,
+          "direction": "up",
+          "baseline_date": "2026-08-01",
+          "baseline_value": 159068.0
+        }
+      }
     },
     "initial_claims": {
       "label": "Initial jobless claims",
@@ -199,8 +415,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_week",
+          "unit": "claims",
+          "value": -10000.0,
+          "direction": "down",
+          "baseline_date": "2026-11-21",
+          "baseline_value": 191000.0
+        },
+        "secondary": {
+          "period": "four_weeks",
+          "unit": "claims",
+          "value": -10000.0,
+          "direction": "down",
+          "baseline_date": "2026-10-31",
+          "baseline_value": 191000.0
+        }
+      }
     },
     "continuing_claims": {
       "label": "Continuing jobless claims",
@@ -210,19 +444,55 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_week",
+          "unit": "claims",
+          "value": 44000.0,
+          "direction": "up",
+          "baseline_date": "2026-11-14",
+          "baseline_value": 1686000.0
+        },
+        "secondary": {
+          "period": "four_weeks",
+          "unit": "claims",
+          "value": 13000.0,
+          "direction": "up",
+          "baseline_date": "2026-10-24",
+          "baseline_value": 1717000.0
+        }
+      }
     },
     "sahm": {
       "label": "Sahm Rule",
-      "value": 0.0,
+      "value": -0.03,
       "unit": "percentage points",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "decreased",
+      "delta": -0.03,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": -0.03,
+          "direction": "down",
+          "baseline_date": "2026-10-01",
+          "baseline_value": 0.0
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 0.04,
+          "direction": "up",
+          "baseline_date": "2026-08-01",
+          "baseline_value": -0.07
+        }
+      }
     },
     "jolts": {
       "label": "JOLTS job openings",
@@ -232,8 +502,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "jobs",
+          "value": 214000.0,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 7525.0
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "jobs",
+          "value": 404000.0,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 7335.0
+        }
+      }
     },
     "eci": {
       "label": "Employment Cost Index",
@@ -243,8 +531,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_quarter",
+          "unit": "percent_change",
+          "value": 0.78790821,
+          "direction": "up",
+          "baseline_date": "2026-04-01",
+          "baseline_value": 177.178
+        },
+        "secondary": {
+          "period": "four_quarters",
+          "unit": "percent_change",
+          "value": 3.37014912,
+          "direction": "up",
+          "baseline_date": "2025-07-01",
+          "baseline_value": 172.752
+        }
+      }
     },
     "gdp_growth": {
       "label": "Real GDP growth (annualized)",
@@ -254,8 +560,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_quarter",
+          "unit": "pp",
+          "value": 2.1,
+          "direction": "up",
+          "baseline_date": "2026-04-01",
+          "baseline_value": 2.2
+        },
+        "secondary": {
+          "period": "four_quarters",
+          "unit": "pp",
+          "value": 0.4,
+          "direction": "up",
+          "baseline_date": "2025-07-01",
+          "baseline_value": 3.9
+        }
+      }
     },
     "gdpnow": {
       "label": "GDPNow estimate",
@@ -265,8 +589,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_update_same_target_quarter",
+          "unit": "pp",
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
+        },
+        "secondary": {
+          "period": "first_update_same_target_quarter",
+          "unit": "pp",
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
+        }
+      }
     },
     "real_gdp": {
       "label": "Real GDP",
@@ -276,8 +618,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_quarter",
+          "unit": "percent_change",
+          "value": 1.05371142,
+          "direction": "up",
+          "baseline_date": "2026-04-01",
+          "baseline_value": 24408.011
+        },
+        "secondary": {
+          "period": "four_quarters",
+          "unit": "percent_change",
+          "value": 2.29019939,
+          "direction": "up",
+          "baseline_date": "2025-07-01",
+          "baseline_value": 24112.966
+        }
+      }
     },
     "potential_gdp": {
       "label": "Potential real GDP",
@@ -287,8 +647,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPPOT",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_quarter",
+          "unit": "percent_change",
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
+        },
+        "secondary": {
+          "period": "four_quarters",
+          "unit": "percent_change",
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
+        }
+      }
     },
     "retail_sales": {
       "label": "Retail sales",
@@ -298,8 +676,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "percent_change",
+          "value": 0.21201735,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 746637.0
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "percent_change",
+          "value": 2.50782625,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 729915.0
+        }
+      }
     },
     "industrial_production": {
       "label": "Industrial production",
@@ -309,8 +705,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "percent_change",
+          "value": -0.42501595,
+          "direction": "down",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 102.6785
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "percent_change",
+          "value": 0.03316759,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 102.2082
+        }
+      }
     },
     "housing_starts": {
       "label": "Housing starts (annualized)",
@@ -320,30 +734,84 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "percent_change",
+          "value": 9.90764064,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 1191.0
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "percent_change",
+          "value": -4.38276114,
+          "direction": "down",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 1369.0
+        }
+      }
     },
     "treasury3m": {
       "label": "3-month Treasury yield",
-      "value": 4.33,
+      "value": 4.34,
       "unit": "percent",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "increased",
+      "delta": 0.01,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": 1.0,
+          "direction": "up",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 4.33
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": 0.0,
+          "direction": "unchanged",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 4.34
+        }
+      }
     },
     "treasury2": {
       "label": "2-year Treasury yield",
       "value": 4.86,
       "unit": "percent",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": 0.0,
+          "direction": "unchanged",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 4.86
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": 25.0,
+          "direction": "up",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 4.61
+        }
+      }
     },
     "spread10_2": {
       "label": "10-year minus 2-year spread",
@@ -353,8 +821,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": 1.0,
+          "direction": "up",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 0.21
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": -2.0,
+          "direction": "down",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 0.24
+        }
+      }
     },
     "spread10_3m": {
       "label": "10-year minus 3-month spread",
@@ -364,30 +850,84 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": 0.0,
+          "direction": "unchanged",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 0.74
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": 23.0,
+          "direction": "up",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 0.51
+        }
+      }
     },
     "sofr": {
       "label": "SOFR",
-      "value": 3.99,
+      "value": 3.93,
       "unit": "percent",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "status": "decreased",
+      "delta": -0.06,
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": -6.0,
+          "direction": "down",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 3.99
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": -2.0,
+          "direction": "down",
+          "baseline_date": "2026-11-25",
+          "baseline_value": 3.95
+        }
+      }
     },
     "credit_spread": {
       "label": "High-yield option-adjusted spread",
       "value": 3.48,
       "unit": "percentage points",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "bps",
+          "value": 0.0,
+          "direction": "unchanged",
+          "baseline_date": "2026-12-02",
+          "baseline_value": 3.48
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": -29.0,
+          "direction": "down",
+          "baseline_date": "2026-11-26",
+          "baseline_value": 3.77
+        }
+      }
     },
     "nfci": {
       "label": "National Financial Conditions Index",
@@ -397,8 +937,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_week",
+          "unit": "index_units",
+          "value": 0.013,
+          "direction": "up",
+          "baseline_date": "2026-11-20",
+          "baseline_value": -0.42
+        },
+        "secondary": {
+          "period": "four_weeks",
+          "unit": "index_units",
+          "value": 0.049,
+          "direction": "up",
+          "baseline_date": "2026-10-30",
+          "baseline_value": -0.456
+        }
+      }
     },
     "stlfsi": {
       "label": "St. Louis Fed Financial Stress Index",
@@ -408,8 +966,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_week",
+          "unit": "index_units",
+          "value": -0.0736,
+          "direction": "down",
+          "baseline_date": "2026-11-20",
+          "baseline_value": -0.0694
+        },
+        "secondary": {
+          "period": "four_weeks",
+          "unit": "index_units",
+          "value": 0.3783,
+          "direction": "up",
+          "baseline_date": "2026-10-30",
+          "baseline_value": -0.5213
+        }
+      }
     },
     "wti": {
       "label": "WTI crude oil spot",
@@ -419,8 +995,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "percent_change",
+          "value": 4.77226048,
+          "direction": "up",
+          "baseline_date": "2026-11-30",
+          "baseline_value": 82.77
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "percent_change",
+          "value": 5.44747082,
+          "direction": "up",
+          "baseline_date": "2026-11-24",
+          "baseline_value": 82.24
+        }
+      }
     },
     "core_pce_yoy": {
       "label": "Core PCE inflation (YoY)",
@@ -430,8 +1024,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": 0.11857051,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 3.1424294942492548
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 0.26566117,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 2.9953388254473134
+        }
+      }
     },
     "core_pce_mom": {
       "label": "Core PCE inflation (MoM)",
@@ -441,8 +1053,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": -0.03189177,
+          "direction": "down",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 0.3248917665989781
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 0.15527485,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 0.1377251498434262
+        }
+      }
     },
     "headline_pce_yoy": {
       "label": "Headline PCE YoY",
@@ -452,8 +1082,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": 0.17533854,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 3.6692502409855665
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 0.47280179,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 3.3717869919468013
+        }
+      }
     },
     "headline_pce_mom": {
       "label": "Headline PCE MoM",
@@ -463,8 +1111,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": -0.18240392,
+          "direction": "down",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 0.499905033238357
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 0.25724453,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 0.06025658627371033
+        }
+      }
     },
     "core_pce_3m": {
       "label": "Core PCE 3-month annualized",
@@ -474,8 +1140,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": 0.6382986,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 2.9874473311595207
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 1.27759171,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 2.348154222180332
+        }
+      }
     },
     "core_pce_6m": {
       "label": "Core PCE 6-month annualized",
@@ -485,19 +1169,55 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": 0.01980692,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 2.9651620141436963
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 0.03533474,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 2.949634195317774
+        }
+      }
     },
     "fed_midpoint": {
       "label": "Federal funds target midpoint",
       "unit": "percent",
       "value": 3.875,
-      "observation_date": "2026-12-03",
+      "observation_date": "2026-12-04",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_distinct_decision",
+          "unit": "bps",
+          "value": 25.0,
+          "direction": "up",
+          "baseline_date": "2026-09-16",
+          "baseline_value": 3.625
+        },
+        "secondary": {
+          "period": "year_start",
+          "unit": "bps",
+          "value": 25.0,
+          "direction": "up",
+          "baseline_date": "2025-12-31",
+          "baseline_value": 3.625
+        }
+      }
     },
     "inflation_gap": {
       "label": "Headline PCE minus 2% objective",
@@ -507,8 +1227,26 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": 0.17533854,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 1.6692502409855665
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": 0.47280179,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 1.3717869919468013
+        }
+      }
     },
     "real_policy_rate": {
       "label": "Backward-looking real policy rate proxy",
@@ -518,19 +1256,55 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "pp",
+          "value": -0.19571455,
+          "direction": "down",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 0.2261257748763672
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "pp",
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
+        }
+      }
     },
     "payroll_growth": {
       "label": "Monthly payroll change",
       "unit": "jobs",
-      "value": 165000,
-      "observation_date": "2026-10-01",
+      "value": -6000,
+      "observation_date": "2026-11-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
-      "delta": 0,
-      "status": "unchanged",
-      "retrieved_at": "2026-12-04T11:31:28.331001+00:00",
-      "stale": false
+      "delta": -171000,
+      "status": "decreased",
+      "retrieved_at": "2026-12-04T21:53:15.772505+00:00",
+      "stale": false,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_month",
+          "unit": "jobs",
+          "value": -150000.0,
+          "direction": "down",
+          "baseline_date": "2026-10-01",
+          "baseline_value": 144000.0
+        },
+        "secondary": {
+          "period": "three_months",
+          "unit": "jobs",
+          "value": -192000.0,
+          "direction": "down",
+          "baseline_date": "2026-08-01",
+          "baseline_value": 186000.0
+        }
+      }
     }
   }
 }
