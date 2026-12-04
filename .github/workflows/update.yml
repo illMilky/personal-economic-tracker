@@ -63,6 +63,7 @@ jobs:
         run: |
           python scripts/test_activity.py
           python scripts/test_export_uts.py
+          python scripts/test_weekly.py
       - name: Refresh economic data and README
         id: refresh
         if: steps.schedule.outputs.run == 'true'
