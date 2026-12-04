@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "notes": [
+    "Compare distinct observation periods, never refresh timestamps. Do not substitute missing baselines with zero.",
+    "Daily baseline is previous available observation; weekly trend uses last observation on or before seven calendar days earlier. Silver uses saved daily snapshots, not fabricated historical quotes.",
+    "Policy decisions use distinct target changes; year-start baseline is last value before January 1.",
+    "GDPNow uses successive updates for the same forecast quarter; if historical vintages are unavailable, report unavailable.",
+    "Real policy rate is a monthly inflation-based proxy with potentially changing daily policy input; retain both input dates in future calculations.",
+    "Potential GDP projections must be excluded from realized-period comparisons. Revisions are separate from period changes.",
+    "Percent change requires nonzero baseline; scale applies to absolute differences only."
+  ],
+  "metrics": {
+    "fed_lower": {
+      "frequency": "policy",
+      "primary": "previous_distinct_decision",
+      "secondary": "year_start",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "fed_upper": {
+      "frequency": "policy",
+      "primary": "previous_distinct_decision",
+      "secondary": "year_start",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "fed_midpoint": {
+      "frequency": "policy",
+      "primary": "previous_distinct_decision",
+      "secondary": "year_start",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "silver": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "sp500": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "treasury10": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "vix": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "index points",
+      "scale": 1
+    },
+    "effr": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "breakeven5": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "treasury3m": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "treasury2": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "spread10_2": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "spread10_3m": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "sofr": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "credit_spread": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "bps",
+      "scale": 100
+    },
+    "wti": {
+      "frequency": "daily",
+      "primary": "previous_available_day",
+      "secondary": "seven_calendar_days",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "initial_claims": {
+      "frequency": "weekly",
+      "primary": "previous_week",
+      "secondary": "four_weeks",
+      "delta_unit": "claims",
+      "scale": 1
+    },
+    "continuing_claims": {
+      "frequency": "weekly",
+      "primary": "previous_week",
+      "secondary": "four_weeks",
+      "delta_unit": "claims",
+      "scale": 1
+    },
+    "nfci": {
+      "frequency": "weekly",
+      "primary": "previous_week",
+      "secondary": "four_weeks",
+      "delta_unit": "index_units",
+      "scale": 1
+    },
+    "stlfsi": {
+      "frequency": "weekly",
+      "primary": "previous_week",
+      "secondary": "four_weeks",
+      "delta_unit": "index_units",
+      "scale": 1
+    },
+    "core_pce_index": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "headline_pce_index": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "unemployment": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "payrolls": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "jobs",
+      "scale": 1000
+    },
+    "sahm": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "jolts": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "jobs",
+      "scale": 1000
+    },
+    "retail_sales": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "industrial_production": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "housing_starts": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "core_pce_yoy": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "core_pce_mom": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "headline_pce_yoy": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "headline_pce_mom": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "core_pce_3m": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "core_pce_6m": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "inflation_gap": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "real_policy_rate": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "payroll_growth": {
+      "frequency": "monthly",
+      "primary": "previous_month",
+      "secondary": "three_months",
+      "delta_unit": "jobs",
+      "scale": 1
+    },
+    "eci": {
+      "frequency": "quarterly",
+      "primary": "previous_quarter",
+      "secondary": "four_quarters",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "gdp_growth": {
+      "frequency": "quarterly",
+      "primary": "previous_quarter",
+      "secondary": "four_quarters",
+      "delta_unit": "pp",
+      "scale": 1
+    },
+    "real_gdp": {
+      "frequency": "quarterly",
+      "primary": "previous_quarter",
+      "secondary": "four_quarters",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "potential_gdp": {
+      "frequency": "quarterly",
+      "primary": "previous_quarter",
+      "secondary": "four_quarters",
+      "delta_unit": "percent_change",
+      "scale": 1
+    },
+    "gdpnow": {
+      "frequency": "nowcast",
+      "primary": "previous_update_same_target_quarter",
+      "secondary": "first_update_same_target_quarter",
+      "delta_unit": "pp",
+      "scale": 1
+    }
+  }
+}
