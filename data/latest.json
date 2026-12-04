@@ -56,8 +56,8 @@
     }
   ],
   "fomc_calendar_error": null,
-  "last_checked_utc": "2026-12-04T22:08:01.751110+00:00",
-  "last_checked_eastern": "2026-12-04 05:08 PM EST",
+  "last_checked_utc": "2026-12-04T22:14:25.539997+00:00",
+  "last_checked_eastern": "2026-12-04 05:14 PM EST",
   "metrics": {
     "fed_lower": {
       "label": "Fed target lower bound",
@@ -67,7 +67,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -96,7 +96,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -119,19 +119,19 @@
     },
     "silver": {
       "label": "Silver (XAG/USD indicative spot)",
-      "value": 46.394501,
+      "value": 46.3535,
       "unit": "USD/troy oz",
       "observation_date": "2026-12-04",
       "source": "https://api.gold-api.com/price/XAG",
-      "status": "increased",
-      "delta": 0.056,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "status": "decreased",
+      "delta": -0.041,
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "percent_change",
-          "value": 1.01132375,
+          "value": 0.9220553,
           "direction": "up",
           "baseline_date": "2026-12-03",
           "baseline_value": 45.93
@@ -139,7 +139,7 @@
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "percent_change",
-          "value": 7.32015036,
+          "value": 7.2253065,
           "direction": "up",
           "baseline_date": "2026-11-27",
           "baseline_value": 43.23
@@ -154,7 +154,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -183,7 +183,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -212,7 +212,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -241,7 +241,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -270,7 +270,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -299,7 +299,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -322,30 +322,30 @@
     },
     "breakeven5": {
       "label": "5-year breakeven inflation",
-      "value": 2.15,
+      "value": 2.12,
       "unit": "percent",
-      "observation_date": "2026-12-03",
+      "observation_date": "2026-12-04",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "status": "decreased",
+      "delta": -0.03,
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": -4.0,
+          "value": -3.0,
           "direction": "down",
-          "baseline_date": "2026-12-02",
-          "baseline_value": 2.19
+          "baseline_date": "2026-12-03",
+          "baseline_value": 2.15
         },
         "secondary": {
-          "period": "seven_calendar_days",
+          "period": "one_calendar_month",
           "unit": "bps",
-          "value": 2.0,
-          "direction": "up",
-          "baseline_date": "2026-11-25",
-          "baseline_value": 2.13
+          "value": -18.0,
+          "direction": "down",
+          "baseline_date": "2026-11-04",
+          "baseline_value": 2.3
         }
       }
     },
@@ -357,7 +357,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -386,7 +386,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -415,7 +415,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -444,7 +444,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -473,7 +473,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -502,7 +502,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -514,12 +514,12 @@
           "baseline_value": 7525.0
         },
         "secondary": {
-          "period": "three_months",
+          "period": "twelve_months",
           "unit": "jobs",
-          "value": 404000.0,
+          "value": 569000.0,
           "direction": "up",
-          "baseline_date": "2026-07-01",
-          "baseline_value": 7335.0
+          "baseline_date": "2025-10-01",
+          "baseline_value": 7170.0
         }
       }
     },
@@ -531,7 +531,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -560,7 +560,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -589,7 +589,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -601,7 +601,7 @@
           "baseline_value": null
         },
         "secondary": {
-          "period": "first_update_same_target_quarter",
+          "period": "not_applicable",
           "unit": "pp",
           "value": null,
           "direction": "unavailable",
@@ -618,7 +618,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -647,7 +647,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPPOT",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -676,7 +676,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -688,12 +688,12 @@
           "baseline_value": 746637.0
         },
         "secondary": {
-          "period": "three_months",
+          "period": "twelve_months",
           "unit": "percent_change",
-          "value": 2.50782625,
+          "value": 6.82340915,
           "direction": "up",
-          "baseline_date": "2026-07-01",
-          "baseline_value": 729915.0
+          "baseline_date": "2025-10-01",
+          "baseline_value": 700427.0
         }
       }
     },
@@ -705,7 +705,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -717,12 +717,12 @@
           "baseline_value": 102.6785
         },
         "secondary": {
-          "period": "three_months",
+          "period": "twelve_months",
           "unit": "percent_change",
-          "value": 0.03316759,
+          "value": 1.65938839,
           "direction": "up",
-          "baseline_date": "2026-07-01",
-          "baseline_value": 102.2082
+          "baseline_date": "2025-10-01",
+          "baseline_value": 100.5732
         }
       }
     },
@@ -734,7 +734,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -746,12 +746,12 @@
           "baseline_value": 1191.0
         },
         "secondary": {
-          "period": "three_months",
+          "period": "twelve_months",
           "unit": "percent_change",
-          "value": -4.38276114,
-          "direction": "down",
-          "baseline_date": "2026-07-01",
-          "baseline_value": 1369.0
+          "value": 2.82796544,
+          "direction": "up",
+          "baseline_date": "2025-10-01",
+          "baseline_value": 1273.0
         }
       }
     },
@@ -763,7 +763,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -792,7 +792,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -821,7 +821,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -844,30 +844,30 @@
     },
     "spread10_3m": {
       "label": "10-year minus 3-month spread",
-      "value": 0.74,
+      "value": 0.67,
       "unit": "percentage points",
-      "observation_date": "2026-12-03",
+      "observation_date": "2026-12-04",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "status": "decreased",
+      "delta": -0.07,
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": 0.0,
-          "direction": "unchanged",
-          "baseline_date": "2026-12-02",
+          "value": -7.0,
+          "direction": "down",
+          "baseline_date": "2026-12-03",
           "baseline_value": 0.74
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": 23.0,
+          "value": 8.0,
           "direction": "up",
-          "baseline_date": "2026-11-25",
-          "baseline_value": 0.51
+          "baseline_date": "2026-11-27",
+          "baseline_value": 0.59
         }
       }
     },
@@ -879,7 +879,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -908,7 +908,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -920,12 +920,12 @@
           "baseline_value": 3.48
         },
         "secondary": {
-          "period": "seven_calendar_days",
+          "period": "one_calendar_month",
           "unit": "bps",
-          "value": -29.0,
-          "direction": "down",
-          "baseline_date": "2026-11-26",
-          "baseline_value": 3.77
+          "value": 8.0,
+          "direction": "up",
+          "baseline_date": "2026-11-03",
+          "baseline_value": 3.4
         }
       }
     },
@@ -937,7 +937,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -966,7 +966,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -995,7 +995,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1024,7 +1024,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1053,7 +1053,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1082,7 +1082,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1111,7 +1111,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1140,7 +1140,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1169,7 +1169,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1198,7 +1198,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1227,7 +1227,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1256,7 +1256,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1285,7 +1285,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
       "delta": 0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-04T22:08:01.751110+00:00",
+      "retrieved_at": "2026-12-04T22:14:25.539997+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {

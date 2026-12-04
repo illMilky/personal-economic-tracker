@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/4 05:08 PM EST  
+**Last checked:** 12/4 05:14 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -33,8 +33,8 @@
   Observation: 10/1 · — No change
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.98%** — Six-month inflation compounded annually.  
   Observation: 10/1 · — No change
-- **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.15%** — Market inflation compensation over five years.  
-  Observation: 12/3 · — No change
+- **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.12%** — Market inflation compensation over five years.  
+  Observation: 12/4 · ↓ Decreased (-0.03)
 
 ## 03 — Labor Market & Employment
 
@@ -80,8 +80,8 @@
   Observation: 12/3 · — No change
 - **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.22 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/4 · — No change
-- **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.74 pp** — Yield curve slope; negative means inversion.  
-  Observation: 12/3 · — No change
+- **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.67 pp** — Yield curve slope; negative means inversion.  
+  Observation: 12/4 · ↓ Decreased (-0.07)
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.93%** — Overnight Treasury-secured funding rate.  
   Observation: 12/3 · — No change
 - **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.48 pp** — Extra yield on below-investment-grade corporate bonds.  
@@ -97,8 +97,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,405.98 index points** — Large-cap US equity index.  
   Observation: 12/3 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.39 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/4 · ↑ Increased (+0.056)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.35 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/4 · ↓ Decreased (-0.041)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.72 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/1 · — No change
 
