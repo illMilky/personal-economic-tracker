@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "notes": [
     "Compare distinct observation periods, never refresh timestamps. Do not substitute missing baselines with zero.",
     "Daily baseline is previous available observation; weekly trend uses last observation on or before seven calendar days earlier. Silver uses saved daily snapshots, not fabricated historical quotes.",
@@ -8,12 +8,13 @@
     "Real policy rate is a monthly inflation-based proxy with potentially changing daily policy input; retain both input dates in future calculations.",
     "Potential GDP projections must be excluded from realized-period comparisons. Revisions are separate from period changes.",
     "Percent change requires nonzero baseline; scale applies to absolute differences only.",
-    "Display classifications are independent of stored calculations; supporting and value-only fields are not deleted. GDPNow secondary comparison is intentionally not applicable. New period identifiers require engine support before activation."
+    "Display classifications are independent of stored calculations; supporting and value-only fields are not deleted. GDPNow secondary comparison is intentionally not applicable. New period identifiers require engine support before activation.",
+    "Policy primary is the latest published FOMC decision; actual rate change is separately exported. Comparison date is not an official effective date."
   ],
   "metrics": {
     "fed_lower": {
       "frequency": "policy",
-      "primary": "previous_distinct_decision",
+      "primary": "last_fomc_decision",
       "secondary": "year_start",
       "delta_unit": "bps",
       "scale": 100,
@@ -24,7 +25,7 @@
     },
     "fed_upper": {
       "frequency": "policy",
-      "primary": "previous_distinct_decision",
+      "primary": "last_fomc_decision",
       "secondary": "year_start",
       "delta_unit": "bps",
       "scale": 100,
@@ -35,7 +36,7 @@
     },
     "fed_midpoint": {
       "frequency": "policy",
-      "primary": "previous_distinct_decision",
+      "primary": "last_fomc_decision",
       "secondary": "year_start",
       "delta_unit": "bps",
       "scale": 100,
