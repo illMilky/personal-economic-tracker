@@ -291,11 +291,39 @@ for key,m in metrics.items():
     event={"metric":key,"label":m.get("label"),"unit":m.get("unit"),"source":m.get("source"),"value":m.get("value"),**activity}
     event["value_is_stale"]=bool(m.get("stale"))
     events.append(event)
+# Reconcile raw FRED observations, including periods older than the latest.
+# Retain dates absent from a later response; absence alone is not a revision.
+baseline_path=DATA/"fred_observations.json"
+baseline=json.loads(baseline_path.read_text()) if baseline_path.exists() else {}
+reconciliation={"baseline_series":0,"checked_series":0,"historical_revisions":0,"errors":{}}
+for key,_,_,_ in SOURCES:
+    m=metrics[key]
+    source=m.get("source","")
+    if m.get("stale") or not source.startswith("https://fred.stlouisfed.org/graph/fredgraph.csv?id="): continue
+    series=source.split("id=")[-1]
+    try:
+        rows,_=fred_rows(series)
+        incoming={d:v for d,v in rows if d<=ET.date().isoformat()}
+        if not incoming: raise ValueError("No eligible observations")
+        previous_rows=baseline.get(series,{}).get("observations",{})
+        reconciliation["checked_series"]+=1
+        if not previous_rows: reconciliation["baseline_series"]+=1
+        for day,value in sorted(incoming.items()):
+            if day not in previous_rows or value==previous_rows[day]: continue
+            # Latest same-period changes are already recorded by the activity classifier.
+            if day==m.get("observation_date") and m["activity"]["type"] in ("observed_revision","forecast_update"): continue
+            kind="historical_forecast_update" if key=="gdpnow" else "historical_revision"
+            events.append({"metric":key,"series":series,"label":m["label"],"unit":m["unit"],"source":source,"type":kind,"detected_at":NOW.isoformat(),"observation_date":day,"previous_observation_date":day,"previous_value":previous_rows[day],"value":value,"value_change":value-previous_rows[day],"value_is_stale":False})
+            reconciliation["historical_revisions"]+=1
+        baseline[series]={"checked_at":NOW.isoformat(),"observations":{**previous_rows,**incoming}}
+    except Exception as exc:
+        reconciliation["errors"][series]=str(exc)[:160]
+baseline_path.write_text(json.dumps(baseline,sort_keys=True,separators=(",",":"),allow_nan=False)+"\n")
 with ledger.open("a",encoding="utf-8") as stream:
     for event in events:
         stream.write(json.dumps(event,ensure_ascii=False,allow_nan=False)+"\n")
 
-payload={"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
+payload={"historical_reconciliation":reconciliation,"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
 with HISTORY.open("a",newline="") as f:
