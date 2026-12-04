@@ -60,7 +60,9 @@ jobs:
           if [ -f data/latest.json ]; then cp data/latest.json "$RUNNER_TEMP/economic-prior.json"; fi
       - name: Run offline economic activity regression tests
         if: steps.schedule.outputs.run == 'true'
-        run: python scripts/test_activity.py
+        run: |
+          python scripts/test_activity.py
+          python scripts/test_export_uts.py
       - name: Refresh economic data and README
         id: refresh
         if: steps.schedule.outputs.run == 'true'
