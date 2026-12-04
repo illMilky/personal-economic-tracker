@@ -265,11 +265,13 @@ for key,m in metrics.items():
     changed=isinstance(value,(int,float)) and isinstance(prev,(int,float)) and abs(value-prev)>1e-9
     if m.get("stale") or value is None: kind="source_error"
     elif prev is None or not prev_obs: kind="first_observation"
+    elif not obs: kind="invalid_observation"
     elif obs>prev_obs: kind="new_observation"
     elif obs<prev_obs: kind="observation_regression"
     elif changed and key=="gdpnow": kind="forecast_update"
     elif changed and key=="silver": kind="quote_update"
     elif changed: kind="observed_revision"
+    elif prior.get("stale"): kind="source_recovery"
     else: kind="unchanged"
     m["activity"]={"type":kind,"detected_at":NOW.isoformat(),"observation_date":obs,"previous_observation_date":prev_obs,"previous_value":prev,"value_change":round(value-prev,10) if changed and not m.get("stale") else None}
     if kind=="unchanged":
