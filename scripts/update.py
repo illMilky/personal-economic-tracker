@@ -323,7 +323,35 @@ with ledger.open("a",encoding="utf-8") as stream:
     for event in events:
         stream.write(json.dumps(event,ensure_ascii=False,allow_nan=False)+"\n")
 
-payload={"historical_reconciliation":reconciliation,"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
+# Freshness is a calendar-age heuristic, not an official release calendar.
+import math
+freshness_limits={"daily":(3,7),"policy":(3,7),"weekly":(10,21),"monthly":(45,75),"quarterly":(120,180)}
+quality_summary={}
+for key,m in metrics.items():
+    frequency=registry[key]["frequency"]
+    flags=[]
+    age=None
+    retrieval_age=None
+    try:
+        age=(ET.date()-date.fromisoformat(m["observation_date"])).days
+        if frequency!="nowcast" and age<0: flags.append("future_observation")
+    except (ValueError,TypeError,KeyError): flags.append("missing_or_invalid_date")
+    value=m.get("value")
+    if not isinstance(value,(int,float)) or not math.isfinite(value): flags.append("missing_or_invalid_value")
+    if m["activity"]["type"]=="observation_regression": flags.append("observation_regression")
+    try:
+        retrieval_age=max(0,int((NOW-datetime.fromisoformat(m["retrieved_at"])).total_seconds()))
+    except (ValueError,TypeError,KeyError): pass
+    if m.get("stale"): state="source_error"
+    elif flags: state="quality_warning"
+    elif frequency=="nowcast": state="forecast_freshness_unverified"
+    else:
+        normal,limit=freshness_limits[frequency]
+        state="current" if age<=normal else "within_extended_cycle" if age<=limit else "age_warning"
+    m["quality"]={"state":state,"frequency":frequency,"observation_age_days":age,"retrieval_age_seconds":retrieval_age,"flags":flags,"age_warning_after_days":freshness_limits.get(frequency,(None,None))[1],"method":"calendar_age_heuristic"}
+    quality_summary[state]=quality_summary.get(state,0)+1
+
+payload={"quality_summary":quality_summary,"historical_reconciliation":reconciliation,"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
 with HISTORY.open("a",newline="") as f:
