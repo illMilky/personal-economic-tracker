@@ -279,6 +279,22 @@ for key,m in metrics.items():
     else:
         m["last_activity"]=prior.get("last_activity")
 
+# Append only observed events; retain original snapshots in history.csv.
+ledger=DATA/"activity.jsonl"
+events=[]
+for key,m in metrics.items():
+    activity=m["activity"]
+    kind=activity["type"]
+    if kind=="unchanged": continue
+    prior=old.get(key,{})
+    if kind=="source_error" and prior.get("stale"): continue
+    event={"metric":key,"label":m.get("label"),"unit":m.get("unit"),"source":m.get("source"),"value":m.get("value"),**activity}
+    event["value_is_stale"]=bool(m.get("stale"))
+    events.append(event)
+with ledger.open("a",encoding="utf-8") as stream:
+    for event in events:
+        stream.write(json.dumps(event,ensure_ascii=False,allow_nan=False)+"\n")
+
 payload={"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
