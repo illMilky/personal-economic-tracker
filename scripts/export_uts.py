@@ -25,7 +25,7 @@ def build(report, previous, failed=False, native_previous=None):
     for key,m in report["metrics"].items():
         sid = "silver_spot" if key=="silver" else "fred_"+SERIES[key].lower()
         url = m.get("source") or ("https://api.gold-api.com/price/XAG" if key=="silver" else FRED+SERIES[key])
-        sources[sid] = dict(id=sid,name="Gold API indicative silver quote" if key=="silver" else "FRED "+SERIES[key],url=url)
+        sources[sid] = dict(id=sid,name="Gold API indicative silver quote" if key=="silver" else "FRED "+SERIES[key],url=url if key=="silver" else FRED+SERIES[key])
         if key in DERIVED:
             name, url = DERIVED[key]
             sid = "derived_"+key
@@ -57,6 +57,13 @@ def build(report, previous, failed=False, native_previous=None):
     last_success = stamp if status=="healthy" else previous.get("last_successful_update")
     if last_success is None and native_previous and not native_previous.get("fomc_calendar_error") and native_previous.get("metrics") and all(not m.get("stale") for m in native_previous["metrics"].values()):
         last_success = utc(native_previous["last_checked_utc"])
+    # Tracker-specific extension: retain the universal 1.0.0 envelope.
+    registry = json.loads((ROOT/"config/delta_registry.json").read_text())
+    presentation = {}
+    for key, m in report["metrics"].items():
+        rule = registry["metrics"][key]
+        presentation[key] = {"frequency":rule["frequency"],"display":rule["display"],"delta_unit":rule["delta_unit"],"period_deltas":None if failed or m.get("stale") else m.get("period_deltas"),"last_actual_rate_change":None if failed or m.get("stale") else m.get("last_actual_rate_change"),"three_month_average_jobs":None if failed or m.get("stale") else m.get("three_month_average_jobs")}
+    report = {**report,"economic_presentation":{"version":1,"registry_version":registry["version"],"metrics":presentation,"legacy_delta_semantics":"change_since_previous_retrieval"}}
     return dict(schema_version="1.0.0",tracker_id="personal-economic",tracker_name="Personal Economic Tracker",last_checked_at=now,last_successful_update=last_success,status=status,sources=list(sources.values()),metrics=metrics,changes=changes,events=events,data=report,errors=errors)
 def main():
     previous = json.loads(TARGET.read_text()) if TARGET.exists() else {}
