@@ -126,7 +126,7 @@ try:
     if len(vals)<13: raise ValueError("Insufficient history")
     pce_date,latest=vals[-1]
     for key,label,base in [("core_pce_yoy","Core PCE inflation (YoY)",vals[-13][1]),("core_pce_mom","Core PCE inflation (MoM)",vals[-2][1])]:
-        value=round((latest/base-1)*100,3)
+        value= (latest/base-1)*100
         prior=old.get(key,{})
         old_value=prior.get("value")
         delta=round(value-old_value,3) if isinstance(old_value,(int,float)) else None
@@ -171,6 +171,19 @@ def difference(a,b):
     y,e,w=current(b)
     return x-y,min(d,e),u
 
+def real_policy_month_end():
+    from calendar import monthrange
+    inflation_value,obs,_=current("headline_pce_yoy")
+    y,m=map(int,obs[:7].split("-"))
+    end=f"{y:04d}-{m:02d}-{monthrange(y,m)[1]:02d}"
+    lower,url=fred_rows("DFEDTARL")
+    upper,_=fred_rows("DFEDTARU")
+    a,b=dict(lower),dict(upper)
+    day=max(d for d in a.keys() & b.keys() if d<=end)
+    from datetime import date
+    if (date.fromisoformat(end)-date.fromisoformat(day)).days>7: raise ValueError("Month-end target unavailable")
+    return (a[day]+b[day])/2-inflation_value,obs,url
+
 def payroll_growth():
     vals,url=fred_rows("PAYEMS")
     return round((vals[-1][1]-vals[-2][1])*1000),vals[-1][0],url
@@ -190,7 +203,7 @@ for key,label,series,months,power in [
     derived(key,label,"percent",lambda s=series,m=months,p=power:inflation(s,m,p))
 derived("fed_midpoint","Federal funds target midpoint","percent",midpoint)
 derived("inflation_gap","Headline PCE minus 2% objective","percentage points",lambda:(current("headline_pce_yoy")[0]-2,current("headline_pce_yoy")[1],current("headline_pce_yoy")[2]))
-derived("real_policy_rate","Backward-looking real policy rate proxy","percent",lambda:difference("fed_midpoint","headline_pce_yoy"))
+derived("real_policy_rate","Backward-looking real policy rate proxy","percent",real_policy_month_end)
 derived("payroll_growth","Monthly payroll change","jobs",payroll_growth)
 # Output gap deliberately deferred until compatible chained-dollar bases are verified.
 
