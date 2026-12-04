@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "notes": [
     "Compare distinct observation periods, never refresh timestamps. Do not substitute missing baselines with zero.",
     "Daily baseline is previous available observation; weekly trend uses last observation on or before seven calendar days earlier. Silver uses saved daily snapshots, not fabricated historical quotes.",
@@ -582,7 +582,7 @@
         "periods": [
           "primary"
         ],
-        "context": "forecast quarter and verified release dates"
+        "context": "forecast quarter and tracker retrieval dates; official release dates not inferred"
       }
     }
   }
