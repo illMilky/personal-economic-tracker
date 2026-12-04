@@ -23,6 +23,11 @@ def calculate(value, observed, rows, rule):
         if period=="four_weeks": return before(d-timedelta(days=28),0)
         if period=="previous_month": return month(1)
         if period=="three_months": return month(3)
+        if period=="twelve_months": return month(12)
+        if period=="one_calendar_month":
+            import calendar
+            t=shift_month(d,1)
+            return before(t.replace(day=min(d.day,calendar.monthrange(t.year,t.month)[1])),7)
         if period=="previous_quarter": return month(3)
         if period=="four_quarters": return month(12)
         if period=="previous_distinct_decision":
