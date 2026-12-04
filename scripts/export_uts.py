@@ -1,5 +1,6 @@
 """Export native economic observations without changing collection or reports."""
 import json
+import hashlib
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -37,9 +38,38 @@ def build(report, previous, failed=False, native_previous=None):
         metrics.append(dict(id=key,label=m["label"],value=value,unit=m["unit"],previous_value=prior,delta=delta,observation_date=m.get("observation_date"),source_id=sid,status=("missing" if value is None else "stale") if stale else "current"))
         if stale:
             errors.append(dict(code="source_unavailable",message="Metric refresh unsuccessful: "+key,source_id=sid,occurred_at=now))
-        elif not same and prior is not None and delta != 0:
-            revised = key!="silver" and m.get("observation_date")==prior_native.get(key,{}).get("observation_date")
-            changes.append(dict(id=key+":"+stamp,title=m["label"]+" changed",kind="revised" if revised else "modified",detected_at=stamp,source_id=sid,record_id=key))
+    # Export only ledger events from this observation check; stable IDs on replay.
+    activity_events = []
+    ledger = ROOT/"data/activity.jsonl"
+    metric_sources = {m["id"]:m["source_id"] for m in metrics}
+    kinds = {"first_observation":"added","new_observation":"modified","observed_revision":"revised","historical_revision":"revised","forecast_update":"modified","historical_forecast_update":"modified","quote_update":"modified","source_error":"modified","source_recovery":"modified","observation_regression":"modified","invalid_observation":"modified"}
+    seen = set()
+    if ledger.exists() and not failed:
+        with ledger.open(encoding="utf-8") as stream:
+            for line in stream:
+                if not line.strip(): continue
+                event = json.loads(line)
+                if utc(event["detected_at"]) != stamp: continue
+                key, kind = event["metric"], event["type"]
+                if key not in metric_sources or kind not in kinds: continue
+                eid = "economic:"+hashlib.sha256(json.dumps(event,sort_keys=True).encode()).hexdigest()[:32]
+                if eid in seen: continue
+                seen.add(eid)
+                sid = metric_sources[key]
+                if event.get("series"):
+                    sid = "fred_"+event["series"].lower()
+                    sources[sid] = dict(id=sid,name="FRED "+event["series"],url=FRED+event["series"])
+                activity_events.append({**event,"id":eid,"source_id":sid})
+                changes.append(dict(id=eid,title=event["label"]+" — "+kind.replace("_"," "),kind=kinds[kind],detected_at=stamp,source_id=sid,record_id=key))
+    for key,m in report["metrics"].items():
+        quality = m.get("quality") or {}
+        if not failed and not m.get("stale") and quality.get("state") in ("quality_warning","age_warning"):
+            errors.append(dict(code=quality["state"],message="Metric quality warning: "+key,source_id=metric_sources[key],occurred_at=stamp))
+    if not failed:
+        for series,message in report.get("historical_reconciliation",{}).get("errors",{}).items():
+            sid = "fred_"+series.lower()
+            sources[sid] = dict(id=sid,name="FRED "+series,url=FRED+series)
+            errors.append(dict(code="historical_reconciliation_error",message=series+": "+message,source_id=sid,occurred_at=stamp))
     calendar_failed = failed or bool(report.get("fomc_calendar_error"))
     if calendar_failed:
         errors.append(dict(code="calendar_unavailable",message="FOMC calendar refresh unsuccessful; retained dates may be stale.",source_id="fomc",occurred_at=now))
@@ -63,7 +93,17 @@ def build(report, previous, failed=False, native_previous=None):
     for key, m in report["metrics"].items():
         rule = registry["metrics"][key]
         presentation[key] = {"frequency":rule["frequency"],"display":rule["display"],"delta_unit":rule["delta_unit"],"period_deltas":None if failed or m.get("stale") else m.get("period_deltas"),"last_actual_rate_change":None if failed or m.get("stale") else m.get("last_actual_rate_change"),"three_month_average_jobs":None if failed or m.get("stale") else m.get("three_month_average_jobs")}
-    report = {**report,"economic_presentation":{"version":1,"registry_version":registry["version"],"metrics":presentation,"legacy_delta_semantics":"change_since_previous_retrieval"}}
+    quality_records = {}
+    for key,m in report["metrics"].items():
+        quality = dict(m.get("quality") or {})
+        if failed:
+            quality["state"] = "source_error"
+        quality_records[key] = {"quality":quality,"activity":None if failed else m.get("activity"),"last_activity":m.get("last_activity")}
+    quality_counts = {}
+    for record in quality_records.values():
+        state = record["quality"].get("state","unknown")
+        quality_counts[state] = quality_counts.get(state,0)+1
+    report = {**report,"economic_activity":{"version":1,"scope":"latest_observation_check","detected_at":stamp,"refresh_failed":failed,"events":activity_events,"metrics":quality_records,"quality_summary":quality_counts,"historical_reconciliation":None if failed else report.get("historical_reconciliation")},"economic_presentation":{"version":1,"registry_version":registry["version"],"metrics":presentation,"legacy_delta_semantics":"change_since_previous_retrieval"}}
     return dict(schema_version="1.0.0",tracker_id="personal-economic",tracker_name="Personal Economic Tracker",last_checked_at=now,last_successful_update=last_success,status=status,sources=list(sources.values()),metrics=metrics,changes=changes,events=events,data=report,errors=errors)
 def main():
     previous = json.loads(TARGET.read_text()) if TARGET.exists() else {}
