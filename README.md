@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/4 04:53 PM EST  
+**Last checked:** 12/4 05:01 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -39,17 +39,17 @@
 ## 03 — Labor Market & Employment
 
 - **[Unemployment rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE): 4.00%** — Share of labor force unemployed.  
-  Observation: 11/1 · ↓ Decreased (-0.1)
+  Observation: 11/1 · — No change
 - **[Nonfarm payrolls](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): 159,209 thousand jobs** — Total nonfarm employment.  
-  Observation: 11/1 · ↓ Decreased (-84)
+  Observation: 11/1 · — No change
 - **[Monthly payroll change](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): -6,000 jobs** — Net jobs added or lost in a month.  
-  Observation: 11/1 · ↓ Decreased (-171000)
+  Observation: 11/1 · — No change
 - **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 181,000 claims** — New unemployment insurance claims.  
   Observation: 11/28 · — No change
 - **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,730,000 claims** — Ongoing unemployment insurance claims.  
   Observation: 11/21 · — No change
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): -0.03 pp** — Historical recession signal triggered at 0.50 pp.  
-  Observation: 11/1 · ↓ Decreased (-0.03)
+  Observation: 11/1 · — No change
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
   Observation: 10/1 · — No change
 - **[Employment Cost Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV): 178.57 index** — Employer compensation cost index.  
@@ -73,21 +73,21 @@
 ## 05 — Financial Conditions & Economic Stress
 
 - **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.34%** — Short-term government yield.  
-  Observation: 12/3 · ↑ Increased (+0.01)
+  Observation: 12/3 · — No change
 - **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.86%** — Yield sensitive to expected policy rates.  
   Observation: 12/3 · — No change
 - **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 5.08%** — Long-term government yield.  
-  Observation: 12/3 · ↑ Increased (+0.01)
+  Observation: 12/3 · — No change
 - **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.22 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/3 · — No change
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.74 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/3 · — No change
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.93%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/3 · ↓ Decreased (-0.06)
+  Observation: 12/3 · — No change
 - **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.48 pp** — Extra yield on below-investment-grade corporate bonds.  
   Observation: 12/3 · — No change
 - **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 18.46 index points** — Expected 30-day equity volatility.  
-  Observation: 12/3 · ↑ Increased (+0.08)
+  Observation: 12/3 · — No change
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.407 index** — Positive means tighter-than-average financial conditions.  
   Observation: 11/27 · — No change
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.143 index** — Positive means above-average financial stress.  
@@ -96,9 +96,9 @@
 ## 06 — Financial Markets & Commodities
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,405.98 index points** — Large-cap US equity index.  
-  Observation: 12/3 · ↑ Increased (+4.72)
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.33 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/4 · ↑ Increased (+2.6655)
+  Observation: 12/3 · — No change
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.34 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/4 · ↑ Increased (+0.0075)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.72 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/1 · — No change
 
