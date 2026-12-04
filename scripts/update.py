@@ -230,6 +230,10 @@ except Exception as exc:
     meetings=previous.get("fomc_meetings",[])
     calendar_error=str(exc)[:160]
 
+from deltas import apply as apply_period_deltas
+registry=json.loads((ROOT/"config/delta_registry.json").read_text())["metrics"]
+apply_period_deltas(metrics,registry,HISTORY,fred_rows,ET.date().isoformat())
+
 payload={"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
