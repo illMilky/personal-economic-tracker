@@ -368,10 +368,33 @@ def fmt(key,digits=2):
     v=m.get("value")
     if v is None: return "Unavailable"
     return f"{v:,.{digits}f}"
+def delta_text(d):
+    if not d: return "Unavailable"
+    labels={"last_fomc_decision":"Last decision","year_start":"YTD","previous_available_day":"1D","seven_calendar_days":"1W","previous_week":"1W","four_weeks":"4W","previous_month":"1M","three_months":"3M","twelve_months":"1Y","one_calendar_month":"1M","previous_quarter":"1Q","four_quarters":"1Y","previous_update_same_target_quarter":"Previous forecast","previous_distinct_decision":"Last actual change"}
+    label=labels.get(d.get("period"),d.get("period","Comparison"))
+    v=d.get("value")
+    if v is None: return label+": unavailable"
+    unit={"percent_change":"%","pp":" pp","bps":" bps","jobs":" jobs","index_units":" index units","index_points":" points","absolute":""}.get(d.get("unit")," "+str(d.get("unit","")))
+    arrow="↑" if v>0 else "↓" if v<0 else "—"
+    number=f"{abs(v):,.2f}".rstrip("0").rstrip(".")
+    return f"{label}: {arrow} {number}{unit}"
 def change(key):
     m=metrics[key]
-    if m.get("stale"): return "⚠️ Source unavailable / last known value"
-    return {"new":"🆕 First reading","unchanged":"— No change","increased":"↑ Increased","decreased":"↓ Decreased"}.get(m["status"],"Unknown")+(f" ({m['delta']:+g})" if m.get("delta") not in (None,0) else "")
+    if m.get("stale"): return "⚠ Source unavailable / last known value"
+    rule=registry[key]["display"]
+    deltas=m.get("period_deltas",{})
+    parts=[delta_text(deltas.get(p)) for p in rule["periods"]]
+    context=rule.get("context","")
+    if key=="payroll_growth" and m.get("three_month_average_jobs") is not None:
+        parts.append(f"3M average: {m['three_month_average_jobs']:+,.0f} jobs/month")
+    if key=="sahm": parts.append("Trigger: 0.50 pp")
+    if key=="inflation_gap": parts.append("Objective: 2%")
+    if key in ("spread10_2","spread10_3m","nfci","stlfsi"): parts.append("Reference: 0")
+    if key=="effr" and not any(metrics[k].get("stale") for k in ("fed_lower","fed_upper")): parts.append("Target: "+fed)
+    if key=="sofr" and not metrics["effr"].get("stale") and metrics["effr"].get("value") is not None and m.get("value") is not None: parts.append(f"vs EFFR: {(m['value']-metrics['effr']['value'])*100:+.1f} bps")
+    state=m.get("quality",{}).get("state")
+    if state in ("age_warning","quality_warning","forecast_freshness_unverified"): parts.append(state.replace("_"," "))
+    return " · ".join(parts)
 def line(label,key,digits=2):
     m=metrics[key]
     source=m.get("source")
@@ -379,7 +402,7 @@ def line(label,key,digits=2):
     date=m.get("observation_date") or "—"
     return f"| {name} | {fmt(key,digits)} | {change(key)} | {date} |"
 fed=f"{fmt('fed_lower')}%–{fmt('fed_upper')}%" if metrics["fed_lower"].get("value") is not None and metrics["fed_upper"].get("value") is not None else "Unavailable"
-fed_status="— No change" if metrics["fed_lower"]["status"]=="unchanged" and metrics["fed_upper"]["status"]=="unchanged" else f"Lower: {change('fed_lower')}; Upper: {change('fed_upper')}"
+fed_status="⚠ Source unavailable" if any(metrics[k].get("stale") for k in ("fed_lower","fed_upper","fed_midpoint")) else " · ".join(delta_text(metrics["fed_midpoint"].get("period_deltas",{}).get(p)) for p in ("primary","secondary"))
 fed_date=metrics["fed_upper"].get("observation_date") or "—"
 meeting_rows="\n".join(f"| {m['start']} to {m['end']} | {'Yes' if m['projections'] else 'No / not indicated'} | [Official calendar]({CALENDAR_URL}) |" for m in meetings)
 if not meeting_rows: meeting_rows="| Unavailable | — | [Official calendar]("+CALENDAR_URL+") |"
@@ -395,6 +418,7 @@ def render_sections():
         if heading.startswith("02"):
             out.append("- **[Fed inflation objective](https://www.federalreserve.gov/monetarypolicy.htm): 2%** — Longer-run headline PCE inflation objective.")
         for key,desc in entries:
+            if registry[key]["display"]["classification"]=="supporting": continue
             m=metrics[key]
             unit=m.get("unit","")
             suffix="%" if unit=="percent" else " pp" if unit=="percentage points" else " "+unit
@@ -403,14 +427,14 @@ def render_sections():
             reading="Unavailable" if value is None else f"{value:,.{digits}f}"+suffix
             label=m["label"]
             name=f"[{label}]({m['source']})" if m.get("source") else label
-            out.append(f"- **{name}: {reading}** — {desc}  \n  Observation: {m.get('observation_date') or '—'} · {change(key)}")
+            out.append(f"- **{name}: {reading}** — {desc}  \n  Observation: {m.get('observation_date') or '—'}{(' · '+change(key)) if change(key) else ''}")
         out.append("")
     return "\n".join(out)
 report=f"""# Personal Economic Tracker
 
 **Last checked:** {payload['last_checked_eastern']}  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
-**Data policy:** No estimated values. Stale and unavailable readings are identified.
+**Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
 {render_sections()}
 
@@ -432,8 +456,8 @@ report=f"""# Personal Economic Tracker
 
 ## How to interpret changes
 
-- ↑ / ↓ means the retrieved numeric value changed since the last successful check.
-- — means the numeric value did not change.
+- ↑ / ↓ indicates movement over the labeled economic comparison period, not since the last refresh.
+- — indicates zero movement over that period. Unavailable comparisons are not estimated.
 - ⚠️ means the latest fetch failed; any displayed value is **stale**.
 - Observation date is when the underlying data applies, **not** the time this script checked.
 - FRED's S&P 500 series may lag live market prices; silver is an indicative spot quote, not a guaranteed executable price.
@@ -442,7 +466,7 @@ report=f"""# Personal Economic Tracker
 
 ## Official data publication frequency
 
-The tracker **checks four times daily**, but that does not mean the underlying data is published twice daily.
+The tracker **checks four times daily**, but publication frequency varies by series.
 
 | Metric | How often new data is published | Important detail |
 |---|---|---|
@@ -466,6 +490,8 @@ The report compares saved observations from the preceding seven days and include
 
 - [Latest machine-readable data](data/latest.json)
 - [Historical readings](data/history.csv)
+- [Activity and revision ledger](data/activity.jsonl)
+- [Standardized UTS export](integration/latest.json)
 - [Update workflow](.github/workflows/update.yml)
 - [Official FRED data portal](https://fred.stlouisfed.org/)
 
