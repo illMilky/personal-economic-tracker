@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/4 05:36 AM EST  
+**Last checked:** 12/4 06:31 AM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -34,7 +34,7 @@
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.98%** — Six-month inflation compounded annually.  
   Observation: 10/1 · — No change
 - **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.15%** — Market inflation compensation over five years.  
-  Observation: 12/3 · ↓ Decreased (-0.04)
+  Observation: 12/3 · — No change
 
 ## 03 — Labor Market & Employment
 
@@ -97,8 +97,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,401.26 index points** — Large-cap US equity index.  
   Observation: 12/2 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 43.48 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/4 · ↓ Decreased (-2.4535)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 43.67 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/4 · ↑ Increased (+0.189)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.72 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/1 · — No change
 
