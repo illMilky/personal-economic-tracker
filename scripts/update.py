@@ -255,6 +255,30 @@ from deltas import apply as apply_period_deltas
 registry=json.loads((ROOT/"config/delta_registry.json").read_text())["metrics"]
 apply_period_deltas(metrics,registry,HISTORY,fred_rows,ET.date().isoformat())
 
+# Activity describes observed changes, not official release timestamps.
+for key,m in metrics.items():
+    prior=old.get(key,{})
+    value=m.get("value")
+    prev=prior.get("value")
+    obs=m.get("observation_date")
+    prev_obs=prior.get("observation_date")
+    changed=isinstance(value,(int,float)) and isinstance(prev,(int,float)) and abs(value-prev)>1e-9
+    if m.get("stale") or value is None: kind="source_error"
+    elif prev is None or not prev_obs: kind="first_observation"
+    elif obs>prev_obs: kind="new_observation"
+    elif obs<prev_obs: kind="observation_regression"
+    elif changed and key=="gdpnow": kind="forecast_update"
+    elif changed and key=="silver": kind="quote_update"
+    elif changed: kind="observed_revision"
+    else: kind="unchanged"
+    m["activity"]={"type":kind,"detected_at":NOW.isoformat(),"observation_date":obs,"previous_observation_date":prev_obs,"previous_value":prev,"value_change":round(value-prev,10) if changed and not m.get("stale") else None}
+    if kind=="unchanged":
+        m["last_activity"]=prior.get("last_activity")
+    elif kind!="source_error":
+        m["last_activity"]=m["activity"].copy()
+    else:
+        m["last_activity"]=prior.get("last_activity")
+
 payload={"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
