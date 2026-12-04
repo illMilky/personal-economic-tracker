@@ -57,10 +57,32 @@ def saved_rows(path):
                 except (ValueError,TypeError,KeyError): continue
     return out
 
+def nowcast_delta(m,rule,history):
+    item={"period":rule["primary"],"unit":"pp","value":None,"direction":"unavailable","baseline_date":None,"baseline_value":None}
+    secondary={**item,"period":"not_applicable","direction":"not_applicable"}
+    if not m.get("stale") and m.get("value") is not None and history.exists():
+        snapshots=[]
+        with history.open(newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("metric")!="gdpnow" or r.get("observation_date")!=m.get("observation_date") or r.get("stale","").lower() in ("true","1"): continue
+                try:
+                    v=float(r["value"])
+                    if math.isfinite(v): snapshots.append((r["checked_utc"],v))
+                except (ValueError,TypeError,KeyError): continue
+        for checked,v in sorted(snapshots,reverse=True):
+            if abs(v-m["value"])<=1e-9: continue
+            change=round(m["value"]-v,8)
+            item.update(value=change,direction="up" if change>0 else "down",baseline_date=checked[:10],baseline_value=v,baseline_date_type="tracker_retrieval",baseline_checked_utc=checked)
+            break
+    return {"primary":item,"secondary":secondary}
+
 def apply(metrics,registry,history,fred_rows,as_of):
     saved=saved_rows(history)
     for key,m in metrics.items():
         rule=registry[key]
+        if key=="gdpnow":
+            m["period_deltas"]=nowcast_delta(m,rule,history)
+            continue
         observed=m.get("observation_date")
         rows=saved.get(key,{}).copy()
         # Direct FRED series use the already cached official observations.
