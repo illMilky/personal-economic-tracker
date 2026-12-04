@@ -18,7 +18,7 @@ def calculate(value, observed, rows, rule):
         return max((k for k in rows if (k.year,k.month)==(t.year,t.month)),default=None)
     def baseline(period):
         if period=="previous_available_day": return before(d-timedelta(days=1),7)
-        if period=="seven_calendar_days": return before(d-timedelta(days=7),7)
+        if period=="seven_calendar_days": return before(d-timedelta(days=7),3)
         if period=="previous_week": return before(d-timedelta(days=7),0)
         if period=="four_weeks": return before(d-timedelta(days=28),0)
         if period=="previous_month": return month(1)
@@ -27,7 +27,7 @@ def calculate(value, observed, rows, rule):
         if period=="one_calendar_month":
             import calendar
             t=shift_month(d,1)
-            return before(t.replace(day=min(d.day,calendar.monthrange(t.year,t.month)[1])),7)
+            return before(t.replace(day=min(d.day,calendar.monthrange(t.year,t.month)[1])),3)
         if period=="previous_quarter": return month(3)
         if period=="four_quarters": return month(12)
         if period=="previous_distinct_decision":
@@ -155,6 +155,13 @@ def apply(metrics,registry,history,fred_rows,as_of):
                     rows[day]=(v-base)*1000 if key=="payroll_growth" else ((v/base)**(12/n if n in (3,6) else 1)-1)*100-(2 if key=="inflation_gap" else 0)
         except (ValueError,KeyError,TypeError,IndexError,ZeroDivisionError):
             pass
+        if key=="payroll_growth" and observed and not m.get("stale"):
+            try:
+                data=dict(fred_rows("PAYEMS")[0])
+                prior=shift_month(date.fromisoformat(observed),3).isoformat()
+                m["three_month_average_jobs"]=round((data[observed]-data[prior])*1000/3,2)
+            except (KeyError,ValueError,TypeError):
+                m["three_month_average_jobs"]=None
         # Do not calculate a change from future potential-GDP projections or stale observations.
         usable=observed and observed<=as_of and not m.get("stale") and m.get("value") is not None
         m["period_deltas"]=calculate(m["value"],observed,rows.items(),rule) if usable else {
