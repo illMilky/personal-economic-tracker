@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/4 05:01 PM EST  
+**Last checked:** 12/4 05:08 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** No estimated values. Stale and unavailable readings are identified.
 
@@ -79,7 +79,7 @@
 - **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 5.08%** — Long-term government yield.  
   Observation: 12/3 · — No change
 - **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.22 pp** — Yield curve slope; negative means inversion.  
-  Observation: 12/3 · — No change
+  Observation: 12/4 · — No change
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.74 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/3 · — No change
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.93%** — Overnight Treasury-secured funding rate.  
@@ -97,8 +97,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,405.98 index points** — Large-cap US equity index.  
   Observation: 12/3 · — No change
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.34 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/4 · ↑ Increased (+0.0075)
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.39 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/4 · ↑ Increased (+0.056)
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.72 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/1 · — No change
 
