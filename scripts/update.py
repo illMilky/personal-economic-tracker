@@ -36,6 +36,14 @@ def fred(series):
     valid,url=fred_rows(series)
     return valid[-1][1],valid[-1][0],url
 
+def potential_gdp():
+    _, observed, _ = fred("GDPC1")
+    rows, url = fred_rows("GDPPOT")
+    matches = [v for d, v in rows if d == observed]
+    if not matches:
+        raise ValueError("No potential GDP observation matching real GDP quarter")
+    return matches[-1], observed, url
+
 def silver_spot():
     """Public indicative silver spot quote; no API key required."""
     url="https://api.gold-api.com/price/XAG"
@@ -77,7 +85,7 @@ SOURCES += [
     ("gdp_growth","Real GDP growth (annualized)","percent",lambda:fred("A191RL1Q225SBEA")),
     ("gdpnow","GDPNow estimate","percent",lambda:fred("GDPNOW")),
     ("real_gdp","Real GDP","billions chained dollars",lambda:fred("GDPC1")),
-    ("potential_gdp","Potential real GDP","billions chained dollars",lambda:fred("GDPPOT")),
+    ("potential_gdp","Potential real GDP","billions chained dollars",potential_gdp),
     ("retail_sales","Retail sales","million USD",lambda:fred("RSAFS")),
     ("industrial_production","Industrial production","index",lambda:fred("INDPRO")),
     ("housing_starts","Housing starts (annualized)","thousand units",lambda:fred("HOUST")),
