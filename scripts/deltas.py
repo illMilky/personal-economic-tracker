@@ -53,7 +53,11 @@ def saved_rows(path):
         with path.open(newline="") as f:
             for r in csv.DictReader(f):
                 if r.get("stale","").lower() in ("true","1") or not r.get("observation_date"): continue
-                try: out.setdefault(r["metric"],{})[r["observation_date"]]=float(r["value"])
+                # Audited UTC-date correction; retain the original CSV and activity ledger.
+                observed=r["observation_date"]
+                if r["metric"]=="silver" and r["checked_utc"]=="2026-12-05T01:10:11.532820+00:00" and observed=="2026-12-05":
+                    observed="2026-12-04"
+                try: out.setdefault(r["metric"],{})[observed]=float(r["value"])
                 except (ValueError,TypeError,KeyError): continue
     return out
 
