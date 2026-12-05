@@ -51,7 +51,10 @@ def silver_spot():
     value=float(data["price"])
     if not 0 < value < 10000: raise ValueError("Invalid silver quote")
     timestamp=data.get("updatedAt") or data.get("updated_at") or NOW.isoformat()
-    return value,str(timestamp)[:10],url
+    observed=datetime.fromisoformat(str(timestamp).replace("Z","+00:00"))
+    if observed.tzinfo is None:
+        observed=observed.replace(tzinfo=timezone.utc)
+    return value,observed.astimezone(ZoneInfo("America/New_York")).date().isoformat(),url
 
 def stooq(symbol):
     url="https://stooq.com/q/d/l/?s="+symbol+"&i=d"
@@ -391,7 +394,7 @@ def change(key):
     if key=="inflation_gap": parts.append("Objective: 2%")
     if key in ("spread10_2","spread10_3m","nfci","stlfsi"): parts.append("Reference: 0")
     if key=="effr" and not any(metrics[k].get("stale") for k in ("fed_lower","fed_upper")): parts.append("Target: "+fed)
-    if key=="sofr" and not metrics["effr"].get("stale") and metrics["effr"].get("value") is not None and m.get("value") is not None: parts.append(f"vs EFFR: {(m['value']-metrics['effr']['value'])*100:+.1f} bps")
+    if key=="sofr" and m.get("observation_date")==metrics["effr"].get("observation_date") and not metrics["effr"].get("stale") and metrics["effr"].get("value") is not None and m.get("value") is not None: parts.append(f"vs EFFR: {(m['value']-metrics['effr']['value'])*100:+.1f} bps")
     state=m.get("quality",{}).get("state")
     if state in ("age_warning","quality_warning","forecast_freshness_unverified"): parts.append(state.replace("_"," "))
     return " · ".join(parts)
