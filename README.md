@@ -1,13 +1,13 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/5 10:54 PM EST  
+**Last checked:** 12/6 05:01 PM EST  
 **Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 3.75%–4.00%** — FOMC policy target.  
-  Observation: 12/5 · Last decision: — 0 bps · YTD: ↑ 25 bps
+  Observation: 12/6 · Last decision: — 0 bps · YTD: ↑ 25 bps
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 3.89%** — Actual overnight unsecured federal funds rate.  
   Observation: 12/3 · 1D: — 0 bps · Target: 3.75%–4.00%
@@ -94,7 +94,7 @@
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,405.98 index points** — Large-cap US equity index.  
   Observation: 12/3 · 1D: ↑ 0.06% · 1W: ↑ 3.11%
 - **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 46.35 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/5 · 1D: — 0% · 1W: ↑ 7.23%
+  Observation: 12/6 · 1D: — 0% · 1W: ↑ 6.07%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.72 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/1 · 1D: ↑ 4.77% · 1W: ↑ 5.45%
 
@@ -117,7 +117,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 3.75%–4.00% (as of 12/5). **Change:** Last decision: — 0 bps · YTD: ↑ 25 bps.
+**Latest target rate:** 3.75%–4.00% (as of 12/6). **Change:** Last decision: — 0 bps · YTD: ↑ 25 bps.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
