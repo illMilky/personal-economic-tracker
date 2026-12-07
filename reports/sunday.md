@@ -1,8 +1,8 @@
 # Sunday Economic Review
 
-**Generated:** December 06, 2026 09:24 PM EST
-**Detection window:** 2026-11-29 21:24 EST to 2026-12-06 21:24 EST
-**Latest tracker check:** 2026-12-06 09:23 PM EST
+**Generated:** December 06, 2026 11:14 PM EST
+**Detection window:** 2026-11-29 23:14 EST to 2026-12-06 23:14 EST
+**Latest tracker check:** 2026-12-06 11:14 PM EST
 
 ## Executive summary
 
@@ -91,7 +91,7 @@ Last decision: +0 bps (baseline 2026-10-27); YTD: +25 bps (baseline 2025-12-31)
 | Metric | Latest reading | Observation | Comparisons |
 |---|---:|---|---|
 | [S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,405.98 index points | 2026-12-03 | previous available day: +0.064 % (baseline 2026-12-02); seven calendar days: +3.107 % (baseline 2026-11-25) |
-| [Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG) | 46.126 USD/troy oz | 2026-12-06 | previous available day: -0.492 % (baseline 2026-12-05); seven calendar days: +5.546 % (baseline 2026-11-29) |
+| [Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG) | 45.961 USD/troy oz | 2026-12-06 | previous available day: -0.847 % (baseline 2026-12-05); seven calendar days: +5.169 % (baseline 2026-11-29) |
 | [WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO) | 86.72 USD/barrel | 2026-12-01 | previous available day: +4.772 % (baseline 2026-11-30); seven calendar days: +5.447 % (baseline 2026-11-24) |
 
 ## Historical and observed revisions
