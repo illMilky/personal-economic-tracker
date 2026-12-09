@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Personal economic tracker. Standard library only; never invents missing values."""
-import csv, io, json, os, re, urllib.request
+import csv, io, json, os, re, time, urllib.request, urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
 from html.parser import HTMLParser
@@ -17,9 +17,16 @@ ET=NOW.astimezone(ZoneInfo("America/New_York"))
 HEADERS={"User-Agent":"PersonalEconomicTracker/1.0 (GitHub Actions; public economic data)","Accept":"text/csv,text/plain,*/*"}
 
 def fetch(url):
-    req=urllib.request.Request(url,headers=HEADERS)
-    with urllib.request.urlopen(req,timeout=25) as response:
-        return response.read().decode("utf-8-sig")
+    req=urllib.request.Request(url,headers={**HEADERS,"Cache-Control":"no-cache","Pragma":"no-cache"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req,timeout=25) as response:
+                return response.read().decode("utf-8-sig")
+        except urllib.error.HTTPError as exc:
+            if attempt==2 or exc.code not in (408,429,500,502,503,504): raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt==2: raise
+        time.sleep(2**attempt)
 
 from functools import lru_cache
 
@@ -50,7 +57,8 @@ def silver_spot():
     data=json.loads(fetch(url))
     value=float(data["price"])
     if not 0 < value < 10000: raise ValueError("Invalid silver quote")
-    timestamp=data.get("updatedAt") or data.get("updated_at") or NOW.isoformat()
+    timestamp=data.get("updatedAt") or data.get("updated_at")
+    if not timestamp: raise ValueError("Silver source timestamp unavailable")
     observed=datetime.fromisoformat(str(timestamp).replace("Z","+00:00"))
     if observed.tzinfo is None:
         observed=observed.replace(tzinfo=timezone.utc)
@@ -436,7 +444,7 @@ def render_sections():
 report=f"""# Personal Economic Tracker
 
 **Last checked:** {payload['last_checked_eastern']}  
-**Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
+**Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
 {render_sections()}
