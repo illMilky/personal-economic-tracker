@@ -1,16 +1,16 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/9 02:39 AM EST  
-**Schedule:** 9:30 AM, 12:00 PM, 4:00 PM, and 6:15 PM Eastern daily (GitHub Actions; runs may be delayed)  
+**Last checked:** 12/9 04:50 PM EST  
+**Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 3.75%–4.00%** — FOMC policy target.  
-  Observation: 12/8 · Last decision: — 0 bps · YTD: ↑ 25 bps
+  Observation: 12/9 · Last decision: unavailable · YTD: ↑ 25 bps
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 3.89%** — Actual overnight unsecured federal funds rate.  
-  Observation: 12/7 · 1D: — 0 bps · Target: 3.75%–4.00%
+  Observation: 12/8 · 1D: — 0 bps · Target: 3.75%–4.00%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp
 
@@ -55,8 +55,8 @@
 
 - **[Real GDP growth (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA): 4.30%** — Official annualized quarterly real GDP growth.  
   Observation: 7/1 · 1Q: ↑ 2.1 pp · 1Y: ↑ 0.4 pp
-- **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 1.61%** — Model estimate of quarterly GDP growth.  
-  Observation: 10/1 · Previous forecast: ↓ 1.5 pp · forecast freshness unverified
+- **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 1.51%** — Model estimate of quarterly GDP growth.  
+  Observation: 10/1 · Previous forecast: ↓ 0.1 pp · forecast freshness unverified
 - **[Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1): 24,665.20 billions chained dollars** — Inflation-adjusted output.  
   Observation: 7/1 · 1Q: ↑ 1.05% · 1Y: ↑ 2.29%
 - **[Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS): 748,220 million USD** — Nominal retail and food services sales.  
@@ -69,34 +69,34 @@
 ## 05 — Financial Conditions & Economic Stress
 
 - **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.37%** — Short-term government yield.  
-  Observation: 12/7 · 1D: ↑ 3 bps · 1W: ↑ 5 bps
-- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.79%** — Yield sensitive to expected policy rates.  
-  Observation: 12/7 · 1D: — 0 bps · 1W: ↑ 5 bps
+  Observation: 12/8 · 1D: — 0 bps · 1W: ↑ 5 bps
+- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.83%** — Yield sensitive to expected policy rates.  
+  Observation: 12/8 · 1D: ↑ 4 bps · 1W: ↓ 1 bps
 - **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 5.01%** — Long-term government yield.  
-  Observation: 12/7 · 1D: — 0 bps · 1W: ↑ 8 bps
+  Observation: 12/8 · 1D: — 0 bps · 1W: ↓ 5 bps
 - **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.18 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/8 · 1W: ↓ 4 bps · Reference: 0
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.64 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/8 · 1W: ↓ 10 bps · Reference: 0
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.91%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/7 · 1D: — 0 bps · vs EFFR: +2.0 bps
-- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.63 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 12/7 · 1D: ↑ 8 bps · 1M: ↑ 21 bps
-- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 23.26 index points** — Expected 30-day equity volatility.  
-  Observation: 12/7 · 1D: ↑ 1.59 index points · 1W: ↑ 1.41 index points
-- **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.407 index** — Positive means tighter-than-average financial conditions.  
-  Observation: 11/27 · 1W: ↑ 0.01 index units · Reference: 0
-- **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.143 index** — Positive means above-average financial stress.  
-  Observation: 11/27 · 1W: ↓ 0.07 index units · Reference: 0
+  Observation: 12/8 · 1D: — 0 bps · vs EFFR: +2.0 bps
+- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.60 pp** — Extra yield on below-investment-grade corporate bonds.  
+  Observation: 12/8 · 1D: ↓ 3 bps · 1M: ↑ 18 bps
+- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 21.83 index points** — Expected 30-day equity volatility.  
+  Observation: 12/8 · 1D: ↓ 1.43 index points · 1W: ↑ 2.75 index points
+- **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.422 index** — Positive means tighter-than-average financial conditions.  
+  Observation: 12/4 · 1W: ↑ 0 index units · Reference: 0
+- **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.452 index** — Positive means above-average financial stress.  
+  Observation: 12/4 · 1W: ↓ 0.31 index units · Reference: 0
 
 ## 06 — Financial Markets & Commodities
 
-- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,222.54 index points** — Large-cap US equity index.  
-  Observation: 12/7 · 1D: ↓ 1.02% · 1W: ↓ 1.66%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 45.10 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/9 · 1D: ↑ 0.36% · 1W: ↑ 1.18%
-- **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.72 USD/barrel** — Cushing WTI crude oil spot price.  
-  Observation: 12/1 · 1D: ↑ 4.77% · 1W: ↑ 5.45% · age warning
+- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,257.08 index points** — Large-cap US equity index.  
+  Observation: 12/8 · 1D: ↑ 0.48% · 1W: ↓ 1.99%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 47.11 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/9 · 1D: ↑ 4.84% · 1W: ↑ 5.69%
+- **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 84.21 USD/barrel** — Cushing WTI crude oil spot price.  
+  Observation: 12/8 · 1D: ↑ 0.75% · 1W: ↓ 2.89%
 
 
 ## Upcoming FOMC meetings
@@ -117,7 +117,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 3.75%–4.00% (as of 12/8). **Change:** Last decision: — 0 bps · YTD: ↑ 25 bps.
+**Latest target rate:** 3.75%–4.00% (as of 12/9). **Change:** Last decision: unavailable · YTD: ↑ 25 bps.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
