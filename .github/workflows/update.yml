@@ -1,20 +1,17 @@
 name: Update economic tracker
 on:
   schedule:
-    # Eastern targets: 9:30 AM, noon, 4:00 PM, 6:15 PM.
-    # UTC candidate slots for daylight and standard time.
-    - cron: '30 13 * * *'
-    - cron: '30 14 * * *'
-    - cron: '0 16 * * *'
-    - cron: '0 17 * * *'
-    - cron: '0 20 * * *'
-    - cron: '0 21 * * *'
-    - cron: '15 22 * * *'
-    - cron: '15 23 * * *'
-    # Sunday 7:00 PM Eastern, including DST candidate hours.
-    - cron: '0 23 * * 0'
-    - cron: '0 0 * * 1'
+    - cron: '45 8,9,14,16,18 * * *'
+      timezone: 'America/New_York'
+    - cron: '15 12 * * *'
+      timezone: 'America/New_York'
+    - cron: '0 19 * * 0'
+      timezone: 'America/New_York'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update.yml'
 permissions:
   contents: write
 concurrency:
@@ -23,53 +20,25 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
-      - name: Select correct Eastern Time slot
-        id: schedule
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          python - <<'PY'
-          import datetime, os
-          from zoneinfo import ZoneInfo
-          if os.environ["EVENT_NAME"] == "workflow_dispatch":
-              allowed = True
-          else:
-              # Evaluate the *nominal UTC cron slot*, not the potentially
-              # delayed actual job start time.
-              minute, hour = map(int, os.environ["SCHEDULE"].split()[:2])
-              now = datetime.datetime.now(datetime.timezone.utc)
-              scheduled_utc = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
-              local = scheduled_utc.astimezone(ZoneInfo("America/New_York"))
-              allowed = (local.hour, local.minute) in {(9,30), (12,0), (16,0), (18,15), (19,0)} and (local.hour != 19 or local.weekday() == 6)
-              print(f"Nominal scheduled slot: {local.isoformat()}, run={allowed}")
-          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
-              output.write(f"run={str(allowed).lower()}\n")
-          PY
       - uses: actions/checkout@v4
-        if: steps.schedule.outputs.run == 'true'
       - uses: actions/setup-python@v5
-        if: steps.schedule.outputs.run == 'true'
         with:
           python-version: '3.12'
       - name: Prepare UTS validation and preserve prior readings
-        if: steps.schedule.outputs.run == 'true'
         run: |
           pip install jsonschema==4.23.0
           if [ -f data/latest.json ]; then cp data/latest.json "$RUNNER_TEMP/economic-prior.json"; fi
       - name: Run offline economic activity regression tests
-        if: steps.schedule.outputs.run == 'true'
         run: |
           python scripts/test_activity.py
           python scripts/test_export_uts.py
           python scripts/test_weekly.py
       - name: Refresh economic data and README
         id: refresh
-        if: steps.schedule.outputs.run == 'true'
         run: python scripts/update.py
       - name: Export and validate UTS data
-        if: steps.schedule.outputs.run == 'true'
         run: |
           python scripts/export_uts.py "$RUNNER_TEMP/economic-prior.json"
           python scripts/validate.py integration/latest.json
@@ -83,7 +52,6 @@ jobs:
           git add integration/latest.json
           if ! git diff --cached --quiet; then git commit -m 'Record failed economic refresh'; git push; fi
       - name: Generate Sunday weekly summary
-        if: steps.schedule.outputs.run == 'true'
         env:
           EVENT_NAME: ${{ github.event_name }}
         run: |
@@ -98,7 +66,6 @@ jobs:
               subprocess.run(["python","scripts/weekly.py"],check=True,env={**os.environ,"REPORT_KIND":kind})
           PY
       - name: Commit report and history
-        if: steps.schedule.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
