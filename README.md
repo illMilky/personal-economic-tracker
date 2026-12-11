@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/10 06:35 AM EST  
+**Last checked:** 12/11 01:49 AM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
@@ -10,7 +10,7 @@
   Observation: 12/9 · Last decision: unavailable · YTD: ↑ 25 bps
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 3.89%** — Actual overnight unsecured federal funds rate.  
-  Observation: 12/8 · 1D: — 0 bps · Target: 3.75%–4.00%
+  Observation: 12/9 · 1D: — 0 bps · Target: 3.75%–4.00%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp
 
@@ -32,7 +32,7 @@
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.98%** — Six-month inflation compounded annually.  
   Observation: 10/1 · 1M: ↑ 0.02 pp
 - **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.14%** — Market inflation compensation over five years.  
-  Observation: 12/9 · 1D: ↑ 1 bps · 1M: ↓ 11 bps
+  Observation: 12/10 · 1D: — 0 bps · 1M: ↓ 11 bps
 
 ## 03 — Labor Market & Employment
 
@@ -40,10 +40,10 @@
   Observation: 11/1 · 1M: ↓ 0.1 pp · 3M: ↓ 0.1 pp
 - **[Monthly payroll change](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): -6,000 jobs** — Net jobs added or lost in a month.  
   Observation: 11/1 · 3M average: +47,000 jobs/month
-- **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 181,000 claims** — New unemployment insurance claims.  
-  Observation: 11/28 · 1W: ↓ 10,000 claims · 4W: ↓ 10,000 claims
-- **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,730,000 claims** — Ongoing unemployment insurance claims.  
-  Observation: 11/21 · 1W: ↑ 44,000 claims · 4W: ↑ 13,000 claims
+- **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 193,000 claims** — New unemployment insurance claims.  
+  Observation: 12/5 · 1W: ↑ 12,000 claims · 4W: ↓ 9,000 claims
+- **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,661,000 claims** — Ongoing unemployment insurance claims.  
+  Observation: 11/28 · 1W: ↓ 51,000 claims · 4W: ↓ 32,000 claims
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): -0.03 pp** — Historical recession signal triggered at 0.50 pp.  
   Observation: 11/1 · 1M: ↓ 0.03 pp · Trigger: 0.50 pp
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
@@ -68,22 +68,22 @@
 
 ## 05 — Financial Conditions & Economic Stress
 
-- **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.37%** — Short-term government yield.  
-  Observation: 12/8 · 1D: — 0 bps · 1W: ↑ 5 bps
-- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.83%** — Yield sensitive to expected policy rates.  
-  Observation: 12/8 · 1D: ↑ 4 bps · 1W: ↓ 1 bps
-- **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 5.01%** — Long-term government yield.  
-  Observation: 12/8 · 1D: — 0 bps · 1W: ↓ 5 bps
-- **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.14 pp** — Yield curve slope; negative means inversion.  
-  Observation: 12/9 · 1W: ↓ 7 bps · Reference: 0
-- **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.54 pp** — Yield curve slope; negative means inversion.  
-  Observation: 12/9 · 1W: ↓ 20 bps · Reference: 0
+- **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.38%** — Short-term government yield.  
+  Observation: 12/9 · 1D: ↑ 1 bps · 1W: ↑ 5 bps
+- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.78%** — Yield sensitive to expected policy rates.  
+  Observation: 12/9 · 1D: ↓ 5 bps · 1W: ↓ 8 bps
+- **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 4.92%** — Long-term government yield.  
+  Observation: 12/9 · 1D: ↓ 9 bps · 1W: ↓ 15 bps
+- **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.15 pp** — Yield curve slope; negative means inversion.  
+  Observation: 12/10 · 1W: ↓ 7 bps · Reference: 0
+- **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.57 pp** — Yield curve slope; negative means inversion.  
+  Observation: 12/10 · 1W: ↓ 17 bps · Reference: 0
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 3.91%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/8 · 1D: — 0 bps · vs EFFR: +2.0 bps
-- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.60 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 12/8 · 1D: ↓ 3 bps · 1M: ↑ 18 bps
-- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 21.83 index points** — Expected 30-day equity volatility.  
-  Observation: 12/8 · 1D: ↓ 1.43 index points · 1W: ↑ 2.75 index points
+  Observation: 12/9 · 1D: — 0 bps · vs EFFR: +2.0 bps
+- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.65 pp** — Extra yield on below-investment-grade corporate bonds.  
+  Observation: 12/9 · 1D: ↑ 5 bps · 1M: ↑ 31 bps
+- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 20.73 index points** — Expected 30-day equity volatility.  
+  Observation: 12/9 · 1D: ↓ 1.1 index points · 1W: ↑ 2.52 index points
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.422 index** — Positive means tighter-than-average financial conditions.  
   Observation: 12/4 · 1W: ↑ 0 index units · Reference: 0
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.452 index** — Positive means above-average financial stress.  
@@ -91,10 +91,10 @@
 
 ## 06 — Financial Markets & Commodities
 
-- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,257.08 index points** — Large-cap US equity index.  
-  Observation: 12/8 · 1D: ↑ 0.48% · 1W: ↓ 1.99%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 47.11 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/9 · ⚠ Source unavailable / last known value
+- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,258.07 index points** — Large-cap US equity index.  
+  Observation: 12/9 · 1D: ↑ 0.01% · 1W: ↓ 1.93%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 43.01 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/11 · 1D: ↓ 8.69% · 1W: ↓ 7.21%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 84.21 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/8 · 1D: ↑ 0.75% · 1W: ↓ 2.89%
 
@@ -106,13 +106,13 @@ Dates checked against the official Federal Reserve calendar.
 | Meeting dates | Economic projections | Source |
 |---|---|---|
 | 1/26 to 1/27 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
-| 3/16 to 3/17 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
+| 3/16 to 3/17 | Yes | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | 4/27 to 4/28 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
-| 6/8 to 6/9 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
+| 6/8 to 6/9 | Yes | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | 7/27 to 7/28 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
-| 9/14 to 9/15 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
+| 9/14 to 9/15 | Yes | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | 10/26 to 10/27 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
-| 11/16 to 11/17 | No / not indicated | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
+| 11/16 to 11/17 | Yes | [Official calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 
 ## FOMC decisions and announcements
 
