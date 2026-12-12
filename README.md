@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/12 01:47 AM EST  
+**Last checked:** 12/12 03:47 AM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
