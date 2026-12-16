@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/15 08:19 AM EST  
+**Last checked:** 12/16 01:48 AM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
@@ -10,29 +10,29 @@
   Observation: 12/15 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 4.14%** — Actual overnight unsecured federal funds rate.  
-  Observation: 12/11 · 1D: — 0 bps · Target: 4.00%–4.25%
+  Observation: 12/14 · 1D: — 0 bps · Target: 4.00%–4.25%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
-  Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp
+  Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp · age warning
 
 ## 02 — Inflation & Price Stability
 
 - **[Fed inflation objective](https://www.federalreserve.gov/monetarypolicy.htm): 2%** — Longer-run headline PCE inflation objective.
 - **[Headline PCE YoY](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 3.84%** — Annual overall consumer price growth.  
-  Observation: 10/1 · 1M: ↑ 0.18 pp · 3M: ↑ 0.47 pp
+  Observation: 10/1 · 1M: ↑ 0.18 pp · 3M: ↑ 0.47 pp · age warning
 - **[Headline PCE MoM](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 0.32%** — Monthly overall consumer price growth.  
-  Observation: 10/1
+  Observation: 10/1 · age warning
 - **[Core PCE inflation (YoY)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.26%** — Annual inflation excluding food and energy.  
-  Observation: 10/1 · 1M: ↑ 0.12 pp · 3M: ↑ 0.27 pp
+  Observation: 10/1 · 1M: ↑ 0.12 pp · 3M: ↑ 0.27 pp · age warning
 - **[Core PCE inflation (MoM)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 0.29%** — Monthly inflation excluding food and energy.  
-  Observation: 10/1
+  Observation: 10/1 · age warning
 - **[Headline PCE minus 2% objective](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 1.84 pp** — Headline PCE minus the 2% objective.  
-  Observation: 10/1 · 1M: ↑ 0.18 pp · Objective: 2%
+  Observation: 10/1 · 1M: ↑ 0.18 pp · Objective: 2% · age warning
 - **[Core PCE 3-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.63%** — Three-month inflation compounded annually.  
-  Observation: 10/1 · 1M: ↑ 0.64 pp
+  Observation: 10/1 · 1M: ↑ 0.64 pp · age warning
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.98%** — Six-month inflation compounded annually.  
-  Observation: 10/1 · 1M: ↑ 0.02 pp
-- **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.07%** — Market inflation compensation over five years.  
-  Observation: 12/14 · 1D: ↓ 2 bps · 1M: ↓ 23 bps
+  Observation: 10/1 · 1M: ↑ 0.02 pp · age warning
+- **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.03%** — Market inflation compensation over five years.  
+  Observation: 12/15 · 1D: ↓ 4 bps · 1M: ↓ 27 bps
 
 ## 03 — Labor Market & Employment
 
@@ -47,7 +47,7 @@
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): -0.03 pp** — Historical recession signal triggered at 0.50 pp.  
   Observation: 11/1 · 1M: ↓ 0.03 pp · Trigger: 0.50 pp
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
-  Observation: 10/1 · 1M: ↑ 214,000 jobs · 1Y: ↑ 569,000 jobs
+  Observation: 10/1 · 1M: ↑ 214,000 jobs · 1Y: ↑ 569,000 jobs · age warning
 - **[Employment Cost Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV): 178.57 index** — Employer compensation cost index.  
   Observation: 7/1 · 1Q: ↑ 0.79% · 1Y: ↑ 3.37%
 
@@ -60,30 +60,30 @@
 - **[Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1): 24,665.20 billions chained dollars** — Inflation-adjusted output.  
   Observation: 7/1 · 1Q: ↑ 1.05% · 1Y: ↑ 2.29%
 - **[Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS): 748,220 million USD** — Nominal retail and food services sales.  
-  Observation: 10/1 · 1M: ↑ 0.21% · 1Y: ↑ 6.82%
+  Observation: 10/1 · 1M: ↑ 0.21% · 1Y: ↑ 6.82% · age warning
 - **[Industrial production](https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO): 102.24 index** — Manufacturing mining and utility output index.  
-  Observation: 10/1 · 1M: ↓ 0.43% · 1Y: ↑ 1.66%
+  Observation: 10/1 · 1M: ↓ 0.43% · 1Y: ↑ 1.66% · age warning
 - **[Housing starts (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST): 1,309 thousand units** — Annualized new residential construction starts.  
-  Observation: 10/1 · 1M: ↑ 9.91% · 1Y: ↑ 2.83%
+  Observation: 10/1 · 1M: ↑ 9.91% · 1Y: ↑ 2.83% · age warning
 
 ## 05 — Financial Conditions & Economic Stress
 
-- **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.37%** — Short-term government yield.  
-  Observation: 12/11 · 1D: ↑ 1 bps · 1W: ↑ 3 bps
-- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.74%** — Yield sensitive to expected policy rates.  
-  Observation: 12/11 · 1D: ↓ 4 bps · 1W: ↓ 5 bps
-- **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 4.88%** — Long-term government yield.  
-  Observation: 12/11 · 1D: ↓ 5 bps · 1W: ↓ 13 bps
-- **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.14 pp** — Yield curve slope; negative means inversion.  
-  Observation: 12/14 · 1W: ↓ 8 bps · Reference: 0
-- **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.47 pp** — Yield curve slope; negative means inversion.  
-  Observation: 12/14 · 1W: ↓ 17 bps · Reference: 0
+- **[3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO): 4.39%** — Short-term government yield.  
+  Observation: 12/14 · 1D: ↑ 2 bps · 1W: ↑ 2 bps
+- **[2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2): 4.72%** — Yield sensitive to expected policy rates.  
+  Observation: 12/14 · 1D: ↓ 2 bps · 1W: ↓ 7 bps
+- **[10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10): 4.86%** — Long-term government yield.  
+  Observation: 12/14 · 1D: ↓ 2 bps · 1W: ↓ 15 bps
+- **[10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y): 0.17 pp** — Yield curve slope; negative means inversion.  
+  Observation: 12/15 · 1W: ↓ 1 bps · Reference: 0
+- **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.45 pp** — Yield curve slope; negative means inversion.  
+  Observation: 12/15 · 1W: ↓ 19 bps · Reference: 0
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.14%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/14 · 1D: ↑ 1 bps
-- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.80 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 12/11 · 1D: ↑ 4 bps · 1M: ↑ 50 bps
-- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 23.25 index points** — Expected 30-day equity volatility.  
-  Observation: 12/11 · 1D: ↓ 2.98 index points · 1W: ↑ 1.58 index points
+  Observation: 12/14 · 1D: ↑ 1 bps · vs EFFR: +0.0 bps
+- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.85 pp** — Extra yield on below-investment-grade corporate bonds.  
+  Observation: 12/14 · 1D: ↑ 5 bps · 1M: ↑ 62 bps
+- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 24.61 index points** — Expected 30-day equity volatility.  
+  Observation: 12/14 · 1D: ↑ 1.36 index points · 1W: ↑ 1.35 index points
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.422 index** — Positive means tighter-than-average financial conditions.  
   Observation: 12/4 · 1W: ↑ 0 index units · Reference: 0
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.452 index** — Positive means above-average financial stress.  
@@ -91,12 +91,12 @@
 
 ## 06 — Financial Markets & Commodities
 
-- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,066.17 index points** — Large-cap US equity index.  
-  Observation: 12/11 · 1D: ↑ 0.28% · 1W: ↓ 3.16%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 43.16 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/15 · 1D: ↑ 0.03% · 1W: ↓ 3.94%
+- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 6,893.46 index points** — Large-cap US equity index.  
+  Observation: 12/15 · 1D: ↓ 1.3% · 1W: ↓ 5.01%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 42.38 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/16 · 1D: ↓ 1.82% · 1W: ↓ 10.04%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 84.21 USD/barrel** — Cushing WTI crude oil spot price.  
-  Observation: 12/8 · 1D: ↑ 0.75% · 1W: ↓ 2.89%
+  Observation: 12/8 · 1D: ↑ 0.75% · 1W: ↓ 2.89% · age warning
 
 
 ## Upcoming FOMC meetings

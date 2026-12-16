@@ -1,7 +1,8 @@
 {
   "quality_summary": {
-    "current": 13,
-    "within_extended_cycle": 29,
+    "current": 19,
+    "age_warning": 15,
+    "within_extended_cycle": 8,
     "forecast_freshness_unverified": 1
   },
   "historical_reconciliation": {
@@ -61,8 +62,8 @@
     }
   ],
   "fomc_calendar_error": null,
-  "last_checked_utc": "2026-12-15T13:19:28.353710+00:00",
-  "last_checked_eastern": "2026-12-15 08:19 AM EST",
+  "last_checked_utc": "2026-12-16T06:48:09.423035+00:00",
+  "last_checked_eastern": "2026-12-16 01:48 AM EST",
   "metrics": {
     "fed_lower": {
       "label": "Fed target lower bound",
@@ -72,7 +73,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -104,10 +105,10 @@
         "baseline_value": 3.75
       },
       "activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "type": "unchanged",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-15",
-        "previous_observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-15",
         "previous_value": 4.0,
         "value_change": null
       },
@@ -122,7 +123,7 @@
       "quality": {
         "state": "current",
         "frequency": "policy",
-        "observation_age_days": 0,
+        "observation_age_days": 1,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -137,7 +138,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -169,10 +170,10 @@
         "baseline_value": 4.0
       },
       "activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "type": "unchanged",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-15",
-        "previous_observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-15",
         "previous_value": 4.25,
         "value_change": null
       },
@@ -187,7 +188,7 @@
       "quality": {
         "state": "current",
         "frequency": "policy",
-        "observation_age_days": 0,
+        "observation_age_days": 1,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -196,47 +197,47 @@
     },
     "silver": {
       "label": "Silver (XAG/USD indicative spot)",
-      "value": 43.163502,
+      "value": 42.376499,
       "unit": "USD/troy oz",
-      "observation_date": "2026-12-15",
+      "observation_date": "2026-12-16",
       "source": "https://api.gold-api.com/price/XAG",
-      "status": "increased",
-      "delta": 0.3675,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "decreased",
+      "delta": -0.787,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "percent_change",
-          "value": 0.03012943,
-          "direction": "up",
-          "baseline_date": "2026-12-14",
-          "baseline_value": 43.150501
+          "value": -1.82330664,
+          "direction": "down",
+          "baseline_date": "2026-12-15",
+          "baseline_value": 43.163502
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "percent_change",
-          "value": -3.93701005,
+          "value": -10.04012249,
           "direction": "down",
-          "baseline_date": "2026-12-08",
-          "baseline_value": 44.932499
+          "baseline_date": "2026-12-09",
+          "baseline_value": 47.105999
         }
       },
       "activity": {
-        "type": "quote_update",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-15",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-16",
         "previous_observation_date": "2026-12-15",
-        "previous_value": 42.796001,
-        "value_change": 0.367501
+        "previous_value": 43.163502,
+        "value_change": -0.787003
       },
       "last_activity": {
-        "type": "quote_update",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-15",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-16",
         "previous_observation_date": "2026-12-15",
-        "previous_value": 42.796001,
-        "value_change": 0.367501
+        "previous_value": 43.163502,
+        "value_change": -0.787003
       },
       "quality": {
         "state": "current",
@@ -250,52 +251,52 @@
     },
     "sp500": {
       "label": "S&P 500 index",
-      "value": 7066.17,
+      "value": 6893.46,
       "unit": "index points",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-15",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "decreased",
+      "delta": -172.71,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "percent_change",
-          "value": 0.27814951,
-          "direction": "up",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 7046.57
+          "value": -1.30458811,
+          "direction": "down",
+          "baseline_date": "2026-12-14",
+          "baseline_value": 6984.58
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "percent_change",
-          "value": -3.16428375,
+          "value": -5.01055521,
           "direction": "down",
-          "baseline_date": "2026-12-04",
-          "baseline_value": 7297.07
+          "baseline_date": "2026-12-08",
+          "baseline_value": 7257.08
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-11",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
         "previous_observation_date": "2026-12-11",
         "previous_value": 7066.17,
-        "value_change": null
+        "value_change": -172.71
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-12T06:47:05.243469+00:00",
-        "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-09",
-        "previous_value": 7258.07,
-        "value_change": -191.9
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
+        "previous_observation_date": "2026-12-11",
+        "previous_value": 7066.17,
+        "value_change": -172.71
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "current",
         "frequency": "daily",
-        "observation_age_days": 4,
+        "observation_age_days": 1,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -304,52 +305,52 @@
     },
     "treasury10": {
       "label": "10-year Treasury yield",
-      "value": 4.88,
+      "value": 4.86,
       "unit": "percent",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-14",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "decreased",
+      "delta": -0.02,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": -5.0,
+          "value": -2.0,
           "direction": "down",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 4.93
+          "baseline_date": "2026-12-11",
+          "baseline_value": 4.88
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": -13.0,
+          "value": -15.0,
           "direction": "down",
-          "baseline_date": "2026-12-04",
+          "baseline_date": "2026-12-07",
           "baseline_value": 5.01
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-11",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
         "previous_observation_date": "2026-12-11",
         "previous_value": 4.88,
-        "value_change": null
+        "value_change": -0.02
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-10",
-        "previous_value": 4.93,
-        "value_change": -0.05
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-11",
+        "previous_value": 4.88,
+        "value_change": -0.02
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "current",
         "frequency": "daily",
-        "observation_age_days": 4,
+        "observation_age_days": 2,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -358,52 +359,52 @@
     },
     "vix": {
       "label": "VIX index",
-      "value": 23.25,
+      "value": 24.61,
       "unit": "index points",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-14",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "increased",
+      "delta": 1.36,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "index points",
-          "value": -2.98,
-          "direction": "down",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 26.23
+          "value": 1.36,
+          "direction": "up",
+          "baseline_date": "2026-12-11",
+          "baseline_value": 23.25
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "index points",
-          "value": 1.58,
+          "value": 1.35,
           "direction": "up",
-          "baseline_date": "2026-12-04",
-          "baseline_value": 21.67
+          "baseline_date": "2026-12-07",
+          "baseline_value": 23.26
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-11",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
         "previous_observation_date": "2026-12-11",
         "previous_value": 23.25,
-        "value_change": null
+        "value_change": 1.36
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-10",
-        "previous_value": 26.23,
-        "value_change": -2.98
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-11",
+        "previous_value": 23.25,
+        "value_change": 1.36
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "current",
         "frequency": "daily",
-        "observation_age_days": 4,
+        "observation_age_days": 2,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -418,7 +419,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -440,7 +441,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 131.312,
@@ -448,9 +449,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -461,11 +462,11 @@
       "label": "Effective Federal Funds Rate",
       "value": 4.14,
       "unit": "percent",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-14",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -473,7 +474,7 @@
           "unit": "bps",
           "value": 0.0,
           "direction": "unchanged",
-          "baseline_date": "2026-12-10",
+          "baseline_date": "2026-12-11",
           "baseline_value": 4.14
         },
         "secondary": {
@@ -481,30 +482,30 @@
           "unit": "bps",
           "value": 25.0,
           "direction": "up",
-          "baseline_date": "2026-12-04",
+          "baseline_date": "2026-12-07",
           "baseline_value": 3.89
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-11",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
         "previous_observation_date": "2026-12-11",
         "previous_value": 4.14,
         "value_change": null
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-10",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-11",
         "previous_value": 4.14,
         "value_change": null
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "current",
         "frequency": "daily",
-        "observation_age_days": 4,
+        "observation_age_days": 2,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -519,7 +520,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -541,7 +542,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 132.703,
@@ -549,9 +550,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -560,47 +561,47 @@
     },
     "breakeven5": {
       "label": "5-year breakeven inflation",
-      "value": 2.07,
+      "value": 2.03,
       "unit": "percent",
-      "observation_date": "2026-12-14",
+      "observation_date": "2026-12-15",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "decreased",
+      "delta": -0.04,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": -2.0,
+          "value": -4.0,
           "direction": "down",
-          "baseline_date": "2026-12-11",
-          "baseline_value": 2.09
+          "baseline_date": "2026-12-14",
+          "baseline_value": 2.07
         },
         "secondary": {
           "period": "one_calendar_month",
           "unit": "bps",
-          "value": -23.0,
+          "value": -27.0,
           "direction": "down",
           "baseline_date": "2026-11-13",
           "baseline_value": 2.3
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-14",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
         "previous_observation_date": "2026-12-14",
         "previous_value": 2.07,
-        "value_change": null
+        "value_change": -0.04
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-14",
-        "previous_observation_date": "2026-12-11",
-        "previous_value": 2.09,
-        "value_change": -0.02
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
+        "previous_observation_date": "2026-12-14",
+        "previous_value": 2.07,
+        "value_change": -0.04
       },
       "quality": {
         "state": "current",
@@ -620,7 +621,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -642,7 +643,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": 4.0,
@@ -652,7 +653,7 @@
       "quality": {
         "state": "current",
         "frequency": "monthly",
-        "observation_age_days": 44,
+        "observation_age_days": 45,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -667,7 +668,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -689,7 +690,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": 159209.0,
@@ -699,7 +700,7 @@
       "quality": {
         "state": "current",
         "frequency": "monthly",
-        "observation_age_days": 44,
+        "observation_age_days": 45,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -714,7 +715,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -736,7 +737,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-05",
         "previous_observation_date": "2026-12-05",
         "previous_value": 193000.0,
@@ -751,9 +752,9 @@
         "value_change": 12000.0
       },
       "quality": {
-        "state": "current",
+        "state": "within_extended_cycle",
         "frequency": "weekly",
-        "observation_age_days": 10,
+        "observation_age_days": 11,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 21,
@@ -768,7 +769,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -790,7 +791,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-11-28",
         "previous_observation_date": "2026-11-28",
         "previous_value": 1661000.0,
@@ -807,7 +808,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "weekly",
-        "observation_age_days": 17,
+        "observation_age_days": 18,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 21,
@@ -822,7 +823,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -844,7 +845,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": -0.03,
@@ -854,7 +855,7 @@
       "quality": {
         "state": "current",
         "frequency": "monthly",
-        "observation_age_days": 44,
+        "observation_age_days": 45,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -869,7 +870,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -891,7 +892,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 7739.0,
@@ -899,9 +900,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -916,7 +917,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -938,7 +939,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 178.574,
@@ -948,7 +949,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "quarterly",
-        "observation_age_days": 167,
+        "observation_age_days": 168,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 180,
@@ -963,7 +964,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -985,7 +986,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 4.3,
@@ -995,7 +996,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "quarterly",
-        "observation_age_days": 167,
+        "observation_age_days": 168,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 180,
@@ -1010,7 +1011,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1034,7 +1035,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 1.508,
@@ -1051,7 +1052,7 @@
       "quality": {
         "state": "forecast_freshness_unverified",
         "frequency": "nowcast",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": null,
@@ -1066,7 +1067,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1088,7 +1089,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 24665.201,
@@ -1098,7 +1099,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "quarterly",
-        "observation_age_days": 167,
+        "observation_age_days": 168,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 180,
@@ -1113,7 +1114,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPPOT",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1135,7 +1136,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 24200.4446936,
@@ -1145,7 +1146,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "quarterly",
-        "observation_age_days": 167,
+        "observation_age_days": 168,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 180,
@@ -1160,7 +1161,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1182,7 +1183,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 748220.0,
@@ -1190,9 +1191,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -1207,7 +1208,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1229,7 +1230,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 102.2421,
@@ -1237,9 +1238,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -1254,7 +1255,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1276,7 +1277,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 1309.0,
@@ -1284,9 +1285,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -1295,52 +1296,52 @@
     },
     "treasury3m": {
       "label": "3-month Treasury yield",
-      "value": 4.37,
+      "value": 4.39,
       "unit": "percent",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-14",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "increased",
+      "delta": 0.02,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": 1.0,
+          "value": 2.0,
           "direction": "up",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 4.36
+          "baseline_date": "2026-12-11",
+          "baseline_value": 4.37
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": 3.0,
+          "value": 2.0,
           "direction": "up",
-          "baseline_date": "2026-12-04",
-          "baseline_value": 4.34
+          "baseline_date": "2026-12-07",
+          "baseline_value": 4.37
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-11",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
         "previous_observation_date": "2026-12-11",
         "previous_value": 4.37,
-        "value_change": null
+        "value_change": 0.02
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-10",
-        "previous_value": 4.36,
-        "value_change": 0.01
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-11",
+        "previous_value": 4.37,
+        "value_change": 0.02
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "current",
         "frequency": "daily",
-        "observation_age_days": 4,
+        "observation_age_days": 2,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -1349,52 +1350,52 @@
     },
     "treasury2": {
       "label": "2-year Treasury yield",
-      "value": 4.74,
+      "value": 4.72,
       "unit": "percent",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-14",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "decreased",
+      "delta": -0.02,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": -4.0,
+          "value": -2.0,
           "direction": "down",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 4.78
+          "baseline_date": "2026-12-11",
+          "baseline_value": 4.74
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": -5.0,
+          "value": -7.0,
           "direction": "down",
-          "baseline_date": "2026-12-04",
+          "baseline_date": "2026-12-07",
           "baseline_value": 4.79
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-11",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
         "previous_observation_date": "2026-12-11",
         "previous_value": 4.74,
-        "value_change": null
+        "value_change": -0.02
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-10",
-        "previous_value": 4.78,
-        "value_change": -0.04
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-11",
+        "previous_value": 4.74,
+        "value_change": -0.02
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "current",
         "frequency": "daily",
-        "observation_age_days": 4,
+        "observation_age_days": 2,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -1403,47 +1404,47 @@
     },
     "spread10_2": {
       "label": "10-year minus 2-year spread",
-      "value": 0.14,
+      "value": 0.17,
       "unit": "percentage points",
-      "observation_date": "2026-12-14",
+      "observation_date": "2026-12-15",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "increased",
+      "delta": 0.03,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": 0.0,
-          "direction": "unchanged",
-          "baseline_date": "2026-12-11",
+          "value": 3.0,
+          "direction": "up",
+          "baseline_date": "2026-12-14",
           "baseline_value": 0.14
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": -8.0,
+          "value": -1.0,
           "direction": "down",
-          "baseline_date": "2026-12-07",
-          "baseline_value": 0.22
+          "baseline_date": "2026-12-08",
+          "baseline_value": 0.18
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-14",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
         "previous_observation_date": "2026-12-14",
         "previous_value": 0.14,
-        "value_change": null
+        "value_change": 0.03
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-14",
-        "previous_observation_date": "2026-12-11",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
+        "previous_observation_date": "2026-12-14",
         "previous_value": 0.14,
-        "value_change": null
+        "value_change": 0.03
       },
       "quality": {
         "state": "current",
@@ -1457,47 +1458,47 @@
     },
     "spread10_3m": {
       "label": "10-year minus 3-month spread",
-      "value": 0.47,
+      "value": 0.45,
       "unit": "percentage points",
-      "observation_date": "2026-12-14",
+      "observation_date": "2026-12-15",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "decreased",
+      "delta": -0.02,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": -4.0,
+          "value": -2.0,
           "direction": "down",
-          "baseline_date": "2026-12-11",
-          "baseline_value": 0.51
+          "baseline_date": "2026-12-14",
+          "baseline_value": 0.47
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": -17.0,
+          "value": -19.0,
           "direction": "down",
-          "baseline_date": "2026-12-07",
+          "baseline_date": "2026-12-08",
           "baseline_value": 0.64
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-14",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
         "previous_observation_date": "2026-12-14",
         "previous_value": 0.47,
-        "value_change": null
+        "value_change": -0.02
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-14",
-        "previous_observation_date": "2026-12-11",
-        "previous_value": 0.51,
-        "value_change": -0.04
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-15",
+        "previous_observation_date": "2026-12-14",
+        "previous_value": 0.47,
+        "value_change": -0.02
       },
       "quality": {
         "state": "current",
@@ -1515,9 +1516,9 @@
       "unit": "percent",
       "observation_date": "2026-12-14",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-      "status": "increased",
-      "delta": 0.01,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1538,12 +1539,12 @@
         }
       },
       "activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "type": "unchanged",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-14",
-        "previous_observation_date": "2026-12-11",
-        "previous_value": 4.13,
-        "value_change": 0.01
+        "previous_observation_date": "2026-12-14",
+        "previous_value": 4.14,
+        "value_change": null
       },
       "last_activity": {
         "type": "new_observation",
@@ -1556,7 +1557,7 @@
       "quality": {
         "state": "current",
         "frequency": "daily",
-        "observation_age_days": 1,
+        "observation_age_days": 2,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -1565,52 +1566,52 @@
     },
     "credit_spread": {
       "label": "High-yield option-adjusted spread",
-      "value": 3.8,
+      "value": 3.85,
       "unit": "percentage points",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-14",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "status": "increased",
+      "delta": 0.05,
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": 4.0,
+          "value": 5.0,
           "direction": "up",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 3.76
+          "baseline_date": "2026-12-11",
+          "baseline_value": 3.8
         },
         "secondary": {
           "period": "one_calendar_month",
           "unit": "bps",
-          "value": 50.0,
+          "value": 62.0,
           "direction": "up",
-          "baseline_date": "2026-11-11",
-          "baseline_value": 3.3
+          "baseline_date": "2026-11-13",
+          "baseline_value": 3.23
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
-        "observation_date": "2026-12-11",
+        "type": "new_observation",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
         "previous_observation_date": "2026-12-11",
         "previous_value": 3.8,
-        "value_change": null
+        "value_change": 0.05
       },
       "last_activity": {
         "type": "new_observation",
-        "detected_at": "2026-12-15T10:59:39.894198+00:00",
-        "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-10",
-        "previous_value": 3.76,
-        "value_change": 0.04
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
+        "observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-11",
+        "previous_value": 3.8,
+        "value_change": 0.05
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "current",
         "frequency": "daily",
-        "observation_age_days": 4,
+        "observation_age_days": 2,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -1625,7 +1626,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1647,7 +1648,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-04",
         "previous_observation_date": "2026-12-04",
         "previous_value": -0.422,
@@ -1664,7 +1665,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "weekly",
-        "observation_age_days": 11,
+        "observation_age_days": 12,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 21,
@@ -1679,7 +1680,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1701,7 +1702,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-04",
         "previous_observation_date": "2026-12-04",
         "previous_value": -0.4519,
@@ -1718,7 +1719,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "weekly",
-        "observation_age_days": 11,
+        "observation_age_days": 12,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 21,
@@ -1733,7 +1734,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1755,7 +1756,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-08",
         "previous_observation_date": "2026-12-08",
         "previous_value": 84.21,
@@ -1770,9 +1771,9 @@
         "value_change": -2.51
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "daily",
-        "observation_age_days": 7,
+        "observation_age_days": 8,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -1787,7 +1788,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1809,7 +1810,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 3.26111744583808,
@@ -1817,9 +1818,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -1834,7 +1835,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1856,7 +1857,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 0.29252495627400954,
@@ -1864,9 +1865,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -1881,7 +1882,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1903,7 +1904,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 3.844588778464675,
@@ -1911,9 +1912,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -1928,7 +1929,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1950,7 +1951,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 0.3175011150336804,
@@ -1958,9 +1959,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -1975,7 +1976,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1997,7 +1998,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 3.6257459295793826,
@@ -2005,9 +2006,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -2022,7 +2023,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -2044,7 +2045,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 2.9849689313400374,
@@ -2052,9 +2053,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -2069,7 +2070,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -2101,10 +2102,10 @@
         "baseline_value": 3.875
       },
       "activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "type": "unchanged",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-12-15",
-        "previous_observation_date": "2026-12-14",
+        "previous_observation_date": "2026-12-15",
         "previous_value": 4.125,
         "value_change": null
       },
@@ -2119,7 +2120,7 @@
       "quality": {
         "state": "current",
         "frequency": "policy",
-        "observation_age_days": 0,
+        "observation_age_days": 1,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -2134,7 +2135,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -2156,7 +2157,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 1.8445887784646748,
@@ -2164,9 +2165,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -2181,7 +2182,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
       "delta": 0.0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -2203,7 +2204,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 0.03041122153532516,
@@ -2211,9 +2212,9 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 75,
+        "observation_age_days": 76,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -2228,7 +2229,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
       "delta": 0,
       "status": "unchanged",
-      "retrieved_at": "2026-12-15T13:19:28.353710+00:00",
+      "retrieved_at": "2026-12-16T06:48:09.423035+00:00",
       "stale": false,
       "three_month_average_jobs": 47000.0,
       "period_deltas": {
@@ -2251,7 +2252,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-15T13:19:28.353710+00:00",
+        "detected_at": "2026-12-16T06:48:09.423035+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": -6000,
@@ -2261,7 +2262,7 @@
       "quality": {
         "state": "current",
         "frequency": "monthly",
-        "observation_age_days": 44,
+        "observation_age_days": 45,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
