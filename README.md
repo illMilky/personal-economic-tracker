@@ -1,16 +1,16 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/16 10:34 PM EST  
+**Last checked:** 12/17 01:39 PM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 4.00%–4.25%** — FOMC policy target.  
-  Observation: 12/16 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps
+  Observation: 12/17 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 4.14%** — Actual overnight unsecured federal funds rate.  
-  Observation: 12/15 · 1D: — 0 bps · Target: 4.00%–4.25%
+  Observation: 12/16 · 1D: — 0 bps · Target: 4.00%–4.25%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp · age warning
 
@@ -40,10 +40,10 @@
   Observation: 11/1 · 1M: ↓ 0.1 pp · 3M: ↓ 0.1 pp
 - **[Monthly payroll change](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): -6,000 jobs** — Net jobs added or lost in a month.  
   Observation: 11/1 · 3M average: +47,000 jobs/month
-- **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 193,000 claims** — New unemployment insurance claims.  
-  Observation: 12/5 · 1W: ↑ 12,000 claims · 4W: ↓ 9,000 claims
-- **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,661,000 claims** — Ongoing unemployment insurance claims.  
-  Observation: 11/28 · 1W: ↓ 51,000 claims · 4W: ↓ 32,000 claims
+- **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 181,000 claims** — New unemployment insurance claims.  
+  Observation: 12/12 · 1W: ↓ 14,000 claims · 4W: ↓ 21,000 claims
+- **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,683,000 claims** — Ongoing unemployment insurance claims.  
+  Observation: 12/5 · 1W: ↑ 30,000 claims · 4W: ↓ 109,000 claims
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): -0.03 pp** — Historical recession signal triggered at 0.50 pp.  
   Observation: 11/1 · 1M: ↓ 0.03 pp · Trigger: 0.50 pp
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
@@ -55,16 +55,16 @@
 
 - **[Real GDP growth (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA): 4.30%** — Official annualized quarterly real GDP growth.  
   Observation: 7/1 · 1Q: ↑ 2.1 pp · 1Y: ↑ 0.4 pp
-- **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 1.66%** — Model estimate of quarterly GDP growth.  
-  Observation: 10/1 · Previous forecast: ↑ 0.15 pp · forecast freshness unverified
+- **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 1.47%** — Model estimate of quarterly GDP growth.  
+  Observation: 10/1 · Previous forecast: ↓ 0.19 pp · forecast freshness unverified
 - **[Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1): 24,665.20 billions chained dollars** — Inflation-adjusted output.  
   Observation: 7/1 · 1Q: ↑ 1.05% · 1Y: ↑ 2.29%
 - **[Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS): 748,738 million USD** — Nominal retail and food services sales.  
   Observation: 11/1 · 1M: ↑ 0.01% · 1Y: ↑ 6.25%
 - **[Industrial production](https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO): 102.29 index** — Manufacturing mining and utility output index.  
   Observation: 11/1 · 1M: ↓ 0.12% · 1Y: ↑ 1.84%
-- **[Housing starts (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST): 1,309 thousand units** — Annualized new residential construction starts.  
-  Observation: 10/1 · 1M: ↑ 9.91% · 1Y: ↑ 2.83% · age warning
+- **[Housing starts (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST): 1,191 thousand units** — Annualized new residential construction starts.  
+  Observation: 11/1 · 1M: ↓ 7.1% · 1Y: ↓ 9.7%
 
 ## 05 — Financial Conditions & Economic Stress
 
@@ -78,12 +78,12 @@
   Observation: 12/16 · 1W: ↑ 5 bps · Reference: 0
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.51 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/16 · 1W: ↓ 3 bps · Reference: 0
-- **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.20%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/15 · 1D: ↑ 6 bps · vs EFFR: +6.0 bps
-- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.91 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 12/15 · 1D: ↑ 6 bps · 1M: ↑ 68 bps
-- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 25.40 index points** — Expected 30-day equity volatility.  
-  Observation: 12/15 · 1D: ↑ 0.79 index points · 1W: ↑ 3.57 index points
+- **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.18%** — Overnight Treasury-secured funding rate.  
+  Observation: 12/16 · 1D: ↓ 2 bps · vs EFFR: +4.0 bps
+- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.89 pp** — Extra yield on below-investment-grade corporate bonds.  
+  Observation: 12/16 · 1D: ↓ 2 bps · 1M: ↑ 55 bps
+- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 23.77 index points** — Expected 30-day equity volatility.  
+  Observation: 12/16 · 1D: ↓ 1.63 index points · 1W: ↑ 3.04 index points
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.433 index** — Positive means tighter-than-average financial conditions.  
   Observation: 12/11 · 1W: ↓ 0 index units · Reference: 0
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.224 index** — Positive means above-average financial stress.  
@@ -93,8 +93,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 6,974.08 index points** — Large-cap US equity index.  
   Observation: 12/16 · 1D: ↑ 1.17% · 1W: ↓ 3.91%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 42.77 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/16 · 1D: ↓ 0.91% · 1W: ↓ 9.2%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 43.48 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/17 · 1D: ↑ 1.67% · 1W: ↓ 7.69%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 77.73 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/15 · 1D: ↓ 1.84% · 1W: ↓ 7.7%
 
@@ -116,7 +116,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 4.00%–4.25% (as of 12/16). **Change:** Last decision: ↑ 25 bps · YTD: ↑ 50 bps.
+**Latest target rate:** 4.00%–4.25% (as of 12/17). **Change:** Last decision: ↑ 25 bps · YTD: ↑ 50 bps.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
