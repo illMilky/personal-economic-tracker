@@ -1,0 +1,101 @@
+"""Release-aware freshness. Never replaces the tracker observation or value."""
+import html
+import re
+from datetime import date, datetime, timedelta
+from decimal import Decimal, ROUND_HALF_UP
+from urllib.request import Request, urlopen
+
+BEA = "https://www.bea.gov/news/schedule/full"
+BLS = "https://www.bls.gov/schedule/news_release/jolts.htm"
+ATLANTA = "https://www.atlantafed.org/research-and-data/data/gdpnow"
+PCE = frozenset({
+    "headline_pce_index", "headline_pce_yoy", "headline_pce_mom",
+    "core_pce_index", "core_pce_yoy", "core_pce_mom", "core_pce_3m",
+    "core_pce_6m", "inflation_gap", "real_policy_rate",
+})
+
+# Official calendar snapshot checked 2026-12-21 (release dates in ET).
+# Refresh as schedules change; after the final listed release the conservative
+# calendar-age heuristic takes over. A release is not an ingestion timestamp.
+CALENDARS = {
+    "pce": (BEA, "08:30", (
+        ("2026-10", "2026-11-25"), ("2026-11", "2026-12-23"),
+        ("2026-12", "2027-01-28"), ("2027-01", "2027-02-25"),
+        ("2027-02", "2027-03-31"), ("2027-03", "2027-04-29"),
+        ("2027-04", "2027-05-27"), ("2027-05", "2027-06-25"),
+        ("2027-06", "2027-07-29"), ("2027-07", "2027-08-25"),
+        ("2027-08", "2027-09-30"), ("2027-09", "2027-10-28"),
+        ("2027-10", "2027-11-24"), ("2027-11", "2027-12-22"),
+    )),
+    "jolts": (BLS, "10:00", (
+        ("2026-10", "2026-12-01"), ("2026-11", "2027-01-05"),
+        ("2026-12", "2027-02-02"), ("2027-01", "2027-03-09"),
+        ("2027-02", "2027-03-30"), ("2027-03", "2027-05-04"),
+        ("2027-04", "2027-06-02"), ("2027-05", "2027-06-29"),
+        ("2027-06", "2027-08-03"), ("2027-07", "2027-08-31"),
+        ("2027-08", "2027-10-05"), ("2027-09", "2027-11-02"),
+        ("2027-10", "2027-12-01"),
+    )),
+}
+
+def monthly_quality(key, observed, now):
+    family = "pce" if key in PCE else "jolts" if key == "jolts" else None
+    if family is None:
+        return None
+    source, release_time, rows = CALENDARS[family]
+    schedule = [(month, datetime.fromisoformat(f"{day}T{release_time}").replace(tzinfo=now.tzinfo))
+                for month, day in rows]
+    if now < schedule[0][1] or now >= schedule[-1][1] + timedelta(hours=24):
+        return None
+    expected_month, released = [pair for pair in schedule if pair[1] <= now][-1]
+    next_due = next((due for _, due in schedule if due > now), None)
+    state = "current" if observed[:7] >= expected_month else (
+        "within_extended_cycle" if now < released + timedelta(hours=24) else "age_warning"
+    )
+    return dict(state=state, method="official_release_schedule", release_calendar_source=source,
+                expected_observation_period=expected_month,
+                scheduled_release_at=released.isoformat(),
+                next_scheduled_release_at=next_due.isoformat() if next_due else None,
+                age_warning_after_days=None)
+
+def parse_gdpnow(page):
+    # The publisher's headline card groups value, target quarter, update date and
+    # next update. Reject missing/ambiguous fields rather than interpreting Q4's start.
+    match = re.search(r'<p[^>]+class=["\']data-value["\'][^>]*>\s*([+-]?\d+(?:\.\d+)?)\s*%+\s*</p>\s*((?:<p>.*?</p>\s*){3})', page, re.I|re.S)
+    if not match:
+        return None
+    headline = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", match[2])).split())
+    info = re.fullmatch(
+        r"(?:First|Second|Third|Fourth)-Quarter GDPNow Estimate for (\d{4}):Q([1-4]) "
+        r"Updated:\s*([A-Za-z]+ \d{1,2}, \d{4}) Next update:\s*([A-Za-z]+ \d{1,2}, \d{4})", headline, re.I,
+    )
+    if not info:
+        return None
+    year, quarter, updated, next_update = info.groups()
+    start = date(int(year), (int(quarter)-1)*3+1, 1)
+    return (start, Decimal(match[1]), datetime.strptime(updated, "%B %d, %Y").date(),
+            datetime.strptime(next_update, "%B %d, %Y").date())
+
+def read_gdpnow():
+    try:
+        req = Request(ATLANTA, headers={"User-Agent": "PersonalEconomicTracker/1.0", "Accept": "text/html"})
+        with urlopen(req, timeout=8) as response:
+            return parse_gdpnow(response.read(4_000_000).decode("utf-8"))
+    except (OSError, ValueError):
+        return None
+
+def forecast_quality(metric, today, published):
+    if not published:
+        return None
+    start, quoted, updated, next_update = published
+    if not (updated <= today and updated < next_update and today <= next_update + timedelta(days=1)):
+        return None
+    same_quarter = metric["observation_date"] == start.isoformat()
+    same_quote = Decimal(str(metric["value"])).quantize(quoted, rounding=ROUND_HALF_UP) == quoted
+    # Give FRED one calendar day after an update to mirror the publisher.
+    state = ("current" if today <= next_update else "within_extended_cycle") if same_quarter and same_quote else (
+        "age_warning" if today > updated + timedelta(days=1) else "forecast_freshness_unverified"
+    )
+    return dict(state=state, method="publisher_headline_comparison", forecast_source=ATLANTA,
+                publisher_updated_date=updated.isoformat(), next_publisher_update_date=next_update.isoformat(),
+                publisher_forecast_quarter=f"{start.year}:Q{(start.month-1)//3+1}")
