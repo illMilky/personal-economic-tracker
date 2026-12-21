@@ -1,12 +1,13 @@
 {
   "quality_summary": {
-    "source_error": 33,
-    "current": 6,
-    "within_extended_cycle": 4
+    "source_error": 31,
+    "current": 2,
+    "within_extended_cycle": 7,
+    "age_warning": 3
   },
   "historical_reconciliation": {
     "baseline_series": 0,
-    "checked_series": 9,
+    "checked_series": 8,
     "historical_revisions": 0,
     "errors": {}
   },
@@ -61,8 +62,8 @@
     }
   ],
   "fomc_calendar_error": null,
-  "last_checked_utc": "2026-12-18T23:07:05.522178+00:00",
-  "last_checked_eastern": "2026-12-18 06:07 PM EST",
+  "last_checked_utc": "2026-12-21T05:53:15.907066+00:00",
+  "last_checked_eastern": "2026-12-21 12:53 AM EST",
   "metrics": {
     "fed_lower": {
       "label": "Fed target lower bound",
@@ -102,7 +103,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-18",
         "previous_observation_date": "2026-12-18",
         "previous_value": 4.0,
@@ -119,13 +120,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "policy",
-        "observation_age_days": 0,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 3,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "fed_upper": {
       "label": "Fed target upper bound",
@@ -165,7 +166,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-18",
         "previous_observation_date": "2026-12-18",
         "previous_value": 4.25,
@@ -182,57 +183,57 @@
       "quality": {
         "state": "source_error",
         "frequency": "policy",
-        "observation_age_days": 0,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 3,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "silver": {
       "label": "Silver (XAG/USD indicative spot)",
-      "value": 42.906502,
+      "value": 43.078499,
       "unit": "USD/troy oz",
-      "observation_date": "2026-12-18",
+      "observation_date": "2026-12-21",
       "source": "https://api.gold-api.com/price/XAG",
       "status": "increased",
-      "delta": 0.156,
-      "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
+      "delta": 0.172,
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "percent_change",
-          "value": 0.67104564,
+          "value": 0.40086465,
           "direction": "up",
-          "baseline_date": "2026-12-17",
-          "baseline_value": 42.620499
+          "baseline_date": "2026-12-18",
+          "baseline_value": 42.906502
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "percent_change",
-          "value": -1.42667969,
+          "value": -0.16686249,
           "direction": "down",
-          "baseline_date": "2026-12-11",
-          "baseline_value": 43.5275
+          "baseline_date": "2026-12-14",
+          "baseline_value": 43.150501
         }
       },
       "activity": {
-        "type": "quote_update",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
-        "observation_date": "2026-12-18",
+        "type": "new_observation",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-12-21",
         "previous_observation_date": "2026-12-18",
-        "previous_value": 42.7505,
-        "value_change": 0.156002
+        "previous_value": 42.906502,
+        "value_change": 0.171997
       },
       "last_activity": {
-        "type": "quote_update",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
-        "observation_date": "2026-12-18",
+        "type": "new_observation",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-12-21",
         "previous_observation_date": "2026-12-18",
-        "previous_value": 42.7505,
-        "value_change": 0.156002
+        "previous_value": 42.906502,
+        "value_change": 0.171997
       },
       "quality": {
         "state": "current",
@@ -274,7 +275,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
         "previous_observation_date": "2026-12-17",
         "previous_value": 7196.6,
@@ -291,28 +292,82 @@
       "quality": {
         "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 1,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "treasury10": {
       "label": "10-year Treasury yield",
-      "value": 4.9,
+      "value": 4.99,
       "unit": "percent",
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-17",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "status": "source error",
-      "delta": null,
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "status": "increased",
+      "delta": 0.09,
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
+          "value": 9.0,
+          "direction": "up",
+          "baseline_date": "2026-12-16",
+          "baseline_value": 4.9
+        },
+        "secondary": {
+          "period": "seven_calendar_days",
+          "unit": "bps",
+          "value": 6.0,
+          "direction": "up",
+          "baseline_date": "2026-12-10",
+          "baseline_value": 4.93
+        }
+      },
+      "activity": {
+        "type": "new_observation",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-12-17",
+        "previous_observation_date": "2026-12-16",
+        "previous_value": 4.9,
+        "value_change": 0.09
+      },
+      "last_activity": {
+        "type": "new_observation",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-12-17",
+        "previous_observation_date": "2026-12-16",
+        "previous_value": 4.9,
+        "value_change": 0.09
+      },
+      "quality": {
+        "state": "within_extended_cycle",
+        "frequency": "daily",
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 0,
+        "flags": [],
+        "age_warning_after_days": 7,
+        "method": "calendar_age_heuristic"
+      }
+    },
+    "vix": {
+      "label": "VIX index",
+      "value": 20.38,
+      "unit": "index points",
+      "observation_date": "2026-12-17",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+      "status": "source error",
+      "delta": null,
+      "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
+      "stale": true,
+      "period_deltas": {
+        "primary": {
+          "period": "previous_available_day",
+          "unit": "index points",
           "value": null,
           "direction": "unavailable",
           "baseline_date": null,
@@ -320,7 +375,7 @@
         },
         "secondary": {
           "period": "seven_calendar_days",
-          "unit": "bps",
+          "unit": "index points",
           "value": null,
           "direction": "unavailable",
           "baseline_date": null,
@@ -329,62 +384,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
-        "observation_date": "2026-12-16",
-        "previous_observation_date": "2026-12-16",
-        "previous_value": 4.9,
-        "value_change": null
-      },
-      "last_activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-17T23:06:23.871134+00:00",
-        "observation_date": "2026-12-16",
-        "previous_observation_date": "2026-12-15",
-        "previous_value": 4.84,
-        "value_change": 0.06
-      },
-      "quality": {
-        "state": "source_error",
-        "frequency": "daily",
-        "observation_age_days": 2,
-        "retrieval_age_seconds": 7001,
-        "flags": [],
-        "age_warning_after_days": 7,
-        "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
-    },
-    "vix": {
-      "label": "VIX index",
-      "value": 20.38,
-      "unit": "index points",
-      "observation_date": "2026-12-17",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "status": "unchanged",
-      "delta": 0.0,
-      "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
-      "stale": false,
-      "period_deltas": {
-        "primary": {
-          "period": "previous_available_day",
-          "unit": "index points",
-          "value": -3.39,
-          "direction": "down",
-          "baseline_date": "2026-12-16",
-          "baseline_value": 23.77
-        },
-        "secondary": {
-          "period": "seven_calendar_days",
-          "unit": "index points",
-          "value": -5.85,
-          "direction": "down",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 26.23
-        }
-      },
-      "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
         "previous_observation_date": "2026-12-17",
         "previous_value": 20.38,
@@ -399,14 +399,15 @@
         "value_change": -3.39
       },
       "quality": {
-        "state": "current",
+        "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 1,
-        "retrieval_age_seconds": 0,
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 197170,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
-      }
+      },
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "core_pce_index": {
       "label": "Core PCE price index",
@@ -438,7 +439,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 131.312,
@@ -448,13 +449,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "effr": {
       "label": "Effective Federal Funds Rate",
@@ -486,7 +487,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
         "previous_observation_date": "2026-12-17",
         "previous_value": 4.14,
@@ -503,13 +504,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 1,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "headline_pce_index": {
       "label": "Headline PCE price index",
@@ -541,7 +542,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 132.703,
@@ -551,13 +552,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "breakeven5": {
       "label": "5-year breakeven inflation",
@@ -589,7 +590,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
         "previous_observation_date": "2026-12-17",
         "previous_value": 2.11,
@@ -606,13 +607,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 1,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "unemployment": {
       "label": "Unemployment rate",
@@ -622,7 +623,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -644,7 +645,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": 4.0,
@@ -654,7 +655,7 @@
       "quality": {
         "state": "within_extended_cycle",
         "frequency": "monthly",
-        "observation_age_days": 47,
+        "observation_age_days": 50,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
@@ -691,7 +692,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": 159209.0,
@@ -701,13 +702,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 47,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 50,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "initial_claims": {
       "label": "Initial jobless claims",
@@ -739,7 +740,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-12",
         "previous_observation_date": "2026-12-12",
         "previous_value": 181000.0,
@@ -756,13 +757,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "weekly",
-        "observation_age_days": 6,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 9,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 21,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "continuing_claims": {
       "label": "Continuing jobless claims",
@@ -770,31 +771,31 @@
       "unit": "claims",
       "observation_date": "2026-12-05",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA",
-      "status": "unchanged",
-      "delta": 0.0,
+      "status": "source error",
+      "delta": null,
       "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
-      "stale": false,
+      "stale": true,
       "period_deltas": {
         "primary": {
           "period": "previous_week",
           "unit": "claims",
-          "value": 30000.0,
-          "direction": "up",
-          "baseline_date": "2026-11-28",
-          "baseline_value": 1653000.0
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         },
         "secondary": {
           "period": "four_weeks",
           "unit": "claims",
-          "value": -109000.0,
-          "direction": "down",
-          "baseline_date": "2026-11-07",
-          "baseline_value": 1792000.0
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_error",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-05",
         "previous_observation_date": "2026-12-05",
         "previous_value": 1683000.0,
@@ -809,14 +810,15 @@
         "value_change": 22000.0
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "source_error",
         "frequency": "weekly",
-        "observation_age_days": 13,
-        "retrieval_age_seconds": 0,
+        "observation_age_days": 16,
+        "retrieval_age_seconds": 197170,
         "flags": [],
         "age_warning_after_days": 21,
         "method": "calendar_age_heuristic"
-      }
+      },
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "sahm": {
       "label": "Sahm Rule",
@@ -848,7 +850,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": -0.03,
@@ -858,13 +860,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 47,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 50,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "jolts": {
       "label": "JOLTS job openings",
@@ -896,7 +898,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 7739.0,
@@ -906,13 +908,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "eci": {
       "label": "Employment Cost Index",
@@ -944,7 +946,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 178.574,
@@ -954,13 +956,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "quarterly",
-        "observation_age_days": 170,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 173,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 180,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "gdp_growth": {
       "label": "Real GDP growth (annualized)",
@@ -968,47 +970,53 @@
       "unit": "percent",
       "observation_date": "2026-07-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
-      "status": "source error",
-      "delta": null,
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_quarter",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 2.1,
+          "direction": "up",
+          "baseline_date": "2026-04-01",
+          "baseline_value": 2.2
         },
         "secondary": {
           "period": "four_quarters",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.4,
+          "direction": "up",
+          "baseline_date": "2025-07-01",
+          "baseline_value": 3.9
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 4.3,
         "value_change": null
       },
-      "last_activity": null,
+      "last_activity": {
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-07-01",
+        "previous_observation_date": "2026-07-01",
+        "previous_value": 4.3,
+        "value_change": null
+      },
       "quality": {
-        "state": "source_error",
+        "state": "within_extended_cycle",
         "frequency": "quarterly",
-        "observation_age_days": 170,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 173,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 180,
         "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
+      }
     },
     "gdpnow": {
       "label": "GDPNow estimate",
@@ -1040,7 +1048,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 1.4654,
@@ -1057,13 +1065,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "nowcast",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": null,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "real_gdp": {
       "label": "Real GDP",
@@ -1071,31 +1079,31 @@
       "unit": "billions chained dollars",
       "observation_date": "2026-07-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
-      "status": "unchanged",
-      "delta": 0.0,
+      "status": "source error",
+      "delta": null,
       "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
-      "stale": false,
+      "stale": true,
       "period_deltas": {
         "primary": {
           "period": "previous_quarter",
           "unit": "percent_change",
-          "value": 1.05371142,
-          "direction": "up",
-          "baseline_date": "2026-04-01",
-          "baseline_value": 24408.011
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         },
         "secondary": {
           "period": "four_quarters",
           "unit": "percent_change",
-          "value": 2.29019939,
-          "direction": "up",
-          "baseline_date": "2025-07-01",
-          "baseline_value": 24112.966
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_error",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 24665.201,
@@ -1103,14 +1111,15 @@
       },
       "last_activity": null,
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "source_error",
         "frequency": "quarterly",
-        "observation_age_days": 170,
-        "retrieval_age_seconds": 0,
+        "observation_age_days": 173,
+        "retrieval_age_seconds": 197170,
         "flags": [],
         "age_warning_after_days": 180,
         "method": "calendar_age_heuristic"
-      }
+      },
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "potential_gdp": {
       "label": "Potential real GDP",
@@ -1142,7 +1151,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-07-01",
         "previous_observation_date": "2026-07-01",
         "previous_value": 24200.4446936,
@@ -1152,13 +1161,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "quarterly",
-        "observation_age_days": 170,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 173,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 180,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "retail_sales": {
       "label": "Retail sales",
@@ -1166,31 +1175,31 @@
       "unit": "million USD",
       "observation_date": "2026-11-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS",
-      "status": "unchanged",
-      "delta": 0.0,
+      "status": "source error",
+      "delta": null,
       "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
-      "stale": false,
+      "stale": true,
       "period_deltas": {
         "primary": {
           "period": "previous_month",
           "unit": "percent_change",
-          "value": 0.00601047,
-          "direction": "up",
-          "baseline_date": "2026-10-01",
-          "baseline_value": 748693.0
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         },
         "secondary": {
           "period": "twelve_months",
           "unit": "percent_change",
-          "value": 6.24827942,
-          "direction": "up",
-          "baseline_date": "2025-11-01",
-          "baseline_value": 704706.0
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_error",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": 748738.0,
@@ -1205,14 +1214,15 @@
         "value_change": 518.0
       },
       "quality": {
-        "state": "within_extended_cycle",
+        "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 47,
-        "retrieval_age_seconds": 0,
+        "observation_age_days": 50,
+        "retrieval_age_seconds": 197170,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
-      }
+      },
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "industrial_production": {
       "label": "Industrial production",
@@ -1244,7 +1254,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": 102.2902,
@@ -1261,13 +1271,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 47,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 50,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "housing_starts": {
       "label": "Housing starts (annualized)",
@@ -1275,54 +1285,53 @@
       "unit": "thousand units",
       "observation_date": "2026-11-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
-      "status": "source error",
-      "delta": null,
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_month",
           "unit": "percent_change",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": -7.09828393,
+          "direction": "down",
+          "baseline_date": "2026-10-01",
+          "baseline_value": 1282.0
         },
         "secondary": {
           "period": "twelve_months",
           "unit": "percent_change",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": -9.70432146,
+          "direction": "down",
+          "baseline_date": "2025-11-01",
+          "baseline_value": 1319.0
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": 1191.0,
         "value_change": null
       },
       "last_activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-17T18:39:50.973134+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
-        "previous_observation_date": "2026-10-01",
-        "previous_value": 1309.0,
-        "value_change": -118.0
+        "previous_observation_date": "2026-11-01",
+        "previous_value": 1191.0,
+        "value_change": null
       },
       "quality": {
-        "state": "source_error",
+        "state": "within_extended_cycle",
         "frequency": "monthly",
-        "observation_age_days": 47,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 50,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
+      }
     },
     "treasury3m": {
       "label": "3-month Treasury yield",
@@ -1354,7 +1363,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-16",
         "previous_observation_date": "2026-12-16",
         "previous_value": 4.39,
@@ -1371,13 +1380,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 2,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 5,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "treasury2": {
       "label": "2-year Treasury yield",
@@ -1385,35 +1394,35 @@
       "unit": "percent",
       "observation_date": "2026-12-17",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "status": "increased",
-      "delta": 0.1,
+      "status": "source error",
+      "delta": null,
       "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
-      "stale": false,
+      "stale": true,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": 10.0,
-          "direction": "up",
-          "baseline_date": "2026-12-16",
-          "baseline_value": 4.71
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": 3.0,
-          "direction": "up",
-          "baseline_date": "2026-12-10",
-          "baseline_value": 4.78
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         }
       },
       "activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_error",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
-        "previous_observation_date": "2026-12-16",
-        "previous_value": 4.71,
-        "value_change": 0.1
+        "previous_observation_date": "2026-12-17",
+        "previous_value": 4.81,
+        "value_change": null
       },
       "last_activity": {
         "type": "new_observation",
@@ -1424,14 +1433,15 @@
         "value_change": 0.1
       },
       "quality": {
-        "state": "current",
+        "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 1,
-        "retrieval_age_seconds": 0,
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 197170,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
-      }
+      },
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "spread10_2": {
       "label": "10-year minus 2-year spread",
@@ -1439,35 +1449,35 @@
       "unit": "percentage points",
       "observation_date": "2026-12-18",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
-      "status": "decreased",
-      "delta": -0.01,
+      "status": "source error",
+      "delta": null,
       "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
-      "stale": false,
+      "stale": true,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": -1.0,
-          "direction": "down",
-          "baseline_date": "2026-12-17",
-          "baseline_value": 0.18
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": 3.0,
-          "direction": "up",
-          "baseline_date": "2026-12-11",
-          "baseline_value": 0.14
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         }
       },
       "activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_error",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-18",
-        "previous_observation_date": "2026-12-17",
-        "previous_value": 0.18,
-        "value_change": -0.01
+        "previous_observation_date": "2026-12-18",
+        "previous_value": 0.17,
+        "value_change": null
       },
       "last_activity": {
         "type": "new_observation",
@@ -1478,14 +1488,15 @@
         "value_change": -0.01
       },
       "quality": {
-        "state": "current",
+        "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 0,
-        "retrieval_age_seconds": 0,
+        "observation_age_days": 3,
+        "retrieval_age_seconds": 197170,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
-      }
+      },
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "spread10_3m": {
       "label": "10-year minus 3-month spread",
@@ -1517,7 +1528,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
         "previous_observation_date": "2026-12-17",
         "previous_value": 0.59,
@@ -1534,13 +1545,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "daily",
-        "observation_age_days": 1,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "sofr": {
       "label": "SOFR",
@@ -1548,54 +1559,53 @@
       "unit": "percent",
       "observation_date": "2026-12-17",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-      "status": "source error",
-      "delta": null,
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "bps",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": -1.0,
+          "direction": "down",
+          "baseline_date": "2026-12-16",
+          "baseline_value": 4.18
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "bps",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 2.0,
+          "direction": "up",
+          "baseline_date": "2026-12-10",
+          "baseline_value": 4.15
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
         "previous_observation_date": "2026-12-17",
         "previous_value": 4.17,
         "value_change": null
       },
       "last_activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-18T18:24:35.841748+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
-        "previous_observation_date": "2026-12-16",
-        "previous_value": 4.18,
-        "value_change": -0.01
+        "previous_observation_date": "2026-12-17",
+        "previous_value": 4.17,
+        "value_change": null
       },
       "quality": {
-        "state": "source_error",
+        "state": "within_extended_cycle",
         "frequency": "daily",
-        "observation_age_days": 1,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 4,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
+      }
     },
     "credit_spread": {
       "label": "High-yield option-adjusted spread",
@@ -1605,7 +1615,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "status": "unchanged",
       "delta": 0.0,
-      "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
       "stale": false,
       "period_deltas": {
         "primary": {
@@ -1627,7 +1637,7 @@
       },
       "activity": {
         "type": "unchanged",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-17",
         "previous_observation_date": "2026-12-17",
         "previous_value": 3.71,
@@ -1642,9 +1652,9 @@
         "value_change": -0.18
       },
       "quality": {
-        "state": "current",
+        "state": "within_extended_cycle",
         "frequency": "daily",
-        "observation_age_days": 1,
+        "observation_age_days": 4,
         "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
@@ -1657,31 +1667,31 @@
       "unit": "index",
       "observation_date": "2026-12-11",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
-      "status": "unchanged",
-      "delta": 0.0,
+      "status": "source error",
+      "delta": null,
       "retrieved_at": "2026-12-18T23:07:05.522178+00:00",
-      "stale": false,
+      "stale": true,
       "period_deltas": {
         "primary": {
           "period": "previous_week",
           "unit": "index_units",
-          "value": -0.004,
-          "direction": "down",
-          "baseline_date": "2026-12-04",
-          "baseline_value": -0.429
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         },
         "secondary": {
           "period": "four_weeks",
           "unit": "index_units",
-          "value": 0.0,
-          "direction": "unchanged",
-          "baseline_date": "2026-11-13",
-          "baseline_value": -0.433
+          "value": null,
+          "direction": "unavailable",
+          "baseline_date": null,
+          "baseline_value": null
         }
       },
       "activity": {
-        "type": "unchanged",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_error",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-11",
         "previous_observation_date": "2026-12-11",
         "previous_value": -0.433,
@@ -1696,14 +1706,15 @@
         "value_change": -0.011
       },
       "quality": {
-        "state": "current",
+        "state": "source_error",
         "frequency": "weekly",
-        "observation_age_days": 7,
-        "retrieval_age_seconds": 0,
+        "observation_age_days": 10,
+        "retrieval_age_seconds": 197170,
         "flags": [],
         "age_warning_after_days": 21,
         "method": "calendar_age_heuristic"
-      }
+      },
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "stlfsi": {
       "label": "St. Louis Fed Financial Stress Index",
@@ -1711,54 +1722,53 @@
       "unit": "index",
       "observation_date": "2026-12-11",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4",
-      "status": "source error",
-      "delta": null,
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_week",
           "unit": "index_units",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.2272,
+          "direction": "up",
+          "baseline_date": "2026-12-04",
+          "baseline_value": -0.4515
         },
         "secondary": {
           "period": "four_weeks",
           "unit": "index_units",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.6415,
+          "direction": "up",
+          "baseline_date": "2026-11-13",
+          "baseline_value": -0.8658
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-11",
         "previous_observation_date": "2026-12-11",
         "previous_value": -0.2243,
         "value_change": null
       },
       "last_activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-16T21:56:13.378992+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-11",
-        "previous_observation_date": "2026-12-04",
-        "previous_value": -0.4519,
-        "value_change": 0.2276
+        "previous_observation_date": "2026-12-11",
+        "previous_value": -0.2243,
+        "value_change": null
       },
       "quality": {
-        "state": "source_error",
+        "state": "current",
         "frequency": "weekly",
-        "observation_age_days": 7,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 10,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 21,
         "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
+      }
     },
     "wti": {
       "label": "WTI crude oil spot",
@@ -1766,54 +1776,53 @@
       "unit": "USD/barrel",
       "observation_date": "2026-12-15",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-      "status": "source error",
-      "delta": null,
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "status": "unchanged",
+      "delta": 0.0,
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_available_day",
           "unit": "percent_change",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": -1.84366713,
+          "direction": "down",
+          "baseline_date": "2026-12-14",
+          "baseline_value": 79.19
         },
         "secondary": {
           "period": "seven_calendar_days",
           "unit": "percent_change",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": -7.69504809,
+          "direction": "down",
+          "baseline_date": "2026-12-08",
+          "baseline_value": 84.21
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-15",
         "previous_observation_date": "2026-12-15",
         "previous_value": 77.73,
         "value_change": null
       },
       "last_activity": {
-        "type": "new_observation",
-        "detected_at": "2026-12-16T21:56:13.378992+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-15",
-        "previous_observation_date": "2026-12-08",
-        "previous_value": 84.21,
-        "value_change": -6.48
+        "previous_observation_date": "2026-12-15",
+        "previous_value": 77.73,
+        "value_change": null
       },
       "quality": {
-        "state": "source_error",
+        "state": "within_extended_cycle",
         "frequency": "daily",
-        "observation_age_days": 3,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 6,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
+      }
     },
     "core_pce_yoy": {
       "label": "Core PCE inflation (YoY)",
@@ -1845,7 +1854,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 3.26111744583808,
@@ -1855,13 +1864,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "core_pce_mom": {
       "label": "Core PCE inflation (MoM)",
@@ -1893,7 +1902,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 0.29252495627400954,
@@ -1903,13 +1912,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "headline_pce_yoy": {
       "label": "Headline PCE YoY",
@@ -1917,47 +1926,53 @@
       "value": 3.844588778464675,
       "observation_date": "2026-10-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
-      "delta": null,
-      "status": "source error",
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "delta": 0.0,
+      "status": "unchanged",
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_month",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.17533854,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 3.6692502409855665
         },
         "secondary": {
           "period": "three_months",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.47280179,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 3.3717869919468013
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 3.844588778464675,
         "value_change": null
       },
-      "last_activity": null,
+      "last_activity": {
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-10-01",
+        "previous_observation_date": "2026-10-01",
+        "previous_value": 3.844588778464675,
+        "value_change": null
+      },
       "quality": {
-        "state": "source_error",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
+      }
     },
     "headline_pce_mom": {
       "label": "Headline PCE MoM",
@@ -1965,47 +1980,53 @@
       "value": 0.3175011150336804,
       "observation_date": "2026-10-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
-      "delta": null,
-      "status": "source error",
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "delta": 0.0,
+      "status": "unchanged",
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_month",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": -0.18240392,
+          "direction": "down",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 0.499905033238357
         },
         "secondary": {
           "period": "three_months",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.25724453,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 0.06025658627371033
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 0.3175011150336804,
         "value_change": null
       },
-      "last_activity": null,
+      "last_activity": {
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-10-01",
+        "previous_observation_date": "2026-10-01",
+        "previous_value": 0.3175011150336804,
+        "value_change": null
+      },
       "quality": {
-        "state": "source_error",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
-      },
-      "error": "HTTP Error 403: Forbidden"
+      }
     },
     "core_pce_3m": {
       "label": "Core PCE 3-month annualized",
@@ -2037,7 +2058,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 3.6257459295793826,
@@ -2047,13 +2068,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "core_pce_6m": {
       "label": "Core PCE 6-month annualized",
@@ -2085,7 +2106,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 2.9849689313400374,
@@ -2095,13 +2116,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "fed_midpoint": {
       "label": "Federal funds target midpoint",
@@ -2141,7 +2162,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-12-18",
         "previous_observation_date": "2026-12-18",
         "previous_value": 4.125,
@@ -2158,8 +2179,8 @@
       "quality": {
         "state": "source_error",
         "frequency": "policy",
-        "observation_age_days": 0,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 3,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 7,
         "method": "calendar_age_heuristic"
@@ -2172,47 +2193,53 @@
       "value": 1.8445887784646748,
       "observation_date": "2026-10-01",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
-      "delta": null,
-      "status": "source error",
-      "retrieved_at": "2026-12-18T21:10:24.377070+00:00",
-      "stale": true,
+      "delta": 0.0,
+      "status": "unchanged",
+      "retrieved_at": "2026-12-21T05:53:15.907066+00:00",
+      "stale": false,
       "period_deltas": {
         "primary": {
           "period": "previous_month",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.17533854,
+          "direction": "up",
+          "baseline_date": "2026-09-01",
+          "baseline_value": 1.6692502409855665
         },
         "secondary": {
           "period": "three_months",
           "unit": "pp",
-          "value": null,
-          "direction": "unavailable",
-          "baseline_date": null,
-          "baseline_value": null
+          "value": 0.47280179,
+          "direction": "up",
+          "baseline_date": "2026-07-01",
+          "baseline_value": 1.3717869919468013
         }
       },
       "activity": {
-        "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 1.8445887784646748,
         "value_change": null
       },
-      "last_activity": null,
+      "last_activity": {
+        "type": "source_recovery",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
+        "observation_date": "2026-10-01",
+        "previous_observation_date": "2026-10-01",
+        "previous_value": 1.8445887784646748,
+        "value_change": null
+      },
       "quality": {
-        "state": "source_error",
+        "state": "age_warning",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 0,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
-      },
-      "error": "Input unavailable: headline_pce_yoy"
+      }
     },
     "real_policy_rate": {
       "label": "Backward-looking real policy rate proxy",
@@ -2244,7 +2271,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-10-01",
         "previous_observation_date": "2026-10-01",
         "previous_value": 0.03041122153532516,
@@ -2254,13 +2281,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 78,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 81,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "Input unavailable: headline_pce_yoy"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     },
     "payroll_growth": {
       "label": "Monthly payroll change",
@@ -2293,7 +2320,7 @@
       },
       "activity": {
         "type": "source_error",
-        "detected_at": "2026-12-18T23:07:05.522178+00:00",
+        "detected_at": "2026-12-21T05:53:15.907066+00:00",
         "observation_date": "2026-11-01",
         "previous_observation_date": "2026-11-01",
         "previous_value": -6000,
@@ -2303,13 +2330,13 @@
       "quality": {
         "state": "source_error",
         "frequency": "monthly",
-        "observation_age_days": 47,
-        "retrieval_age_seconds": 7001,
+        "observation_age_days": 50,
+        "retrieval_age_seconds": 204171,
         "flags": [],
         "age_warning_after_days": 75,
         "method": "calendar_age_heuristic"
       },
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED public CSV returned HTTP 403; configure FRED_API_KEY"
     }
   }
 }
