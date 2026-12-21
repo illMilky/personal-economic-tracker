@@ -29,15 +29,11 @@ def fetch(url):
         time.sleep(2**attempt)
 
 from functools import lru_cache
+from fred_client import observations
 
 @lru_cache(maxsize=None)
 def fred_rows(series):
-    url="https://fred.stlouisfed.org/graph/fredgraph.csv?id="+series
-    rows=list(csv.DictReader(io.StringIO(fetch(url))))
-    valid=[(r.get("observation_date") or r.get("DATE"),r.get(series)) for r in rows]
-    valid=[(d,float(v)) for d,v in valid if d and v not in (None,"",".")]
-    if not valid: raise ValueError("No numeric FRED observations")
-    return valid,url
+    return observations(series, fetch)
 
 def fred(series):
     valid,url=fred_rows(series)
