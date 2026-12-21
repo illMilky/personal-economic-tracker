@@ -1,80 +1,59 @@
 name: Update economic tracker
 on:
-  schedule:
-    - cron: '45 8,9,14,16,18 * * *'
-      timezone: 'America/New_York'
-    - cron: '15 12 * * *'
-      timezone: 'America/New_York'
-    - cron: '0 19 * * 0'
-      timezone: 'America/New_York'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/update.yml'
-permissions:
-  contents: write
-concurrency:
-  group: economic-tracker
-  cancel-in-progress: false
+permissions: {}
 jobs:
-  update:
+  fred-diagnostic:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 3
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Prepare UTS validation and preserve prior readings
-        run: |
-          pip install jsonschema==4.23.0
-          if [ -f data/latest.json ]; then cp data/latest.json "$RUNNER_TEMP/economic-prior.json"; fi
-      - name: Run offline economic activity regression tests
-        run: |
-          python scripts/test_activity.py
-          python scripts/test_export_uts.py
-          python scripts/test_weekly.py
-          python scripts/test_fred_client.py
-      - name: Refresh economic data and README
-        id: refresh
+      - name: Classify FRED response without logging credential data
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-        run: python scripts/update.py
-      - name: Export and validate UTS data
         run: |
-          python scripts/export_uts.py "$RUNNER_TEMP/economic-prior.json"
-          python scripts/validate.py integration/latest.json
-      - name: Publish failed refresh health
-        if: failure() && steps.refresh.outcome == 'failure'
-        run: |
-          python scripts/export_uts.py "$RUNNER_TEMP/economic-prior.json" --failed
-          python scripts/validate.py integration/latest.json
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add integration/latest.json
-          if ! git diff --cached --quiet; then git commit -m 'Record failed economic refresh'; git push; fi
-      - name: Generate Sunday weekly summary
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-        run: |
-          python - <<'PY'
-          import datetime, os, subprocess
-          from zoneinfo import ZoneInfo
-          now=datetime.datetime.now(ZoneInfo("America/New_York"))
-          # Scheduled weekly slot runs at 7 PM Eastern on Sunday.
-          # Manual runs may refresh the relevant report on those days.
-          if now.weekday() == 6 and (now.hour >= 19 or os.environ["EVENT_NAME"] == "workflow_dispatch"):
-              kind="sunday"
-              subprocess.run(["python","scripts/weekly.py"],check=True,env={**os.environ,"REPORT_KIND":kind})
+          python3 - <<'PY'
+          import json, os, re, urllib.parse, urllib.request, urllib.error
+          key = os.environ.get("FRED_API_KEY", "").strip()
+          if not key:
+              print("RESULT: SECRET_EMPTY")
+              raise SystemExit(1)
+          if not re.fullmatch(r"[a-z0-9]{32}", key):
+              print("RESULT: SECRET_FORMAT_INVALID")
+              raise SystemExit(1)
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          opener = urllib.request.build_opener(NoRedirect)
+          def probe(limit):
+              params = urllib.parse.urlencode({
+                  "series_id": "DGS10", "api_key": key,
+                  "file_type": "json", "sort_order": "asc", "limit": limit
+              })
+              try:
+                  with opener.open("https://api.stlouisfed.org/fred/series/observations?" + params, timeout=20) as response:
+                      data = json.load(response)
+                      return "OK" if data.get("observations") else "UNEXPECTED_RESPONSE"
+              except urllib.error.HTTPError as exc:
+                  try:
+                      message = json.loads(exc.read(8192)).get("error_message", "").lower()
+                  except Exception:
+                      message = ""
+                  if "api_key" in message or "api key" in message:
+                      if "not registered" in message:
+                          return "KEY_NOT_REGISTERED"
+                      if any(x in message for x in ("invalid", "not set", "not been set", "not active", "not enabled")):
+                          return "KEY_REJECTED"
+                      return "KEY_ERROR_OTHER"
+                  if "limit" in message:
+                      return "LIMIT_REJECTED"
+                  return f"HTTP_{exc.code}"
+              except Exception:
+                  return "NETWORK_OR_RESPONSE_ERROR"
+          small = probe(1)
+          print("BASELINE:", small)
+          if small != "OK":
+              raise SystemExit(1)
+          full = probe(100000)
+          print("TRACKER_REQUEST:", full)
+          raise SystemExit(full != "OK")
           PY
-      - name: Commit report and history
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md data/ integration/latest.json
-          if [ -d reports ]; then git add -A reports/; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Refresh economic tracker"
-            git push
-          fi
