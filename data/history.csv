@@ -4961,3 +4961,4 @@ checked_utc,metric,value,observation_date,status,stale
 2026-12-21T05:53:15.907066+00:00,headline_pce_yoy,3.844588778464675,2026-10-01,unchanged,False
 2026-12-21T05:53:15.907066+00:00,headline_pce_mom,0.3175011150336804,2026-10-01,unchanged,False
 2026-12-21T05:53:15.907066+00:00,inflation_gap,1.8445887784646748,2026-10-01,unchanged,False
+2026-12-21T16:17:43.975259+00:00,silver,42.125,2026-12-21,decreased,False
