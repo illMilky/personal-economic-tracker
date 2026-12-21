@@ -332,8 +332,9 @@ with ledger.open("a",encoding="utf-8") as stream:
     for event in events:
         stream.write(json.dumps(event,ensure_ascii=False,allow_nan=False)+"\n")
 
-# Freshness is a calendar-age heuristic, not an official release calendar.
+# Compare against release schedules where verified; otherwise flag by observation age.
 import math
+from release_freshness import monthly_quality, read_gdpnow, forecast_quality
 freshness_limits={"daily":(3,7),"policy":(3,7),"weekly":(10,21),"monthly":(45,75),"quarterly":(120,180)}
 quality_summary={}
 for key,m in metrics.items():
@@ -358,6 +359,12 @@ for key,m in metrics.items():
         normal,limit=freshness_limits[frequency]
         state="current" if age<=normal else "within_extended_cycle" if age<=limit else "age_warning"
     m["quality"]={"state":state,"frequency":frequency,"observation_age_days":age,"retrieval_age_seconds":retrieval_age,"flags":flags,"age_warning_after_days":freshness_limits.get(frequency,(None,None))[1],"method":"calendar_age_heuristic"}
+    if not m.get("stale") and not flags:
+        official=(forecast_quality(m, ET.date(), read_gdpnow()) if key=="gdpnow" else
+                  monthly_quality(key, m["observation_date"], ET))
+        if official:
+            m["quality"].update(official)
+            state=official["state"]
     quality_summary[state]=quality_summary.get(state,0)+1
 
 payload={"quality_summary":quality_summary,"historical_reconciliation":reconciliation,"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
@@ -399,7 +406,10 @@ def change(key):
     if key in ("spread10_2","spread10_3m","nfci","stlfsi"): parts.append("Reference: 0")
     if key=="effr" and not any(metrics[k].get("stale") for k in ("fed_lower","fed_upper")): parts.append("Target: "+fed)
     if key=="sofr" and m.get("observation_date")==metrics["effr"].get("observation_date") and not metrics["effr"].get("stale") and metrics["effr"].get("value") is not None and m.get("value") is not None: parts.append(f"vs EFFR: {(m['value']-metrics['effr']['value'])*100:+.1f} bps")
-    state=m.get("quality",{}).get("state")
+    quality=m.get("quality",{})
+    state=quality.get("state")
+    if quality.get("publisher_updated_date") and state in ("current","within_extended_cycle"):
+        parts.append("Atlanta Fed update: "+quality["publisher_updated_date"])
     if state in ("age_warning","quality_warning","forecast_freshness_unverified"): parts.append(state.replace("_"," "))
     return " · ".join(parts)
 def line(label,key,digits=2):
