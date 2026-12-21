@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/21 11:26 AM EST  
+**Last checked:** 12/21 11:32 AM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
@@ -12,25 +12,25 @@
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 4.14%** — Actual overnight unsecured federal funds rate.  
   Observation: 12/18 · 1D: — 0 bps · Target: 4.00%–4.25%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
-  Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp · age warning
+  Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp
 
 ## 02 — Inflation & Price Stability
 
 - **[Fed inflation objective](https://www.federalreserve.gov/monetarypolicy.htm): 2%** — Longer-run headline PCE inflation objective.
 - **[Headline PCE YoY](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 3.84%** — Annual overall consumer price growth.  
-  Observation: 10/1 · 1M: ↑ 0.18 pp · 3M: ↑ 0.47 pp · age warning
+  Observation: 10/1 · 1M: ↑ 0.18 pp · 3M: ↑ 0.47 pp
 - **[Headline PCE MoM](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 0.32%** — Monthly overall consumer price growth.  
-  Observation: 10/1 · age warning
+  Observation: 10/1
 - **[Core PCE inflation (YoY)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.26%** — Annual inflation excluding food and energy.  
-  Observation: 10/1 · 1M: ↑ 0.12 pp · 3M: ↑ 0.27 pp · age warning
+  Observation: 10/1 · 1M: ↑ 0.12 pp · 3M: ↑ 0.27 pp
 - **[Core PCE inflation (MoM)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 0.29%** — Monthly inflation excluding food and energy.  
-  Observation: 10/1 · age warning
+  Observation: 10/1
 - **[Headline PCE minus 2% objective](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 1.84 pp** — Headline PCE minus the 2% objective.  
-  Observation: 10/1 · 1M: ↑ 0.18 pp · Objective: 2% · age warning
+  Observation: 10/1 · 1M: ↑ 0.18 pp · Objective: 2%
 - **[Core PCE 3-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.63%** — Three-month inflation compounded annually.  
-  Observation: 10/1 · 1M: ↑ 0.64 pp · age warning
+  Observation: 10/1 · 1M: ↑ 0.64 pp
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.98%** — Six-month inflation compounded annually.  
-  Observation: 10/1 · 1M: ↑ 0.02 pp · age warning
+  Observation: 10/1 · 1M: ↑ 0.02 pp
 - **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.13%** — Market inflation compensation over five years.  
   Observation: 12/18 · 1D: ↑ 2 bps · 1M: ↓ 10 bps
 
@@ -47,7 +47,7 @@
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): -0.03 pp** — Historical recession signal triggered at 0.50 pp.  
   Observation: 11/1 · 1M: ↓ 0.03 pp · Trigger: 0.50 pp
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
-  Observation: 10/1 · 1M: ↑ 214,000 jobs · 1Y: ↑ 569,000 jobs · age warning
+  Observation: 10/1 · 1M: ↑ 214,000 jobs · 1Y: ↑ 569,000 jobs
 - **[Employment Cost Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV): 178.57 index** — Employer compensation cost index.  
   Observation: 7/1 · 1Q: ↑ 0.79% · 1Y: ↑ 3.37%
 
@@ -56,7 +56,7 @@
 - **[Real GDP growth (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA): 4.30%** — Official annualized quarterly real GDP growth.  
   Observation: 7/1 · 1Q: ↑ 2.1 pp · 1Y: ↑ 0.4 pp
 - **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 1.47%** — Model estimate of quarterly GDP growth.  
-  Observation: 10/1 · Previous forecast: ↓ 0.19 pp · forecast freshness unverified
+  Observation: 10/1 · Previous forecast: ↓ 0.19 pp · Atlanta Fed update: 12/17
 - **[Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1): 24,665.20 billions chained dollars** — Inflation-adjusted output.  
   Observation: 7/1 · 1Q: ↑ 1.05% · 1Y: ↑ 2.29%
 - **[Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS): 748,738 million USD** — Nominal retail and food services sales.  
@@ -93,8 +93,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,301.33 index points** — Large-cap US equity index.  
   Observation: 12/18 · 1D: ↑ 1.46% · 1W: ↑ 3.33%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 42.10 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/21 · 1D: ↓ 1.88% · 1W: ↓ 2.43%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 42.14 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/21 · 1D: ↓ 1.79% · 1W: ↓ 2.35%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 77.73 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/15 · 1D: ↓ 1.84% · 1W: ↓ 7.7%
 
