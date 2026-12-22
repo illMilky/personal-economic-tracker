@@ -99,3 +99,30 @@ def forecast_quality(metric, today, published):
     return dict(state=state, method="publisher_headline_comparison", forecast_source=ATLANTA,
                 publisher_updated_date=updated.isoformat(), next_publisher_update_date=next_update.isoformat(),
                 publisher_forecast_quarter=f"{start.year}:Q{(start.month-1)//3+1}")
+
+# Retrieval policy registry: conservative daily reconciliation until a verified
+# release calendar is available. This registry does not suppress requests yet.
+FRED_RETRIEVAL_POLICY = {
+    **dict.fromkeys(("DFEDTARL", "DFEDTARU"), "policy"),
+    **dict.fromkeys(("SP500", "DGS10", "VIXCLS", "EFFR", "T5YIE",
+                     "DGS3MO", "DGS2", "T10Y2Y", "T10Y3M", "SOFR",
+                     "BAMLH0A0HYM2", "DCOILWTICO"), "daily"),
+    **dict.fromkeys(("ICSA", "CCSA", "NFCI", "STLFSI4"), "weekly"),
+    **dict.fromkeys(("PCEPILFE", "PCEPI", "UNRATE", "PAYEMS",
+                     "SAHMREALTIME", "JTSJOL", "RSAFS", "INDPRO", "HOUST"), "monthly"),
+    **dict.fromkeys(("ECIALLCIV", "A191RL1Q225SBEA", "GDPC1", "GDPPOT"), "quarterly"),
+    "GDPNOW": "nowcast",
+}
+FRED_RELEASE_FAMILY = {"PCEPILFE": "pce", "PCEPI": "pce", "JTSJOL": "jolts"}
+
+def retrieval_policy(series):
+    """Describe policy without inventing dates for unverified calendars."""
+    frequency = FRED_RETRIEVAL_POLICY.get(series, "unknown")
+    family = FRED_RELEASE_FAMILY.get(series)
+    return {
+        "frequency": frequency,
+        "minimum_checks_per_day": 1,
+        "calendar_family": family,
+        "calendar_verified": family in CALENDARS,
+        "fallback": "all_slots" if frequency in ("daily", "policy", "nowcast", "unknown") or family is None else "daily_reconciliation",
+    }
