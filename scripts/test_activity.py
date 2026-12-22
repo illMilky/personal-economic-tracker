@@ -20,8 +20,8 @@ class ActivityTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.data=Path(self.tmp.name)
-    def run_case(self,prior,current,key="test",rows=None,frequency="monthly"):
-        env=dict(DATA=self.data,NOW=NOW,ET=NOW,date=date,datetime=datetime,json=json,old={key:deepcopy(prior)},metrics={key:deepcopy(current)},SOURCES=[(key,"Test","index",None)],registry={key:{"frequency":frequency}},fred_rows=lambda series:(rows if rows is not None else [("2026-10-01",90),("2026-11-01",100)],SOURCE))
+    def run_case(self,prior,current,key="test",rows=None,frequency="monthly",cached=False):
+        env=dict(cached_series={"TEST"} if cached else set(),DATA=self.data,NOW=NOW,ET=NOW,date=date,datetime=datetime,json=json,old={key:deepcopy(prior)},metrics={key:deepcopy(current)},SOURCES=[(key,"Test","index",None)],registry={key:{"frequency":frequency}},fred_rows=lambda series:(rows if rows is not None else [("2026-10-01",90),("2026-11-01",100)],SOURCE))
         with patch('release_freshness.read_gdpnow', return_value=None):
             exec(BLOCK,env)
         return env["metrics"][key],env["events"],env["reconciliation"]
@@ -57,6 +57,14 @@ class ActivityTests(unittest.TestCase):
         _,e,r=self.run_case(m,metric(),rows=rows)
         self.assertEqual(e,[])
         self.assertEqual(r["historical_revisions"],0)
+    def test_cached_reconciliation_preserves_baseline(self):
+        self.run_case(metric(),metric())
+        baseline=self.data/"fred_observations.json"
+        prior=baseline.read_text()
+        _,events,summary=self.run_case(metric(),metric(),cached=True)
+        self.assertEqual(summary["checked_series"],0)
+        self.assertEqual(events,[])
+        self.assertEqual(baseline.read_text(),prior)
     def test_latest_revision_not_duplicated(self):
         self.run_case(metric(),metric())
         _,e,_=self.run_case(metric(),metric(101),rows=[("2026-10-01",90),("2026-11-01",101)])
@@ -105,3 +113,4 @@ class ReleaseTests(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main(verbosity=2)
+

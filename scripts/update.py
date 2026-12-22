@@ -28,23 +28,15 @@ def fetch(url):
             if attempt==2: raise
         time.sleep(2**attempt)
 
-from functools import lru_cache
 from fred_client import observations
+from retrieval import FredRun
 
-# Cache failures as well as successful observations within a refresh.
-# Dependent metrics must not repeatedly call a failing upstream series.
-@lru_cache(maxsize=None)
-def _fred_result(series):
-    try:
-        return observations(series, fetch), None
-    except Exception as exc:
-        return None, exc
+fred_run = FredRun(DATA/"fred_retrieval_cache.json", NOW,
+                   lambda series: observations(series, fetch),
+                   force=os.environ.get("EVENT_NAME") in ("workflow_dispatch", "push"))
 
 def fred_rows(series):
-    result, error = _fred_result(series)
-    if error is not None:
-        raise error
-    return result
+    return fred_run.get(series)
 
 def fred(series):
     valid,url=fred_rows(series)
@@ -273,6 +265,25 @@ from deltas import apply as apply_period_deltas
 registry=json.loads((ROOT/"config/delta_registry.json").read_text())["metrics"]
 apply_period_deltas(metrics,registry,HISTORY,fred_rows,ET.date().isoformat())
 
+# A metric calculated from cached inputs must retain the actual retrieval time.
+# Derived metrics with multiple inputs use their oldest input timestamp.
+dependencies = {
+    "potential_gdp": ("GDPC1", "GDPPOT"),
+    "fed_midpoint": ("DFEDTARL", "DFEDTARU"),
+    "real_policy_rate": ("PCEPI", "DFEDTARL", "DFEDTARU"),
+}
+for key, m in metrics.items():
+    if m.get("stale"):
+        continue
+    source = m.get("source", "")
+    if "fredgraph.csv?id=" in source:
+        inputs = dependencies.get(key, (source.split("id=")[-1],))
+        stamps = [fred_run.times[s] for s in inputs if s in fred_run.times]
+        if stamps:
+            m["retrieved_at"] = min(stamps, key=datetime.fromisoformat)
+
+cached_series = fred_run.cached
+
 # Activity describes observed changes, not official release timestamps.
 for key,m in metrics.items():
     prior=old.get(key,{})
@@ -322,6 +333,7 @@ for key,_,_,_ in SOURCES:
     if m.get("stale") or not source.startswith("https://fred.stlouisfed.org/graph/fredgraph.csv?id="): continue
     series=source.split("id=")[-1]
     try:
+        if series in cached_series: continue
         rows,_=fred_rows(series)
         incoming={d:v for d,v in rows if d<=ET.date().isoformat()}
         if not incoming: raise ValueError("No eligible observations")
@@ -378,7 +390,7 @@ for key,m in metrics.items():
             state=official["state"]
     quality_summary[state]=quality_summary.get(state,0)+1
 
-payload={"quality_summary":quality_summary,"historical_reconciliation":reconciliation,"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
+payload={"quality_summary":quality_summary,"fred_retrieval":fred_run.save(),"historical_reconciliation":reconciliation,"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
 with HISTORY.open("a",newline="") as f:
@@ -494,7 +506,7 @@ report=f"""# Personal Economic Tracker
 
 ## Official data publication frequency
 
-The tracker **checks four times daily**, but publication frequency varies by series.
+The tracker runs six times daily. Verified slower FRED series may reuse a successful same-day response outside release windows; release days, overdue observations, manual updates and Sundays fetch live. Other series continue to be checked every slot.
 
 | Metric | How often new data is published | Important detail |
 |---|---|---|
@@ -528,4 +540,6 @@ The report compares saved observations from the preceding seven days and include
 # Display dates as M/D only; retain ISO dates in machine-readable records.
 report=re.sub(r"(?<![\w/])20\d{2}-(\d{2})-(\d{2})(?![\w/])",lambda m:f"{int(m[1])}/{int(m[2])}",report)
 (ROOT/"README.md").write_text(report)
+print("FRED retrieval:", json.dumps(payload["fred_retrieval"]))
 print("Updated",len(metrics),"series;",sum(not x.get("stale") for x in metrics.values()),"successful")
+

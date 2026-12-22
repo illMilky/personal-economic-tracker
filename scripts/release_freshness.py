@@ -101,7 +101,7 @@ def forecast_quality(metric, today, published):
                 publisher_forecast_quarter=f"{start.year}:Q{(start.month-1)//3+1}")
 
 # Retrieval policy registry: conservative daily reconciliation until a verified
-# release calendar is available. This registry does not suppress requests yet.
+# release calendar is available. The retrieval module uses this registry to gate same-day reuse.
 FRED_RETRIEVAL_POLICY = {
     **dict.fromkeys(("DFEDTARL", "DFEDTARU"), "policy"),
     **dict.fromkeys(("SP500", "DGS10", "VIXCLS", "EFFR", "T5YIE",
@@ -189,3 +189,30 @@ FRED_RELEASE_FAMILY.update({
     "UNRATE": "employment", "PAYEMS": "employment", "RSAFS": "retail",
     "INDPRO": "industrial", "ECIALLCIV": "eci",
 })
+
+
+# Official BEA GDP estimates include revisions of the same reference quarter.
+# Census housing dates use the New Residential Construction column.
+CALENDARS.update({
+    "gdp": (BEA, "08:30", (
+        ("2026-07", "2026-10-29"), ("2026-07", "2026-11-25"),
+        ("2026-07", "2026-12-23"), ("2026-10", "2027-01-28"),
+        ("2026-10", "2027-02-25"), ("2026-10", "2027-03-31"),
+        ("2027-01", "2027-04-29"), ("2027-01", "2027-05-27"),
+        ("2027-01", "2027-06-25"), ("2027-04", "2027-07-29"),
+        ("2027-04", "2027-08-25"), ("2027-04", "2027-09-30"),
+        ("2027-07", "2027-10-28"), ("2027-07", "2027-11-24"),
+        ("2027-07", "2027-12-22"),
+    )),
+    "housing": ("https://www.census.gov/construction/soc/schedule.html", "08:30", (
+        ("2026-11", "2026-12-17"), ("2026-12", "2027-01-20"),
+        ("2027-01", "2027-02-18"), ("2027-02", "2027-03-17"),
+        ("2027-03", "2027-04-20"), ("2027-04", "2027-05-18"),
+        ("2027-05", "2027-06-17"), ("2027-06", "2027-07-20"),
+        ("2027-07", "2027-08-17"), ("2027-08", "2027-09-21"),
+        ("2027-09", "2027-10-19"), ("2027-10", "2027-11-17"),
+        ("2027-11", "2027-12-16"),
+    )),
+})
+METRIC_RELEASE_FAMILY.update({"gdp_growth": "gdp", "real_gdp": "gdp", "housing_starts": "housing"})
+FRED_RELEASE_FAMILY.update({"A191RL1Q225SBEA": "gdp", "GDPC1": "gdp", "HOUST": "housing"})

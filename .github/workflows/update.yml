@@ -36,9 +36,11 @@ jobs:
           python scripts/test_export_uts.py
           python scripts/test_weekly.py
           python scripts/test_fred_client.py
+          python scripts/test_retrieval.py
       - name: Refresh economic data and README
         id: refresh
         env:
+          EVENT_NAME: ${{ github.event_name }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python scripts/update.py
       - name: Export and validate UTS data
