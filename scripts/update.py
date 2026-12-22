@@ -31,9 +31,20 @@ def fetch(url):
 from functools import lru_cache
 from fred_client import observations
 
+# Cache failures as well as successful observations within a refresh.
+# Dependent metrics must not repeatedly call a failing upstream series.
 @lru_cache(maxsize=None)
+def _fred_result(series):
+    try:
+        return observations(series, fetch), None
+    except Exception as exc:
+        return None, exc
+
 def fred_rows(series):
-    return observations(series, fetch)
+    result, error = _fred_result(series)
+    if error is not None:
+        raise error
+    return result
 
 def fred(series):
     valid,url=fred_rows(series)
