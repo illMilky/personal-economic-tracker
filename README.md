@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/22 08:42 AM EST  
+**Last checked:** 12/22 03:02 PM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
@@ -10,7 +10,7 @@
   Observation: 12/22 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 4.14%** — Actual overnight unsecured federal funds rate.  
-  Observation: 12/18 · 1D: — 0 bps · Target: 4.00%–4.25%
+  Observation: 12/21 · 1D: — 0 bps · Target: 4.00%–4.25%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.03%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 10/1 · 1M: ↓ 0.18 pp · 3M: ↓ 0.22 pp
 
@@ -79,11 +79,11 @@
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.57 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/21 · 1W: ↑ 10 bps · Reference: 0
 - **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.17%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/21 · 1D: ↓ 1 bps
-- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.65 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 12/18 · 1D: ↓ 6 bps · 1M: ↑ 18 bps
-- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 17.39 index points** — Expected 30-day equity volatility.  
-  Observation: 12/18 · 1D: ↓ 2.99 index points · 1W: ↓ 5.86 index points
+  Observation: 12/21 · 1D: ↓ 1 bps · vs EFFR: +3.0 bps
+- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.57 pp** — Extra yield on below-investment-grade corporate bonds.  
+  Observation: 12/21 · 1D: ↓ 8 bps · 1M: ↓ 19 bps
+- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 17.00 index points** — Expected 30-day equity volatility.  
+  Observation: 12/21 · 1D: ↓ 0.39 index points · 1W: ↓ 7.61 index points
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.433 index** — Positive means tighter-than-average financial conditions.  
   Observation: 12/11 · 1W: ↓ 0 index units · Reference: 0
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.224 index** — Positive means above-average financial stress.  
@@ -91,10 +91,10 @@
 
 ## 06 — Financial Markets & Commodities
 
-- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,301.33 index points** — Large-cap US equity index.  
-  Observation: 12/18 · 1D: ↑ 1.46% · 1W: ↑ 3.33%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 40.93 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/22 · 1D: ↓ 1.7% · 1W: ↓ 5.17%
+- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,349.16 index points** — Large-cap US equity index.  
+  Observation: 12/21 · 1D: ↑ 0.66% · 1W: ↑ 5.22%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 41.33 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/22 · 1D: ↓ 0.73% · 1W: ↓ 4.25%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 77.73 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/15 · 1D: ↓ 1.84% · 1W: ↓ 7.7%
 
