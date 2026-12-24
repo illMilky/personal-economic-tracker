@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "notes": [
     "Compare distinct observation periods, never refresh timestamps. Do not substitute missing baselines with zero.",
     "Daily baseline is previous available observation; weekly trend uses last observation on or before seven calendar days earlier. Silver uses saved daily snapshots, not fabricated historical quotes.",
@@ -111,7 +111,8 @@
       "display": {
         "classification": "reference",
         "periods": [
-          "primary"
+          "primary",
+          "secondary"
         ],
         "context": "target range"
       }
@@ -422,8 +423,11 @@
       "delta_unit": "pp",
       "scale": 1,
       "display": {
-        "classification": "value_only",
-        "periods": []
+        "classification": "dual",
+        "periods": [
+          "primary",
+          "secondary"
+        ]
       }
     },
     "headline_pce_yoy": {

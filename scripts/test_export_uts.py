@@ -53,6 +53,11 @@ class ExportTests(unittest.TestCase):
             self.assertEqual(m["display"],self.registry["metrics"][key]["display"])
             self.assertEqual(m["period_deltas"],self.report["metrics"][key]["period_deltas"])
             self.assertEqual(m["delta_unit"],self.registry["metrics"][key]["delta_unit"])
+    def test_requested_comparison_periods_are_visible(self):
+        exported=self.build()['data']['economic_presentation']['metrics']
+        for key in ('effr','core_pce_mom'):
+            self.assertEqual(exported[key]['display']['periods'],['primary','secondary'])
+            self.assertEqual(set(exported[key]['period_deltas']),{'primary','secondary'})
     def test_source_attribution(self):
         self.report["metrics"]["real_policy_rate"]["source"]=exporter.FRED+"DFEDTARL"
         r=self.build()

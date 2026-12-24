@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/update.yml'
+      - 'config/delta_registry.json'
 permissions:
   contents: write
 concurrency:
