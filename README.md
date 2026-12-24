@@ -1,70 +1,70 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/24 02:41 PM EST  
+**Last checked:** 12/24 03:53 PM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 4.00%–4.25%** — FOMC policy target.  
-  Observation: 12/24 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps
+  Observation: 12/24 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps · Next release: 1/27 (decision)
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 4.14%** — Actual overnight unsecured federal funds rate.  
   Observation: 12/23 · 1D: — 0 bps · Target: 4.00%–4.25%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.12%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
-  Observation: 11/1 · 1M: ↑ 0.15 pp · 3M: ↓ 0.04 pp
+  Observation: 11/1 · 1M: ↑ 0.15 pp · 3M: ↓ 0.04 pp · Next release: 1/28
 
 ## 02 — Inflation & Price Stability
 
 - **[Fed inflation objective](https://www.federalreserve.gov/monetarypolicy.htm): 2%** — Longer-run headline PCE inflation objective.
 - **[Headline PCE YoY](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 3.75%** — Annual overall consumer price growth.  
-  Observation: 11/1 · 1M: ↓ 0.15 pp · 3M: ↑ 0.29 pp
+  Observation: 11/1 · 1M: ↓ 0.15 pp · 3M: ↑ 0.29 pp · Next release: 1/28
 - **[Headline PCE MoM](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 0.06%** — Monthly overall consumer price growth.  
-  Observation: 11/1
+  Observation: 11/1 · Next release: 1/28
 - **[Core PCE inflation (YoY)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.41%** — Annual inflation excluding food and energy.  
-  Observation: 11/1 · 1M: ↑ 0.09 pp · 3M: ↑ 0.36 pp
+  Observation: 11/1 · 1M: ↑ 0.09 pp · 3M: ↑ 0.36 pp · Next release: 1/28
 - **[Core PCE inflation (MoM)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 0.25%** — Monthly inflation excluding food and energy.  
-  Observation: 11/1
+  Observation: 11/1 · Next release: 1/28
 - **[Headline PCE minus 2% objective](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 1.75 pp** — Headline PCE minus the 2% objective.  
-  Observation: 11/1 · 1M: ↓ 0.15 pp · Objective: 2%
+  Observation: 11/1 · 1M: ↓ 0.15 pp · Objective: 2% · Next release: 1/28
 - **[Core PCE 3-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.71%** — Three-month inflation compounded annually.  
-  Observation: 11/1 · 1M: ↓ 0.14 pp
+  Observation: 11/1 · 1M: ↓ 0.14 pp · Next release: 1/28
 - **[Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 2.97%** — Six-month inflation compounded annually.  
-  Observation: 11/1 · 1M: ↓ 0.13 pp
+  Observation: 11/1 · 1M: ↓ 0.13 pp · Next release: 1/28
 - **[5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE): 2.18%** — Market inflation compensation over five years.  
   Observation: 12/23 · 1D: ↑ 2 bps · 1M: ↑ 3 bps
 
 ## 03 — Labor Market & Employment
 
 - **[Unemployment rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE): 4.00%** — Share of labor force unemployed.  
-  Observation: 11/1 · 1M: ↓ 0.1 pp · 3M: ↓ 0.1 pp
+  Observation: 11/1 · 1M: ↓ 0.1 pp · 3M: ↓ 0.1 pp · Next release: 1/8
 - **[Monthly payroll change](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): -6,000 jobs** — Net jobs added or lost in a month.  
-  Observation: 11/1 · 3M average: +47,000 jobs/month
+  Observation: 11/1 · 3M average: +47,000 jobs/month · Next release: 1/8
 - **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 181,000 claims** — New unemployment insurance claims.  
-  Observation: 12/19 · 1W: — 0 claims · 4W: ↓ 10,000 claims
+  Observation: 12/19 · 1W: — 0 claims · 4W: ↓ 10,000 claims · Next release: 12/31 (expected)
 - **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,652,000 claims** — Ongoing unemployment insurance claims.  
-  Observation: 12/12 · 1W: ↓ 19,000 claims · 4W: ↓ 34,000 claims
+  Observation: 12/12 · 1W: ↓ 19,000 claims · 4W: ↓ 34,000 claims · Next release: 12/31 (expected)
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): -0.03 pp** — Historical recession signal triggered at 0.50 pp.  
-  Observation: 11/1 · 1M: ↓ 0.03 pp · Trigger: 0.50 pp
+  Observation: 11/1 · 1M: ↓ 0.03 pp · Trigger: 0.50 pp · Next release: 1/8 (expected)
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
-  Observation: 10/1 · 1M: ↑ 214,000 jobs · 1Y: ↑ 569,000 jobs
+  Observation: 10/1 · 1M: ↑ 214,000 jobs · 1Y: ↑ 569,000 jobs · Next release: 1/5
 - **[Employment Cost Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV): 178.57 index** — Employer compensation cost index.  
-  Observation: 7/1 · 1Q: ↑ 0.79% · 1Y: ↑ 3.37%
+  Observation: 7/1 · 1Q: ↑ 0.79% · 1Y: ↑ 3.37% · Next release: 1/29
 
 ## 04 — Economic Growth & Activity
 
 - **[Real GDP growth (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA): 4.30%** — Official annualized quarterly real GDP growth.  
-  Observation: 7/1 · 1Q: ↑ 2.1 pp · 1Y: ↑ 0.4 pp
+  Observation: 7/1 · 1Q: ↑ 2.1 pp · 1Y: ↑ 0.4 pp · Next release: 1/28
 - **[GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW): 0.78%** — Model estimate of quarterly GDP growth.  
-  Observation: 10/1 · Previous forecast: ↓ 0.69 pp · Atlanta Fed update: 12/23
+  Observation: 10/1 · Previous forecast: ↓ 0.69 pp · Atlanta Fed update: 12/23 · Next release: 1/4
 - **[Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1): 24,663.36 billions chained dollars** — Inflation-adjusted output.  
-  Observation: 7/1 · 1Q: ↑ 1.05% · 1Y: ↑ 2.28%
+  Observation: 7/1 · 1Q: ↑ 1.05% · 1Y: ↑ 2.28% · Next release: 1/28
 - **[Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS): 748,738 million USD** — Nominal retail and food services sales.  
-  Observation: 11/1 · 1M: ↑ 0.01% · 1Y: ↑ 6.25%
+  Observation: 11/1 · 1M: ↑ 0.01% · 1Y: ↑ 6.25% · Next release: 1/15
 - **[Industrial production](https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO): 102.29 index** — Manufacturing mining and utility output index.  
-  Observation: 11/1 · 1M: ↓ 0.12% · 1Y: ↑ 1.84%
+  Observation: 11/1 · 1M: ↓ 0.12% · 1Y: ↑ 1.84% · Next release: 1/15
 - **[Housing starts (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST): 1,191 thousand units** — Annualized new residential construction starts.  
-  Observation: 11/1 · 1M: ↓ 7.1% · 1Y: ↓ 9.7%
+  Observation: 11/1 · 1M: ↓ 7.1% · 1Y: ↓ 9.7% · Next release: 1/20
 
 ## 05 — Financial Conditions & Economic Stress
 
@@ -85,9 +85,9 @@
 - **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 15.68 index points** — Expected 30-day equity volatility.  
   Observation: 12/23 · 1D: ↓ 1.67 index points · 1W: ↓ 8.09 index points
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.438 index** — Positive means tighter-than-average financial conditions.  
-  Observation: 12/18 · 1W: ↓ 0.01 index units · Reference: 0
+  Observation: 12/18 · 1W: ↓ 0.01 index units · Reference: 0 · Next release: 12/30 (expected)
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.236 index** — Positive means above-average financial stress.  
-  Observation: 12/18 · 1W: ↓ 0.01 index units · Reference: 0
+  Observation: 12/18 · 1W: ↓ 0.01 index units · Reference: 0 · Next release: 12/31 (expected)
 
 ## 06 — Financial Markets & Commodities
 
