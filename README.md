@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/24 03:53 PM EST  
+**Last checked:** 12/24 04:05 PM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
@@ -10,7 +10,7 @@
   Observation: 12/24 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps · Next release: 1/27 (decision)
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 4.14%** — Actual overnight unsecured federal funds rate.  
-  Observation: 12/23 · 1D: — 0 bps · Target: 4.00%–4.25%
+  Observation: 12/23 · 1D: — 0 bps · 1W: — 0 bps · Target: 4.00%–4.25%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.12%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 11/1 · 1M: ↑ 0.15 pp · 3M: ↓ 0.04 pp · Next release: 1/28
 
@@ -24,7 +24,7 @@
 - **[Core PCE inflation (YoY)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.41%** — Annual inflation excluding food and energy.  
   Observation: 11/1 · 1M: ↑ 0.09 pp · 3M: ↑ 0.36 pp · Next release: 1/28
 - **[Core PCE inflation (MoM)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 0.25%** — Monthly inflation excluding food and energy.  
-  Observation: 11/1 · Next release: 1/28
+  Observation: 11/1 · 1M: ↓ 0.07 pp · 3M: ↓ 0.03 pp · Next release: 1/28
 - **[Headline PCE minus 2% objective](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI): 1.75 pp** — Headline PCE minus the 2% objective.  
   Observation: 11/1 · 1M: ↓ 0.15 pp · Objective: 2% · Next release: 1/28
 - **[Core PCE 3-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE): 3.71%** — Three-month inflation compounded annually.  
