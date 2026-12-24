@@ -1,16 +1,16 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/23 06:52 PM EST  
+**Last checked:** 12/24 02:41 PM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
 ## 01 — Monetary Policy
 
 - **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): 4.00%–4.25%** — FOMC policy target.  
-  Observation: 12/23 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps
+  Observation: 12/24 · Last decision: ↑ 25 bps · YTD: ↑ 50 bps
 - **[FOMC meeting schedule](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — Upcoming policy decision meetings; see calendar below.
 - **[Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR): 4.14%** — Actual overnight unsecured federal funds rate.  
-  Observation: 12/22 · 1D: — 0 bps · Target: 4.00%–4.25%
+  Observation: 12/23 · 1D: — 0 bps · Target: 4.00%–4.25%
 - **[Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL): 0.12%** — Target midpoint minus historical headline PCE inflation (backward-looking proxy).  
   Observation: 11/1 · 1M: ↑ 0.15 pp · 3M: ↓ 0.04 pp
 
@@ -41,9 +41,9 @@
 - **[Monthly payroll change](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS): -6,000 jobs** — Net jobs added or lost in a month.  
   Observation: 11/1 · 3M average: +47,000 jobs/month
 - **[Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA): 181,000 claims** — New unemployment insurance claims.  
-  Observation: 12/12 · 1W: ↓ 14,000 claims · 4W: ↓ 21,000 claims
-- **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,683,000 claims** — Ongoing unemployment insurance claims.  
-  Observation: 12/5 · 1W: ↑ 30,000 claims · 4W: ↓ 109,000 claims
+  Observation: 12/19 · 1W: — 0 claims · 4W: ↓ 10,000 claims
+- **[Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA): 1,652,000 claims** — Ongoing unemployment insurance claims.  
+  Observation: 12/12 · 1W: ↓ 19,000 claims · 4W: ↓ 34,000 claims
 - **[Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME): -0.03 pp** — Historical recession signal triggered at 0.50 pp.  
   Observation: 11/1 · 1M: ↓ 0.03 pp · Trigger: 0.50 pp
 - **[JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL): 7,739 thousand jobs** — Unfilled job positions.  
@@ -78,12 +78,12 @@
   Observation: 12/23 · 1W: ↓ 2 bps · Reference: 0
 - **[10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M): 0.57 pp** — Yield curve slope; negative means inversion.  
   Observation: 12/23 · 1W: ↑ 6 bps · Reference: 0
-- **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.17%** — Overnight Treasury-secured funding rate.  
-  Observation: 12/22 · 1D: — 0 bps · vs EFFR: +3.0 bps
-- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.58 pp** — Extra yield on below-investment-grade corporate bonds.  
-  Observation: 12/22 · 1D: ↑ 1 bps · 1M: ↓ 18 bps
-- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 17.35 index points** — Expected 30-day equity volatility.  
-  Observation: 12/22 · 1D: ↑ 0.35 index points · 1W: ↓ 8.05 index points
+- **[SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR): 4.19%** — Overnight Treasury-secured funding rate.  
+  Observation: 12/23 · 1D: ↑ 2 bps · vs EFFR: +5.0 bps
+- **[High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2): 3.55 pp** — Extra yield on below-investment-grade corporate bonds.  
+  Observation: 12/23 · 1D: ↓ 3 bps · 1M: ↓ 8 bps
+- **[VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS): 15.68 index points** — Expected 30-day equity volatility.  
+  Observation: 12/23 · 1D: ↓ 1.67 index points · 1W: ↓ 8.09 index points
 - **[National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI): -0.438 index** — Positive means tighter-than-average financial conditions.  
   Observation: 12/18 · 1W: ↓ 0.01 index units · Reference: 0
 - **[St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4): -0.236 index** — Positive means above-average financial stress.  
@@ -91,10 +91,10 @@
 
 ## 06 — Financial Markets & Commodities
 
-- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,318.07 index points** — Large-cap US equity index.  
-  Observation: 12/22 · 1D: ↓ 0.42% · 1W: ↑ 6.16%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 42.02 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/23 · 1D: ↑ 1.39% · 1W: ↓ 1.76%
+- **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,378.44 index points** — Large-cap US equity index.  
+  Observation: 12/23 · 1D: ↑ 0.82% · 1W: ↑ 5.8%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 42.62 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/24 · 1D: ↑ 1.44% · 1W: ↑ 0%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.64 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/22 · 1D: ↑ 2.57% · 1W: ↑ 11.46%
 
@@ -116,7 +116,7 @@ Dates checked against the official Federal Reserve calendar.
 
 ## FOMC decisions and announcements
 
-**Latest target rate:** 4.00%–4.25% (as of 12/23). **Change:** Last decision: ↑ 25 bps · YTD: ↑ 50 bps.
+**Latest target rate:** 4.00%–4.25% (as of 12/24). **Change:** Last decision: ↑ 25 bps · YTD: ↑ 50 bps.
 
 - **[Official FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)** — upcoming meeting dates, statements, minutes and projections.
 - **[FOMC announcements](https://www.federalreserve.gov/newsevents/pressreleases.htm)** — verify rate decisions and vote details.
