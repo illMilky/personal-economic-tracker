@@ -357,7 +357,7 @@ with ledger.open("a",encoding="utf-8") as stream:
 
 # Compare against release schedules where verified; otherwise flag by observation age.
 import math
-from release_freshness import monthly_quality, read_gdpnow, forecast_quality
+from release_freshness import monthly_quality, read_gdpnow, forecast_quality, next_release, release_text
 freshness_limits={"daily":(3,7),"policy":(3,7),"weekly":(10,21),"monthly":(45,75),"quarterly":(120,180)}
 quality_summary={}
 for key,m in metrics.items():
@@ -391,6 +391,10 @@ for key,m in metrics.items():
     quality_summary[state]=quality_summary.get(state,0)+1
 
 payload={"quality_summary":quality_summary,"fred_retrieval":fred_run.save(),"historical_reconciliation":reconciliation,"fomc_meetings":meetings,"fomc_calendar_error":calendar_error,"last_checked_utc":NOW.isoformat(),"last_checked_eastern":ET.strftime("%Y-%m-%d %I:%M %p %Z"),"metrics":metrics}
+for key, metric in metrics.items():
+    release = next_release(key, metric, ET, meetings, calendar_error)
+    if release is not None:
+        metric["quality"]["next_release"] = release
 LATEST.write_text(json.dumps(payload,indent=2)+"\n")
 new_file=not HISTORY.exists()
 with HISTORY.open("a",newline="") as f:
@@ -453,7 +457,7 @@ def render_sections():
     for heading, entries in GROUPS:
         out.extend(["## "+heading,""])
         if heading.startswith("01"):
-            out.append(f"- **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): {fed}** — FOMC policy target.  \n  Observation: {fed_date} · {fed_status}")
+            out.append(f"- **[Federal funds target range](https://www.federalreserve.gov/monetarypolicy/openmarket.htm): {fed}** — FOMC policy target.  \n  Observation: {fed_date} · {fed_status} · {release_text(metrics['fed_midpoint'])}")
             out.append("- **[FOMC meeting schedule]("+CALENDAR_URL+")** — Upcoming policy decision meetings; see calendar below.")
         if heading.startswith("02"):
             out.append("- **[Fed inflation objective](https://www.federalreserve.gov/monetarypolicy.htm): 2%** — Longer-run headline PCE inflation objective.")
@@ -467,7 +471,7 @@ def render_sections():
             reading="Unavailable" if value is None else f"{value:,.{digits}f}"+suffix
             label=m["label"]
             name=f"[{label}]({m['source']})" if m.get("source") else label
-            out.append(f"- **{name}: {reading}** — {desc}  \n  Observation: {m.get('observation_date') or '—'}{(' · '+change(key)) if change(key) else ''}")
+            out.append(f"- **{name}: {reading}** — {desc}  \n  Observation: {m.get('observation_date') or '—'}{(' · '+change(key)) if change(key) else ''}{(' · '+release_text(m)) if release_text(m) else ''}")
         out.append("")
     return "\n".join(out)
 report=f"""# Personal Economic Tracker

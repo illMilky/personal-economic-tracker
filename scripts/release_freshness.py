@@ -216,3 +216,48 @@ CALENDARS.update({
 })
 METRIC_RELEASE_FAMILY.update({"gdp_growth": "gdp", "real_gdp": "gdp", "housing_starts": "housing"})
 FRED_RELEASE_FAMILY.update({"A191RL1Q225SBEA": "gdp", "GDPC1": "gdp", "HOUST": "housing"})
+
+# Publication hints are informational only; they never alter freshness or values.
+def next_release(key, metric, now, meetings=(), calendar_error=None):
+    quality = metric.get("quality", {})
+    frequency = quality.get("frequency")
+    if frequency == "daily":
+        return None
+    today = now.date().isoformat()
+    def hint(day, kind):
+        return {"date": day, "kind": kind}
+    # Reuse the verified publisher calendar even if the latest metric is stale.
+    official = monthly_quality(key, metric.get("observation_date") or "0000-00", now)
+    scheduled = quality.get("next_scheduled_release_at") or (official or {}).get("next_scheduled_release_at")
+    if scheduled and scheduled[:10] >= today:
+        return hint(scheduled[:10], "scheduled")
+    publisher = quality.get("next_publisher_update_date")
+    if publisher and publisher >= today:
+        return hint(publisher, "scheduled")
+    if frequency == "policy" and not calendar_error:
+        upcoming = sorted(m["end"] for m in meetings if m.get("end", "") >= today)
+        if upcoming:
+            return hint(upcoming[0], "policy")
+    if key == "sahm":
+        employment = monthly_quality("unemployment", "0000-00", now) or {}
+        due = employment.get("next_scheduled_release_at")
+        if due and due[:10] >= today:
+            return hint(due[:10], "expected")
+    lag = {"initial_claims": 12, "continuing_claims": 19, "nfci": 12, "stlfsi": 13}.get(key)
+    if frequency == "weekly" and lag:
+        try:
+            expected = (date.fromisoformat(metric["observation_date"]) + timedelta(days=lag)).isoformat()
+            if expected >= today:
+                return hint(expected, "expected")
+        except (KeyError, TypeError, ValueError):
+            pass
+    return hint(None, "unannounced")
+
+def release_text(metric):
+    release = metric.get("quality", {}).get("next_release")
+    if not release:
+        return ""
+    if not release.get("date"):
+        return "Next release: not announced"
+    qualifiers = {"expected": " (expected)", "policy": " (decision)"}
+    return "Next release: " + release["date"] + qualifiers.get(release["kind"], "")

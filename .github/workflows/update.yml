@@ -37,6 +37,7 @@ jobs:
           python scripts/test_weekly.py
           python scripts/test_fred_client.py
           python scripts/test_retrieval.py
+          python scripts/test_next_release.py
       - name: Refresh economic data and README
         id: refresh
         env:
