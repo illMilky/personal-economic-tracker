@@ -1,6 +1,6 @@
 # Personal Economic Tracker
 
-**Last checked:** 12/27 10:21 PM EST  
+**Last checked:** 12/27 11:59 PM EST  
 **Schedule:** 8:45 AM, 9:45 AM, 12:15 PM, 2:45 PM, 4:45 PM, and 6:45 PM Eastern daily (GitHub Actions; runs may be delayed)  
 **Data policy:** Missing observations are not imputed. Forecasts are labeled. Stale and unavailable readings are identified.
 
@@ -93,8 +93,8 @@
 
 - **[S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500): 7,378.44 index points** — Large-cap US equity index.  
   Observation: 12/23 · 1D: ↑ 0.82% · 1W: ↑ 5.8%
-- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 41.80 USD/troy oz** — Indicative silver spot quote.  
-  Observation: 12/27 · 1D: ↓ 1.94% · 1W: ↓ 2.59%
+- **[Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG): 42.09 USD/troy oz** — Indicative silver spot quote.  
+  Observation: 12/27 · 1D: ↓ 1.25% · 1W: ↓ 1.9%
 - **[WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO): 86.64 USD/barrel** — Cushing WTI crude oil spot price.  
   Observation: 12/22 · 1D: ↑ 2.57% · 1W: ↑ 11.46%
 
