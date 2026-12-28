@@ -1,13 +1,13 @@
 # Sunday Economic Review
 
-**Generated:** December 13, 2026 11:43 PM EST
-**Detection window:** 2026-12-06 23:43 EST to 2026-12-13 23:43 EST
-**Latest tracker check:** 2026-12-13 11:38 PM EST
+**Generated:** December 27, 2026 10:21 PM EST
+**Detection window:** 2026-12-20 22:21 EST to 2026-12-27 22:21 EST
+**Latest tracker check:** 2026-12-27 10:21 PM EST
 
 ## Executive summary
 
-- 2129 tracked non-daily developments or revisions detected (including supporting series).
-- 1 source failure events; 0 recovery events.
+- 1882 tracked non-daily developments or revisions detected (including supporting series).
+- 18 source failure events; 39 recovery events.
 - Market comparisons below use the engine's observation-based periods, not changes between refreshes.
 
 
@@ -18,43 +18,57 @@ Last decision: +25 bps (baseline 2026-12-08); YTD: +50 bps (baseline 2025-12-31)
 
 | Metric | Latest reading | Observation | Comparisons |
 |---|---:|---|---|
-| [Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR) | 4.14 percent | 2026-12-10 | previous available day: +25 bps (baseline 2026-12-09) |
-| [Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL) | 0.03 percent | 2026-10-01 | previous month: -0.175 pp (baseline 2026-09-01); three months: -0.223 pp (baseline 2026-07-01) |
+| [Effective Federal Funds Rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR) | 4.14 percent | 2026-12-23 | previous available day: +0 bps (baseline 2026-12-22); seven calendar days: +0 bps (baseline 2026-12-16) |
+| [Backward-looking real policy rate proxy](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL) | 0.125 percent | 2026-11-01 | previous month: +0.149 pp (baseline 2026-10-01); three months: -0.037 pp (baseline 2026-08-01) |
 
 **Detected developments**
 
-- New observation: Fed target lower bound — 3.75 → 3.75 percent (period 2026-12-07; detected 2026-12-08T03:43:37.069077+00:00).
-- New observation: Fed target upper bound — 4 → 4 percent (period 2026-12-07; detected 2026-12-08T03:43:37.069077+00:00).
-- New observation: Federal funds target midpoint — 3.875 → 3.875 percent (period 2026-12-07; detected 2026-12-08T03:43:37.069077+00:00).
-- New observation: Fed target lower bound — 3.75 → 3.75 percent (period 2026-12-08; detected 2026-12-09T00:55:28.832095+00:00).
-- New observation: Fed target upper bound — 4 → 4 percent (period 2026-12-08; detected 2026-12-09T00:55:28.832095+00:00).
-- New observation: Federal funds target midpoint — 3.875 → 3.875 percent (period 2026-12-08; detected 2026-12-09T00:55:28.832095+00:00).
-- New observation: Fed target lower bound — 3.75 → 3.75 percent (period 2026-12-09; detected 2026-12-09T21:50:05.057626+00:00).
-- New observation: Fed target upper bound — 4 → 4 percent (period 2026-12-09; detected 2026-12-09T21:50:05.057626+00:00).
-- New observation: Federal funds target midpoint — 3.875 → 3.875 percent (period 2026-12-09; detected 2026-12-09T21:50:05.057626+00:00).
-- New observation: Fed target lower bound — 3.75 → 4 percent (period 2026-12-11; detected 2026-12-12T06:47:05.243469+00:00).
-- New observation: Fed target upper bound — 4 → 4.25 percent (period 2026-12-11; detected 2026-12-12T06:47:05.243469+00:00).
-- New observation: Federal funds target midpoint — 3.875 → 4.125 percent (period 2026-12-11; detected 2026-12-12T06:47:05.243469+00:00).
-- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-12; detected 2026-12-13T05:23:59.909227+00:00).
-- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-12; detected 2026-12-13T05:23:59.909227+00:00).
-- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-12; detected 2026-12-13T05:23:59.909227+00:00).
-- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-13; detected 2026-12-14T04:38:31.935307+00:00).
-- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-13; detected 2026-12-14T04:38:31.935307+00:00).
-- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-13; detected 2026-12-14T04:38:31.935307+00:00).
+- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-21; detected 2026-12-21T16:26:42.587592+00:00).
+- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-21; detected 2026-12-21T16:26:42.587592+00:00).
+- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-21; detected 2026-12-21T16:26:42.587592+00:00).
+- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-22; detected 2026-12-22T13:42:56.675267+00:00).
+- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-22; detected 2026-12-22T13:42:56.675267+00:00).
+- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-22; detected 2026-12-22T13:42:56.675267+00:00).
+- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-23; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-23; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-23; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Backward-looking real policy rate proxy — 0.03 → 0.125 percent (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-24; detected 2026-12-24T19:41:15.991695+00:00).
+- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-24; detected 2026-12-24T19:41:15.991695+00:00).
+- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-24; detected 2026-12-24T19:41:15.991695+00:00).
+- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-25; detected 2026-12-25T19:28:12.907500+00:00).
+- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-25; detected 2026-12-25T19:28:12.907500+00:00).
+- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-25; detected 2026-12-25T19:28:12.907500+00:00).
+- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-26; detected 2026-12-26T18:26:02.915749+00:00).
+- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-26; detected 2026-12-26T18:26:02.915749+00:00).
+- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-26; detected 2026-12-26T18:26:02.915749+00:00).
+- New observation: Fed target lower bound — 4 → 4 percent (period 2026-12-27; detected 2026-12-27T18:36:41.920427+00:00).
+- New observation: Fed target upper bound — 4.25 → 4.25 percent (period 2026-12-27; detected 2026-12-27T18:36:41.920427+00:00).
+- New observation: Federal funds target midpoint — 4.125 → 4.125 percent (period 2026-12-27; detected 2026-12-27T18:36:41.920427+00:00).
 
 ## 02 — Inflation & Price Stability
 
 
 | Metric | Latest reading | Observation | Comparisons |
 |---|---:|---|---|
-| [Headline PCE YoY](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI) | 3.845 percent | 2026-10-01 | previous month: +0.175 pp (baseline 2026-09-01); three months: +0.473 pp (baseline 2026-07-01) |
-| [Headline PCE MoM](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI) | 0.318 percent | 2026-10-01 | — |
-| [Core PCE inflation (YoY)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.261 percent | 2026-10-01 | previous month: +0.119 pp (baseline 2026-09-01); three months: +0.266 pp (baseline 2026-07-01) |
-| [Core PCE inflation (MoM)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 0.293 percent | 2026-10-01 | — |
-| [Headline PCE minus 2% objective](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI) | 1.845 percentage points | 2026-10-01 | previous month: +0.175 pp (baseline 2026-09-01) |
-| [Core PCE 3-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.626 percent | 2026-10-01 | previous month: +0.638 pp (baseline 2026-09-01) |
-| [Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 2.985 percent | 2026-10-01 | previous month: +0.02 pp (baseline 2026-09-01) |
-| [5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE) | 2.09 percent | 2026-12-11 | previous available day: -5 bps (baseline 2026-12-10); one calendar month: -16 bps (baseline 2026-11-10) |
+| [Headline PCE YoY](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI) | 3.75 percent | 2026-11-01 | previous month: -0.149 pp (baseline 2026-10-01); three months: +0.287 pp (baseline 2026-08-01) |
+| [Headline PCE MoM](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI) | 0.056 percent | 2026-11-01 | — |
+| [Core PCE inflation (YoY)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.413 percent | 2026-11-01 | previous month: +0.093 pp (baseline 2026-10-01); three months: +0.357 pp (baseline 2026-08-01) |
+| [Core PCE inflation (MoM)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 0.246 percent | 2026-11-01 | previous month: -0.067 pp (baseline 2026-10-01); three months: -0.033 pp (baseline 2026-08-01) |
+| [Headline PCE minus 2% objective](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI) | 1.75 percentage points | 2026-11-01 | previous month: -0.149 pp (baseline 2026-10-01) |
+| [Core PCE 3-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 3.71 percent | 2026-11-01 | previous month: -0.137 pp (baseline 2026-10-01) |
+| [Core PCE 6-month annualized](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE) | 2.971 percent | 2026-11-01 | previous month: -0.132 pp (baseline 2026-10-01) |
+| [5-year breakeven inflation](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE) | 2.16 percent | 2026-12-24 | previous available day: -2 bps (baseline 2026-12-23); one calendar month: +5 bps (baseline 2026-11-24) |
+
+**Detected developments**
+
+- New observation: Core PCE inflation (YoY) — 3.261 → 3.413 percent (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Core PCE inflation (MoM) — 0.293 → 0.246 percent (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Headline PCE YoY — 3.845 → 3.75 percent (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Headline PCE MoM — 0.318 → 0.056 percent (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Core PCE 3-month annualized — 3.626 → 3.71 percent (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Core PCE 6-month annualized — 2.985 → 2.971 percent (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: Headline PCE minus 2% objective — 1.845 → 1.75 percentage points (period 2026-11-01; detected 2026-12-23T19:42:55.940317+00:00).
 
 ## 03 — Labor Market & Employment
 
@@ -63,16 +77,16 @@ Last decision: +25 bps (baseline 2026-12-08); YTD: +50 bps (baseline 2025-12-31)
 |---|---:|---|---|
 | [Unemployment rate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE) | 4 percent | 2026-11-01 | previous month: -0.1 pp (baseline 2026-10-01); three months: -0.1 pp (baseline 2026-08-01) |
 | [Monthly payroll change](https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS) | -6,000 jobs | 2026-11-01 | 3M average: 47,000 jobs/month |
-| [Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA) | 193,000 claims | 2026-12-05 | previous week: +12,000 claims (baseline 2026-11-28); four weeks: -9,000 claims (baseline 2026-11-07) |
-| [Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA) | 1,661,000 claims | 2026-11-28 | previous week: -51,000 claims (baseline 2026-11-21); four weeks: -32,000 claims (baseline 2026-10-31) |
+| [Initial jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA) | 181,000 claims | 2026-12-19 | previous week: +0 claims (baseline 2026-12-12); four weeks: -10,000 claims (baseline 2026-11-21) |
+| [Continuing jobless claims](https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA) | 1,652,000 claims | 2026-12-12 | previous week: -19,000 claims (baseline 2026-12-05); four weeks: -34,000 claims (baseline 2026-11-14) |
 | [Sahm Rule](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME) | -0.03 percentage points | 2026-11-01 | previous month: -0.03 pp (baseline 2026-10-01) |
 | [JOLTS job openings](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL) | 7,739 thousand jobs | 2026-10-01 | previous month: +214,000 jobs (baseline 2026-09-01); twelve months: +569,000 jobs (baseline 2025-10-01) |
 | [Employment Cost Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECIALLCIV) | 178.574 index | 2026-07-01 | previous quarter: +0.788 % (baseline 2026-04-01); four quarters: +3.37 % (baseline 2025-07-01) |
 
 **Detected developments**
 
-- New observation: Initial jobless claims — 181,000 → 193,000 claims (period 2026-12-05; detected 2026-12-11T06:49:54.247672+00:00).
-- New observation: Continuing jobless claims — 1,730,000 → 1,661,000 claims (period 2026-11-28; detected 2026-12-11T06:49:54.247672+00:00).
+- New observation: Initial jobless claims — 181,000 → 181,000 claims (period 2026-12-19; detected 2026-12-24T19:41:15.991695+00:00).
+- New observation: Continuing jobless claims — 1,683,000 → 1,652,000 claims (period 2026-12-12; detected 2026-12-24T19:41:15.991695+00:00).
 
 ## 04 — Economic Growth & Activity
 
@@ -80,2154 +94,1894 @@ Last decision: +25 bps (baseline 2026-12-08); YTD: +50 bps (baseline 2025-12-31)
 | Metric | Latest reading | Observation | Comparisons |
 |---|---:|---|---|
 | [Real GDP growth (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA) | 4.3 percent | 2026-07-01 | previous quarter: +2.1 pp (baseline 2026-04-01); four quarters: +0.4 pp (baseline 2025-07-01) |
-| [GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW) | 1.508 percent | 2026-10-01 | previous update same target quarter: -0.1 pp (baseline 2026-12-09) |
-| [Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1) | 24,665.201 billions chained dollars | 2026-07-01 | previous quarter: +1.054 % (baseline 2026-04-01); four quarters: +2.29 % (baseline 2025-07-01) |
-| [Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS) | 748,220 million USD | 2026-10-01 | previous month: +0.212 % (baseline 2026-09-01); twelve months: +6.823 % (baseline 2025-10-01) |
-| [Industrial production](https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO) | 102.242 index | 2026-10-01 | previous month: -0.425 % (baseline 2026-09-01); twelve months: +1.659 % (baseline 2025-10-01) |
-| [Housing starts (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST) | 1,309 thousand units | 2026-10-01 | previous month: +9.908 % (baseline 2026-09-01); twelve months: +2.828 % (baseline 2025-10-01) |
+| [GDPNow estimate](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW) | 0.776 percent | 2026-10-01 | previous update same target quarter: -0.69 pp (baseline 2026-12-23) |
+| [Real GDP](https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1) | 24,663.36 billions chained dollars | 2026-07-01 | previous quarter: +1.046 % (baseline 2026-04-01); four quarters: +2.283 % (baseline 2025-07-01) |
+| [Retail sales](https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS) | 748,738 million USD | 2026-11-01 | previous month: +0.006 % (baseline 2026-10-01); twelve months: +6.248 % (baseline 2025-11-01) |
+| [Industrial production](https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO) | 102.29 index | 2026-11-01 | previous month: -0.122 % (baseline 2026-10-01); twelve months: +1.841 % (baseline 2025-11-01) |
+| [Housing starts (annualized)](https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST) | 1,191 thousand units | 2026-11-01 | previous month: -7.098 % (baseline 2026-10-01); twelve months: -9.704 % (baseline 2025-11-01) |
 
 **Detected developments**
 
-- Forecast update: GDPNow estimate — 3.104 → 1.608 percent (period 2026-10-01; detected 2026-12-09T00:55:28.832095+00:00).
-- Forecast update: GDPNow estimate — 1.608 → 1.508 percent (period 2026-10-01; detected 2026-12-09T21:50:05.057626+00:00).
+- Forecast update: GDPNow estimate — 1.465 → 0.776 percent (period 2026-10-01; detected 2026-12-23T19:42:55.940317+00:00).
 
 ## 05 — Financial Conditions & Economic Stress
 
 
 | Metric | Latest reading | Observation | Comparisons |
 |---|---:|---|---|
-| [3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO) | 4.36 percent | 2026-12-10 | previous available day: -2 bps (baseline 2026-12-09); seven calendar days: +2 bps (baseline 2026-12-03) |
-| [2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2) | 4.78 percent | 2026-12-10 | previous available day: +0 bps (baseline 2026-12-09); seven calendar days: -8 bps (baseline 2026-12-03) |
-| [10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 4.93 percent | 2026-12-10 | previous available day: +1 bps (baseline 2026-12-09); seven calendar days: -15 bps (baseline 2026-12-03) |
-| [10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y) | 0.14 percentage points | 2026-12-11 | seven calendar days: -8 bps (baseline 2026-12-04) |
-| [10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M) | 0.51 percentage points | 2026-12-11 | seven calendar days: -16 bps (baseline 2026-12-04) |
-| [SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR) | 4.15 percent | 2026-12-10 | previous available day: +24 bps (baseline 2026-12-09) |
-| [High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2) | 3.76 percentage points | 2026-12-10 | previous available day: +11 bps (baseline 2026-12-09); one calendar month: +46 bps (baseline 2026-11-10) |
-| [VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 26.23 index points | 2026-12-10 | previous available day: +5.5 index points (baseline 2026-12-09); seven calendar days: +7.77 index points (baseline 2026-12-03) |
-| [National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI) | -0.422 index | 2026-12-04 | previous week: +0.001 index units (baseline 2026-11-27) |
-| [St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4) | -0.452 index | 2026-12-04 | previous week: -0.31 index units (baseline 2026-11-27) |
+| [3-month Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO) | 4.45 percent | 2026-12-22 | previous available day: +0 bps (baseline 2026-12-21); seven calendar days: +6 bps (baseline 2026-12-15) |
+| [2-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2) | 4.85 percent | 2026-12-22 | previous available day: -1 bps (baseline 2026-12-21); seven calendar days: +18 bps (baseline 2026-12-15) |
+| [10-year Treasury yield](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10) | 5.02 percent | 2026-12-22 | previous available day: +0 bps (baseline 2026-12-21); seven calendar days: +18 bps (baseline 2026-12-15) |
+| [10-year minus 2-year spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y) | 0.19 percentage points | 2026-12-24 | seven calendar days: +1 bps (baseline 2026-12-17) |
+| [10-year minus 3-month spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M) | 0.58 percentage points | 2026-12-24 | seven calendar days: -1 bps (baseline 2026-12-17) |
+| [SOFR](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR) | 4.19 percent | 2026-12-23 | previous available day: +2 bps (baseline 2026-12-22) |
+| [High-yield option-adjusted spread](https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2) | 3.55 percentage points | 2026-12-23 | previous available day: -3 bps (baseline 2026-12-22); one calendar month: -8 bps (baseline 2026-11-23) |
+| [VIX index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS) | 15.68 index points | 2026-12-23 | previous available day: -1.67 index points (baseline 2026-12-22); seven calendar days: -8.09 index points (baseline 2026-12-16) |
+| [National Financial Conditions Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI) | -0.438 index | 2026-12-18 | previous week: -0.005 index units (baseline 2026-12-11) |
+| [St. Louis Fed Financial Stress Index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4) | -0.236 index | 2026-12-18 | previous week: -0.011 index units (baseline 2026-12-11) |
 
 **Detected developments**
 
-- New observation: National Financial Conditions Index — -0.407 → -0.422 index (period 2026-12-04; detected 2026-12-09T21:50:05.057626+00:00).
-- New observation: St. Louis Fed Financial Stress Index — -0.143 → -0.452 index (period 2026-12-04; detected 2026-12-09T21:50:05.057626+00:00).
+- New observation: National Financial Conditions Index — -0.433 → -0.438 index (period 2026-12-18; detected 2026-12-23T19:42:55.940317+00:00).
+- New observation: St. Louis Fed Financial Stress Index — -0.224 → -0.236 index (period 2026-12-18; detected 2026-12-23T19:42:55.940317+00:00).
 
 ## 06 — Financial Markets & Commodities
 
 
 | Metric | Latest reading | Observation | Comparisons |
 |---|---:|---|---|
-| [S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,066.17 index points | 2026-12-11 | previous available day: +0.278 % (baseline 2026-12-10); seven calendar days: -3.164 % (baseline 2026-12-04) |
-| [Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG) | 43.31 USD/troy oz | 2026-12-13 | previous available day: -1.222 % (baseline 2026-12-12); seven calendar days: -5.769 % (baseline 2026-12-06) |
-| [WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO) | 84.21 USD/barrel | 2026-12-08 | previous available day: +0.754 % (baseline 2026-12-07); seven calendar days: -2.894 % (baseline 2026-12-01) |
+| [S&P 500 index](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500) | 7,378.44 index points | 2026-12-23 | previous available day: +0.825 % (baseline 2026-12-22); seven calendar days: +5.798 % (baseline 2026-12-16) |
+| [Silver (XAG/USD indicative spot)](https://api.gold-api.com/price/XAG) | 41.797 USD/troy oz | 2026-12-27 | previous available day: -1.936 % (baseline 2026-12-26); seven calendar days: -2.586 % (baseline 2026-12-18) |
+| [WTI crude oil spot](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO) | 86.64 USD/barrel | 2026-12-22 | previous available day: +2.569 % (baseline 2026-12-21); seven calendar days: +11.463 % (baseline 2026-12-15) |
 
 ## Historical and observed revisions
 
-- VIX index (2026-11-27): 23.81 → 23.76 index points; detected 2026-12-09T00:55:28.832095+00:00.
-- VIX index (2026-11-30): 21.96 → 21.85 index points; detected 2026-12-09T00:55:28.832095+00:00.
-- VIX index (2026-12-01): 19.26 → 19.08 index points; detected 2026-12-09T00:55:28.832095+00:00.
-- VIX index (2026-12-02): 18.38 → 18.21 index points; detected 2026-12-09T00:55:28.832095+00:00.
-- National Financial Conditions Index (1971-01-08): 0.607 → 0.608 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-01-15): 0.64 → 0.641 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-02-19): 0.846 → 0.847 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-02-26): 0.887 → 0.888 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-03-12): 0.975 → 0.976 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-03-26): 1.085 → 1.086 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-04-02): 1.152 → 1.153 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-04-09): 1.225 → 1.226 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-04-16): 1.3 → 1.301 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-04-23): 1.37 → 1.371 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-04-30): 1.429 → 1.43 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-05-07): 1.468 → 1.469 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-05-14): 1.479 → 1.48 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-06-18): 1.128 → 1.129 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-06-25): 1.041 → 1.042 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-07-02): 0.984 → 0.986 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-07-09): 0.973 → 0.974 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-07-16): 1.016 → 1.017 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-07-23): 1.116 → 1.117 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-07-30): 1.268 → 1.269 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-08-06): 1.457 → 1.458 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-10-15): 1.847 → 1.848 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-10-22): 1.71 → 1.711 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-10-29): 1.589 → 1.59 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-11-05): 1.494 → 1.495 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-11-12): 1.427 → 1.429 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-11-19): 1.39 → 1.391 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-11-26): 1.374 → 1.375 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-12-10): 1.374 → 1.375 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1971-12-31): 1.322 → 1.323 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-01-28): 0.994 → 0.995 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-02-04): 0.89 → 0.891 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-02-18): 0.696 → 0.697 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-02-25): 0.613 → 0.614 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-03-17): 0.431 → 0.432 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-03-24): 0.386 → 0.387 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-05-12): 0.075 → 0.076 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-05-19): 0.049 → 0.05 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-06-02): 0.046 → 0.047 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-06-23): 0.164 → 0.165 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-06-30): 0.22 → 0.221 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-07-28): 0.34 → 0.341 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-08-11): 0.283 → 0.284 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-08-25): 0.163 → 0.164 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-09-08): 0.029 → 0.03 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-09-15): -0.028 → -0.027 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-09-22): -0.074 → -0.073 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-09-29): -0.108 → -0.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-10-06): -0.132 → -0.131 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1972-12-22): -0.251 → -0.25 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-01-05): -0.131 → -0.13 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-01-19): 0.101 → 0.102 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-01-26): 0.253 → 0.254 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-04-13): 1.265 → 1.266 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-04-27): 1.213 → 1.214 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-05-04): 1.185 → 1.186 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-05-11): 1.161 → 1.162 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-05-18): 1.142 → 1.143 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-06-01): 1.132 → 1.133 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-06-08): 1.146 → 1.147 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-06-15): 1.176 → 1.177 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-06-29): 1.293 → 1.294 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-07-06): 1.381 → 1.382 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-07-13): 1.487 → 1.488 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-11-09): 2.168 → 2.169 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-11-23): 2.125 → 2.126 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1973-11-30): 2.101 → 2.102 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-02-22): 0.482 → 0.483 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-03-01): 0.446 → 0.447 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-03-08): 0.461 → 0.462 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-05-03): 2.252 → 2.253 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-05-17): 2.98 → 2.981 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-06-07): 4.051 → 4.052 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-07-12): 5.176 → 5.177 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-07-19): 5.229 → 5.23 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-08-02): 5.169 → 5.17 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-08-09): 5.075 → 5.076 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-08-23): 4.814 → 4.815 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-08-30): 4.664 → 4.665 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-09-06): 4.509 → 4.51 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-09-20): 4.187 → 4.188 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-09-27): 4.018 → 4.019 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-10-04): 3.843 → 3.844 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-10-11): 3.661 → 3.662 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-10-18): 3.481 → 3.482 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-10-25): 3.309 → 3.31 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-11-01): 3.154 → 3.155 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-11-22): 2.823 → 2.824 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-11-29): 2.752 → 2.753 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1974-12-06): 2.688 → 2.689 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-01-24): 1.915 → 1.916 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-01-31): 1.751 → 1.752 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-02-14): 1.431 → 1.432 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-02-21): 1.283 → 1.284 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-02-28): 1.146 → 1.147 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-03-14): 0.903 → 0.904 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-03-21): 0.795 → 0.796 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-04-04): 0.593 → 0.594 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-05-23): -0.014 → -0.013 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-05-30): -0.069 → -0.068 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-11-21): 0.109 → 0.11 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1975-12-19): -0.108 → -0.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1976-01-02): -0.256 → -0.255 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1976-01-09): -0.331 → -0.33 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1976-04-16): -0.692 → -0.691 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1976-07-02): -0.497 → -0.496 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1976-07-23): -0.589 → -0.588 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1976-08-13): -0.671 → -0.67 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-04-29): -0.649 → -0.648 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-05-13): -0.575 → -0.574 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-06-10): -0.492 → -0.491 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-07-29): -0.509 → -0.508 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-08-19): -0.494 → -0.493 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-08-26): -0.482 → -0.481 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-09-23): -0.4 → -0.399 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1977-12-30): -0.258 → -0.257 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-01-06): -0.274 → -0.273 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-01-13): -0.287 → -0.286 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-01-27): -0.297 → -0.296 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-02-17): -0.251 → -0.25 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-03-10): -0.128 → -0.127 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-03-17): -0.074 → -0.073 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-03-31): 0.044 → 0.045 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-04-07): 0.106 → 0.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-05-05): 0.36 → 0.361 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-05-26): 0.528 → 0.529 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-06-16): 0.635 → 0.636 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-07-14): 0.629 → 0.63 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-09-08): 0.556 → 0.557 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-09-22): 0.753 → 0.754 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-09-29): 0.897 → 0.898 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-10-06): 1.064 → 1.065 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-10-13): 1.246 → 1.247 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-11-17): 1.987 → 1.988 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-12-01): 2.047 → 2.048 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-12-08): 2.017 → 2.018 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-12-15): 1.951 → 1.952 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-12-22): 1.855 → 1.856 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1978-12-29): 1.735 → 1.736 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-01-05): 1.597 → 1.598 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-01-12): 1.448 → 1.449 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-01-26): 1.14 → 1.141 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-02-02): 0.992 → 0.993 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-02-23): 0.609 → 0.61 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-03-02): 0.509 → 0.51 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-03-09): 0.424 → 0.425 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-03-16): 0.355 → 0.356 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-04-06): 0.242 → 0.243 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-04-20): 0.241 → 0.242 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-05-04): 0.292 → 0.293 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-05-18): 0.387 → 0.388 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-05-25): 0.449 → 0.45 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-06-01): 0.519 → 0.52 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-06-08): 0.595 → 0.596 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-06-15): 0.675 → 0.676 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-06-22): 0.757 → 0.758 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-07-20): 1.089 → 1.09 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-08-03): 1.271 → 1.272 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-08-17): 1.478 → 1.479 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-08-24): 1.592 → 1.593 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-10-12): 2.399 → 2.4 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-10-26): 2.511 → 2.512 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-11-02): 2.527 → 2.528 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-11-30): 2.308 → 2.309 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-12-07): 2.204 → 2.205 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1979-12-28): 1.894 → 1.895 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-01-25): 1.797 → 1.798 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-02-15): 2.205 → 2.206 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-02-22): 2.437 → 2.438 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-02-29): 2.704 → 2.705 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-03-07): 2.989 → 2.99 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-04-18): 4.02 → 4.021 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-04-25): 3.948 → 3.949 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-05-16): 3.331 → 3.332 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-06-06): 2.404 → 2.405 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-06-20): 1.791 → 1.792 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-06-27): 1.517 → 1.518 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-07-04): 1.279 → 1.28 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-07-11): 1.083 → 1.084 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-09-26): 1.226 → 1.227 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-10-10): 1.47 → 1.471 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-10-17): 1.624 → 1.625 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-10-24): 1.8 → 1.801 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-11-28): 2.89 → 2.891 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1980-12-19): 3.307 → 3.308 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-01-02): 3.299 → 3.3 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-01-16): 3.073 → 3.074 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-01-30): 2.71 → 2.711 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-02-20): 2.134 → 2.135 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-03-20): 1.694 → 1.695 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-04-10): 1.741 → 1.742 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-05-01): 2.063 → 2.064 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-05-15): 2.372 → 2.373 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-05-22): 2.539 → 2.54 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-06-05): 2.883 → 2.884 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-06-19): 3.197 → 3.198 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-07-03): 3.427 → 3.428 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-07-17): 3.541 → 3.542 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-07-31): 3.534 → 3.535 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-08-07): 3.492 → 3.493 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-08-14): 3.431 → 3.432 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-08-21): 3.358 → 3.359 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-08-28): 3.281 → 3.282 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-09-04): 3.203 → 3.204 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-09-11): 3.131 → 3.132 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-09-18): 3.063 → 3.064 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-09-25): 3 → 3.001 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-10-02): 2.944 → 2.945 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-10-09): 2.888 → 2.889 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-10-16): 2.834 → 2.835 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-10-23): 2.779 → 2.78 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-11-06): 2.649 → 2.65 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-11-13): 2.571 → 2.572 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-11-20): 2.486 → 2.487 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-11-27): 2.398 → 2.399 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-12-11): 2.229 → 2.23 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-12-18): 2.151 → 2.152 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1981-12-25): 2.082 → 2.083 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-01-01): 2.02 → 2.021 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-01-08): 1.969 → 1.97 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-01-22): 1.915 → 1.916 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-02-05): 1.926 → 1.927 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-03-05): 2.044 → 2.045 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-03-19): 2.094 → 2.095 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-03-26): 2.115 → 2.116 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-04-02): 2.134 → 2.135 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-04-09): 2.157 → 2.158 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-04-16): 2.186 → 2.187 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-04-30): 2.273 → 2.274 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-05-07): 2.337 → 2.338 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-05-21): 2.509 → 2.51 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-06-04): 2.704 → 2.705 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-06-11): 2.795 → 2.796 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-06-25): 2.931 → 2.932 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-07-02): 2.971 → 2.972 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-07-16): 3.014 → 3.015 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-07-23): 3.035 → 3.036 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-07-30): 3.068 → 3.069 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-08-06): 3.121 → 3.122 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-08-13): 3.194 → 3.195 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-08-20): 3.28 → 3.281 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-08-27): 3.367 → 3.368 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-09-03): 3.44 → 3.441 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-10-22): 2.483 → 2.484 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-10-29): 2.174 → 2.175 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-11-05): 1.873 → 1.874 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-11-12): 1.595 → 1.596 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-11-19): 1.351 → 1.352 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1982-11-26): 1.145 → 1.146 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-02-25): 0.071 → 0.072 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-03-11): 0.035 → 0.036 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-04-29): -0.088 → -0.087 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-05-13): -0.146 → -0.145 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-05-20): -0.168 → -0.167 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-05-27): -0.184 → -0.183 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-10-07): -0.064 → -0.063 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-12-16): 0.104 → 0.105 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1983-12-23): 0.087 → 0.088 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-01-20): -0.054 → -0.053 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-03-09): -0.173 → -0.172 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-04-20): 0.263 → 0.264 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-04-27): 0.385 → 0.386 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-05-11): 0.645 → 0.646 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-06-01): 1.001 → 1.002 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-06-08): 1.09 → 1.091 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-07-13): 1.165 → 1.166 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-07-27): 1.019 → 1.02 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-08-03): 0.928 → 0.929 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-08-10): 0.835 → 0.836 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-08-24): 0.659 → 0.66 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-10-05): 0.269 → 0.27 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1984-12-07): -0.159 → -0.158 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-02-08): -0.382 → -0.381 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-04-05): -0.273 → -0.272 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-04-12): -0.286 → -0.285 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-05-24): -0.442 → -0.441 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-06-14): -0.464 → -0.463 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-07-19): -0.35 → -0.349 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-08-30): -0.142 → -0.141 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-10-18): -0.232 → -0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1985-11-29): -0.327 → -0.326 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-02-28): -0.294 → -0.293 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-04-04): -0.348 → -0.347 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-05-02): -0.438 → -0.437 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-08-15): -0.56 → -0.559 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-08-29): -0.582 → -0.581 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-10-03): -0.537 → -0.536 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-11-14): -0.549 → -0.548 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1986-12-05): -0.542 → -0.541 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1987-02-27): -0.431 → -0.43 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1987-03-06): -0.392 → -0.391 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1987-03-20): -0.261 → -0.26 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1988-02-05): 0.29 → 0.291 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1988-02-26): 0.139 → 0.14 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1988-03-18): 0.12 → 0.121 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1988-04-29): 0.251 → 0.252 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1988-05-27): 0.26 → 0.261 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1988-07-01): 0.334 → 0.335 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1988-09-30): 0.257 → 0.258 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1989-02-03): 0.227 → 0.228 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1989-04-07): 0.729 → 0.73 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1989-05-12): 0.488 → 0.489 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1989-05-26): 0.367 → 0.368 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1989-12-01): 0.068 → 0.069 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1989-12-15): 0.028 → 0.029 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-01-26): 0.067 → 0.068 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-02-02): 0.069 → 0.07 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-02-16): 0.061 → 0.062 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-03-23): 0.066 → 0.067 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-05-18): 0.037 → 0.038 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-07-20): -0.108 → -0.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-07-27): -0.071 → -0.07 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-09-21): 0.34 → 0.341 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-12-14): 0.501 → 0.502 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1990-12-21): 0.515 → 0.516 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1991-02-08): 0.252 → 0.253 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1991-11-01): -0.589 → -0.588 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1992-06-26): -0.913 → -0.912 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1992-07-31): -0.935 → -0.934 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1992-11-13): -0.687 → -0.688 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1993-04-23): -0.993 → -0.992 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1993-07-30): -1.09 → -1.089 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1993-09-10): -1.074 → -1.073 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1993-12-24): -0.989 → -0.988 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1994-01-07): -1.013 → -1.012 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1994-01-21): -1.018 → -1.017 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1994-01-28): -1.011 → -1.01 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1995-02-03): -0.541 → -0.54 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1995-05-19): -0.708 → -0.707 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1995-06-16): -0.691 → -0.69 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1995-08-04): -0.689 → -0.688 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1995-08-18): -0.706 → -0.705 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1995-11-17): -0.746 → -0.745 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1996-01-12): -0.761 → -0.76 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1996-03-01): -0.806 → -0.805 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1996-06-28): -0.701 → -0.7 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1996-11-08): -0.783 → -0.782 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1996-11-15): -0.785 → -0.784 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1996-11-22): -0.781 → -0.78 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1997-01-31): -0.709 → -0.708 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1999-04-09): -0.414 → -0.413 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1999-10-15): -0.086 → -0.087 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (1999-10-29): -0.11 → -0.111 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2000-03-10): -0.152 → -0.151 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2000-06-23): 0.017 → 0.016 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2001-07-13): -0.476 → -0.475 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2001-08-10): -0.495 → -0.494 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2002-02-08): -0.482 → -0.481 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2002-06-07): -0.606 → -0.605 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2002-07-12): -0.479 → -0.478 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-01-03): -0.478 → -0.477 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-02-21): -0.529 → -0.528 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-03-14): -0.55 → -0.549 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-05-02): -0.694 → -0.693 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-05-23): -0.709 → -0.708 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-07-18): -0.711 → -0.71 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-09-05): -0.663 → -0.662 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2003-10-10): -0.693 → -0.692 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2004-01-30): -0.782 → -0.781 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2004-12-10): -0.708 → -0.707 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2005-07-29): -0.612 → -0.611 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2006-07-21): -0.544 → -0.545 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2006-12-01): -0.622 → -0.621 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2007-01-05): -0.644 → -0.643 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2007-07-06): -0.497 → -0.496 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2007-09-07): 0.221 → 0.22 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2007-09-14): 0.198 → 0.197 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2007-11-30): 0.482 → 0.481 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-02-29): 0.793 → 0.792 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-03-14): 0.946 → 0.945 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-05-09): 0.525 → 0.526 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-05-23): 0.488 → 0.489 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-10-03): 2.079 → 2.078 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-10-31): 2.805 → 2.806 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-11-14): 2.985 → 2.986 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-11-21): 3.06 → 3.061 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-11-28): 3.086 → 3.087 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-12-05): 3.077 → 3.078 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-12-19): 2.889 → 2.89 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2008-12-26): 2.732 → 2.733 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-01-02): 2.579 → 2.58 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-01-09): 2.427 → 2.428 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-01-16): 2.303 → 2.304 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-01-23): 2.212 → 2.213 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-01-30): 2.151 → 2.152 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-02-06): 2.121 → 2.122 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-02-20): 2.136 → 2.137 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-02-27): 2.151 → 2.152 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-03-27): 1.94 → 1.941 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-04-03): 1.815 → 1.816 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-04-17): 1.531 → 1.532 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-05-01): 1.255 → 1.256 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-05-08): 1.131 → 1.132 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-05-22): 0.946 → 0.947 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-06-19): 0.772 → 0.773 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-07-10): 0.633 → 0.634 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-07-31): 0.427 → 0.428 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-08-07): 0.367 → 0.368 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-08-21): 0.276 → 0.277 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-08-28): 0.239 → 0.24 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-09-18): 0.141 → 0.142 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-10-09): 0.069 → 0.07 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-10-16): 0.052 → 0.053 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2009-12-11): -0.077 → -0.076 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-02-19): -0.208 → -0.207 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-04-09): -0.447 → -0.446 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-05-21): -0.118 → -0.117 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-06-25): -0.063 → -0.062 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-07-09): -0.139 → -0.138 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-08-27): -0.261 → -0.26 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-09-24): -0.323 → -0.322 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-10-01): -0.347 → -0.346 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-11-26): -0.441 → -0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2010-12-10): -0.458 → -0.457 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-01-21): -0.573 → -0.572 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-01-28): -0.585 → -0.584 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-02-04): -0.59 → -0.589 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-02-25): -0.565 → -0.564 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-04-22): -0.588 → -0.587 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-06-03): -0.541 → -0.54 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-06-17): -0.52 → -0.519 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2011-07-22): -0.435 → -0.434 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2012-03-23): -0.432 → -0.431 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2012-04-20): -0.394 → -0.393 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2012-08-31): -0.458 → -0.457 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2012-11-23): -0.547 → -0.546 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2013-02-08): -0.645 → -0.644 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2013-05-24): -0.702 → -0.701 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2013-06-07): -0.667 → -0.666 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2013-08-23): -0.665 → -0.664 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2013-10-04): -0.682 → -0.681 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2013-10-11): -0.694 → -0.693 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2013-12-13): -0.772 → -0.771 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2014-01-03): -0.772 → -0.771 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2014-04-18): -0.766 → -0.765 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2014-06-06): -0.789 → -0.788 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2016-04-29): -0.382 → -0.383 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2016-09-16): -0.333 → -0.334 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2016-10-07): -0.342 → -0.343 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2016-12-30): -0.463 → -0.464 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2017-05-05): -0.514 → -0.515 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2018-05-11): -0.558 → -0.559 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2018-06-22): -0.54 → -0.541 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2020-01-03): -0.566 → -0.567 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2020-03-20): 0.174 → 0.173 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2021-10-08): -0.651 → -0.652 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2022-03-11): -0.391 → -0.392 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2023-08-04): -0.297 → -0.296 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2023-09-01): -0.339 → -0.338 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2023-10-27): -0.286 → -0.285 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2024-06-07): -0.405 → -0.404 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2024-07-19): -0.366 → -0.365 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2024-08-02): -0.361 → -0.36 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2024-08-16): -0.371 → -0.37 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2024-09-27): -0.429 → -0.428 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2025-01-24): -0.507 → -0.506 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2025-05-30): -0.467 → -0.466 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2025-06-27): -0.497 → -0.496 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2025-08-08): -0.523 → -0.522 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2025-08-29): -0.527 → -0.526 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2025-12-19): -0.525 → -0.526 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-02-27): -0.507 → -0.508 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-04-17): -0.486 → -0.485 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-05-08): -0.508 → -0.507 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-05-15): -0.509 → -0.508 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-06-19): -0.505 → -0.506 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-08-07): -0.542 → -0.541 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-08-14): -0.545 → -0.544 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-09-04): -0.537 → -0.538 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-09-11): -0.529 → -0.53 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-09-18): -0.519 → -0.52 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-10-02): -0.496 → -0.495 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-10-09): -0.486 → -0.484 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-10-16): -0.476 → -0.472 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-10-23): -0.466 → -0.461 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-10-30): -0.456 → -0.45 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-11-06): -0.446 → -0.441 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-11-20): -0.42 → -0.427 index; detected 2026-12-09T21:50:05.057626+00:00.
-- National Financial Conditions Index (2026-11-27): -0.407 → -0.423 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1993-12-31): -0.287 → -0.287 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-01-07): -0.366 → -0.366 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-01-14): -0.098 → -0.097 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-01-28): -0.21 → -0.209 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-02-11): -0.309 → -0.31 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-02-18): -0.296 → -0.296 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-02-25): -0.27 → -0.271 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-03-04): -0.201 → -0.202 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-03-11): -0.221 → -0.221 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-03-25): -0.226 → -0.226 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-04-01): -0.104 → -0.105 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-04-08): -0.086 → -0.088 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-04-15): -0.013 → -0.012 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-04-22): -0.168 → -0.168 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-04-29): -0.076 → -0.075 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-05-06): -0.376 → -0.377 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-05-13): -0.145 → -0.146 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-05-20): -0.036 → -0.034 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-05-27): -0.186 → -0.186 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-06-03): -0.039 → -0.039 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-06-10): 0.05 → 0.051 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-06-17): -0.188 → -0.188 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-06-24): -0.088 → -0.088 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-07-01): -0.148 → -0.148 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-07-08): 0.007 → 0.007 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-07-15): -0.089 → -0.088 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-07-22): -0.061 → -0.061 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-07-29): -0.206 → -0.206 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-08-05): -0.116 → -0.115 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-08-12): -0.304 → -0.305 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-08-19): -0.332 → -0.332 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-09-02): -0.192 → -0.191 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-09-09): -0.288 → -0.289 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-09-16): -0.284 → -0.284 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-09-23): -0.326 → -0.326 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-09-30): -0.205 → -0.205 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-10-07): -0.224 → -0.224 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-10-14): 0.007 → 0.008 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-10-21): -0.158 → -0.159 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-10-28): -0.206 → -0.207 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-11-04): -0.165 → -0.166 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-11-11): -0.239 → -0.239 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-11-18): -0.398 → -0.397 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-11-25): -0.186 → -0.185 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-12-02): -0.187 → -0.187 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-12-09): -0.179 → -0.178 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-12-16): -0.209 → -0.209 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-12-23): -0.155 → -0.155 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1994-12-30): -0.023 → -0.023 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-01-06): -0.268 → -0.268 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-01-13): -0.024 → -0.024 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-01-20): -0.344 → -0.343 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-02-03): -0.347 → -0.346 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-02-10): -0.435 → -0.434 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-02-17): -0.205 → -0.205 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-02-24): -0.236 → -0.235 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-03-03): -0.185 → -0.184 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-03-10): -0.116 → -0.117 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-03-17): -0.21 → -0.208 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-03-24): -0.351 → -0.351 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-03-31): -0.446 → -0.446 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-04-07): -0.309 → -0.309 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-04-14): -0.271 → -0.271 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-04-21): -0.226 → -0.226 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-04-28): -0.421 → -0.421 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-05-05): -0.277 → -0.276 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-05-12): -0.152 → -0.15 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-05-19): -0.352 → -0.351 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-05-26): -0.314 → -0.314 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-06-02): -0.068 → -0.066 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-06-09): -0.196 → -0.196 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-06-16): -0.157 → -0.157 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-06-23): -0.147 → -0.146 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-06-30): -0.263 → -0.263 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-07-07): -0.248 → -0.247 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-07-14): -0.122 → -0.122 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-07-21): -0.438 → -0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-07-28): -0.278 → -0.279 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-08-04): -0.233 → -0.233 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-08-11): -0.255 → -0.255 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-08-18): -0.367 → -0.368 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-08-25): -0.21 → -0.21 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-09-01): -0.136 → -0.135 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-09-08): -0.232 → -0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-09-15): -0.328 → -0.328 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-09-29): -0.401 → -0.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-10-06): -0.053 → -0.052 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-10-13): -0.214 → -0.214 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-10-20): -0.186 → -0.185 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-11-03): -0.191 → -0.19 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-11-10): -0.318 → -0.318 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-11-17): -0.321 → -0.321 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-11-24): -0.456 → -0.455 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-12-01): -0.3 → -0.299 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-12-08): -0.376 → -0.374 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1995-12-29): -0.048 → -0.047 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-01-05): -0.446 → -0.446 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-01-12): -0.194 → -0.194 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-01-19): -0.204 → -0.203 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-01-26): -0.386 → -0.386 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-02-02): -0.358 → -0.358 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-02-09): -0.263 → -0.263 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-02-16): -0.249 → -0.249 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-02-23): -0.45 → -0.452 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-03-01): -0.405 → -0.406 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-03-15): -0.246 → -0.247 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-03-22): -0.14 → -0.139 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-03-29): -0.097 → -0.097 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-04-12): -0.088 → -0.089 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-04-19): 0.024 → 0.025 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-04-26): -0.193 → -0.193 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-05-03): -0.196 → -0.197 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-05-10): -0.111 → -0.111 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-05-17): -0.169 → -0.168 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-05-24): -0.234 → -0.234 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-05-31): -0.286 → -0.287 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-06-07): -0.226 → -0.226 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-06-14): -0.188 → -0.188 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-06-21): -0.192 → -0.192 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-06-28): -0.031 → -0.03 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-07-05): -0.401 → -0.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-07-12): 0.028 → 0.028 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-07-19): 0.019 → 0.02 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-07-26): -0.08 → -0.079 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-08-02): -0.185 → -0.184 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-08-09): 0.128 → 0.13 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-08-16): -0.255 → -0.255 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-08-23): -0.285 → -0.285 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-08-30): -0.339 → -0.34 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-09-06): -0.175 → -0.175 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-09-13): -0.139 → -0.138 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-09-20): -0.17 → -0.169 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-09-27): -0.066 → -0.066 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-10-04): -0.075 → -0.074 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-10-11): -0.063 → -0.063 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-10-18): -0.136 → -0.136 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-10-25): -0.186 → -0.186 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-11-01): -0.062 → -0.061 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-11-08): -0.231 → -0.23 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-11-15): -0.219 → -0.218 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-11-22): -0.305 → -0.305 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-11-29): -0.28 → -0.279 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-12-06): -0.133 → -0.133 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-12-13): -0.043 → -0.043 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-12-20): -0.166 → -0.166 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1996-12-27): -0.087 → -0.087 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-01-03): -0.348 → -0.348 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-01-10): -0.091 → -0.092 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-01-17): -0.297 → -0.297 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-02-07): -0.208 → -0.207 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-02-14): -0.293 → -0.293 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-02-21): -0.358 → -0.358 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-02-28): -0.387 → -0.388 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-03-07): -0.216 → -0.217 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-03-14): -0.294 → -0.294 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-03-21): -0.283 → -0.283 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-03-28): -0.38 → -0.38 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-04-04): -0.099 → -0.099 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-04-18): -0.239 → -0.239 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-04-25): -0.229 → -0.229 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-05-02): -0.268 → -0.267 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-05-09): -0.203 → -0.202 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-05-16): -0.19 → -0.189 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-05-23): -0.265 → -0.265 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-05-30): -0.223 → -0.223 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-06-06): -0.104 → -0.102 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-06-13): -0.275 → -0.275 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-06-20): -0.208 → -0.207 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-06-27): -0.092 → -0.092 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-07-04): -0.377 → -0.377 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-07-11): -0.116 → -0.115 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-07-18): -0.286 → -0.286 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-07-25): -0.303 → -0.303 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-08-01): -0.412 → -0.411 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-08-08): -0.327 → -0.328 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-08-15): -0.246 → -0.247 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-08-22): -0.219 → -0.218 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-08-29): -0.236 → -0.236 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-09-05): -0.18 → -0.18 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-09-12): -0.15 → -0.15 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-09-19): -0.154 → -0.152 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-09-26): -0.124 → -0.124 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-10-03): -0.169 → -0.169 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-10-10): -0.205 → -0.205 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-10-17): -0.216 → -0.217 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-10-24): -0.145 → -0.144 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-10-31): 0.66 → 0.661 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-11-07): -0.052 → -0.052 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-11-14): 0.35 → 0.351 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-11-21): -0.151 → -0.151 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-11-28): -0.113 → -0.113 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-12-05): -0.309 → -0.309 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-12-12): -0.032 → -0.032 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-12-19): -0.079 → -0.078 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1997-12-26): 0.125 → 0.126 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-01-02): -0.467 → -0.467 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-01-09): 0.278 → 0.28 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-01-16): -0.053 → -0.052 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-01-23): -0.233 → -0.234 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-01-30): -0.223 → -0.223 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-02-06): -0.281 → -0.281 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-02-13): -0.33 → -0.33 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-02-20): -0.322 → -0.321 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-02-27): -0.468 → -0.469 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-03-06): -0.314 → -0.315 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-03-13): -0.237 → -0.236 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-03-20): -0.403 → -0.403 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-03-27): -0.33 → -0.33 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-04-03): -0.182 → -0.182 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-04-10): -0.198 → -0.197 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-04-17): -0.294 → -0.295 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-04-24): -0.204 → -0.204 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-05-01): -0.098 → -0.098 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-05-08): -0.113 → -0.112 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-05-15): -0.355 → -0.355 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-05-22): -0.247 → -0.246 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-05-29): -0.153 → -0.153 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-06-05): -0.199 → -0.199 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-06-12): -0.189 → -0.188 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-06-19): -0.106 → -0.106 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-06-26): -0.179 → -0.179 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-07-03): -0.417 → -0.416 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-07-10): -0.146 → -0.145 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-07-17): -0.445 → -0.445 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-07-24): -0.166 → -0.166 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-07-31): -0.105 → -0.106 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-08-07): 0.154 → 0.155 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-08-14): 0.301 → 0.302 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-08-21): 0.229 → 0.229 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-08-28): 0.888 → 0.889 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-09-04): 1.2 → 1.2 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-09-11): 0.865 → 0.866 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-09-18): 0.593 → 0.594 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-09-25): 0.67 → 0.671 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-10-02): 1.034 → 1.035 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-10-09): 1.92 → 1.921 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-10-16): 1.139 → 1.138 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-10-23): 0.911 → 0.912 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-11-06): 0.454 → 0.452 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-11-13): 0.642 → 0.642 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-11-20): 0.352 → 0.352 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-11-27): -0.019 → -0.019 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-12-04): 0.558 → 0.56 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-12-11): 0.476 → 0.477 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-12-18): 0.535 → 0.536 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1998-12-25): 0.187 → 0.186 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-01-01): 0.388 → 0.389 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-01-08): 0.127 → 0.127 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-01-15): 0.544 → 0.545 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-01-22): 0.509 → 0.51 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-01-29): 0.274 → 0.275 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-02-05): 0.178 → 0.177 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-02-12): 0.252 → 0.252 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-02-19): 0.1 → 0.1 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-02-26): 0.061 → 0.06 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-03-05): 0.092 → 0.092 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-03-12): 0.106 → 0.108 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-03-19): 0.089 → 0.09 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-03-26): 0.155 → 0.155 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-04-02): 0.079 → 0.079 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-04-09): 0.142 → 0.143 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-04-16): 0.01 → 0.01 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-05-07): 0.014 → 0.013 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-05-14): 0.062 → 0.062 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-05-21): 0.207 → 0.207 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-05-28): 0.312 → 0.313 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-06-04): 0.118 → 0.117 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-06-11): 0.127 → 0.127 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-06-18): 0.16 → 0.16 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-06-25): 0.057 → 0.057 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-07-02): 0.087 → 0.088 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-07-09): 0.119 → 0.119 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-07-16): 0.224 → 0.225 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-07-23): 0.238 → 0.238 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-07-30): 0.254 → 0.253 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-08-06): 0.412 → 0.412 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-08-13): 0.288 → 0.287 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-08-20): 0.224 → 0.225 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-08-27): 0.124 → 0.125 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-09-03): 0.232 → 0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-09-10): 0.325 → 0.326 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-09-17): 0.343 → 0.344 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-09-24): 0.395 → 0.396 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-10-08): 0.441 → 0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-10-15): 0.549 → 0.549 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-10-22): 0.427 → 0.427 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-10-29): 0.192 → 0.193 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-11-05): 0.341 → 0.343 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-11-12): 0.199 → 0.199 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-11-19): -0.028 → -0.028 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-11-26): 0.052 → 0.052 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-12-03): 0.167 → 0.166 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-12-10): 0.225 → 0.226 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-12-17): 0.098 → 0.098 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-12-24): 0.053 → 0.052 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (1999-12-31): 0.282 → 0.282 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-01-07): -0.007 → -0.008 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-01-14): -0.04 → -0.041 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-01-21): 0.013 → 0.013 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-01-28): 0.081 → 0.082 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-02-04): -0.048 → -0.047 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-02-11): 0.104 → 0.104 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-02-18): 0.169 → 0.17 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-02-25): 0.274 → 0.275 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-03-03): -0.005 → -0.005 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-03-10): 0.062 → 0.062 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-03-17): 0.015 → 0.015 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-03-24): -0.127 → -0.127 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-03-31): 0.231 → 0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-04-07): 0.46 → 0.461 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-04-14): 0.476 → 0.477 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-04-21): 0.435 → 0.435 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-04-28): 0.302 → 0.301 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-05-05): 0.466 → 0.465 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-05-12): 0.494 → 0.493 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-05-19): 0.253 → 0.253 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-05-26): 0.594 → 0.595 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-06-02): 0.479 → 0.48 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-06-09): 0.431 → 0.432 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-06-16): 0.403 → 0.404 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-06-23): 0.44 → 0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-06-30): 0.374 → 0.375 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-07-07): 0.298 → 0.299 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-07-14): 0.156 → 0.156 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-07-21): 0.076 → 0.076 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-07-28): 0.136 → 0.137 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-08-04): 0.142 → 0.143 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-08-11): -0.007 → -0.006 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-08-18): 0.006 → 0.006 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-08-25): 0.028 → 0.028 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-09-01): -0.058 → -0.058 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-09-08): 0.076 → 0.077 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-09-15): 0.095 → 0.094 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-09-22): 0.261 → 0.261 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-09-29): 0.139 → 0.14 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-10-06): 0.192 → 0.192 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-10-13): 0.686 → 0.687 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-10-20): 0.492 → 0.492 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-10-27): 0.324 → 0.324 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-11-03): 0.129 → 0.129 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-11-10): 0.314 → 0.314 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-11-17): 0.417 → 0.418 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-11-24): 0.557 → 0.557 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-12-01): 0.601 → 0.602 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-12-08): 0.647 → 0.648 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-12-15): 0.472 → 0.473 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-12-22): 0.929 → 0.93 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2000-12-29): 0.715 → 0.716 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-01-05): 0.939 → 0.94 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-01-12): 0.512 → 0.512 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-01-19): 0.304 → 0.304 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-01-26): 0.274 → 0.274 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-02-02): 0.423 → 0.424 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-02-09): 0.391 → 0.392 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-02-16): 0.3 → 0.3 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-02-23): 0.67 → 0.671 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-03-02): 0.568 → 0.57 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-03-09): 0.425 → 0.426 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-03-16): 0.806 → 0.806 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-03-23): 1.076 → 1.077 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-03-30): 0.545 → 0.545 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-04-06): 1.054 → 1.055 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-04-13): 0.747 → 0.746 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-04-20): 0.643 → 0.642 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-04-27): 0.785 → 0.785 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-05-04): 0.328 → 0.328 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-05-11): 0.432 → 0.432 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-05-18): 0.443 → 0.442 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-05-25): 0.381 → 0.382 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-06-01): 0.426 → 0.427 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-06-08): 0.402 → 0.403 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-06-15): 0.478 → 0.479 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-06-22): 0.517 → 0.518 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-06-29): 0.324 → 0.324 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-07-06): 0.29 → 0.289 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-07-13): 0.572 → 0.573 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-07-20): 0.464 → 0.465 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-07-27): 0.342 → 0.343 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-08-03): 0.267 → 0.268 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-08-10): 0.281 → 0.282 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-08-17): 0.395 → 0.396 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-08-24): 0.492 → 0.492 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-08-31): 0.415 → 0.416 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-09-07): 0.522 → 0.522 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-09-14): 1.505 → 1.507 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-09-21): 2.025 → 2.026 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-09-28): 0.761 → 0.762 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-10-05): 1.158 → 1.159 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-10-12): 0.886 → 0.886 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-10-19): 0.792 → 0.793 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-10-26): 0.767 → 0.767 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-11-02): 1.079 → 1.081 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-11-09): 0.87 → 0.871 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-11-16): 0.398 → 0.396 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-11-23): 0.529 → 0.527 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-11-30): 0.709 → 0.71 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-12-07): 0.802 → 0.802 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-12-14): 0.794 → 0.793 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-12-21): 0.779 → 0.779 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2001-12-28): 0.614 → 0.614 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-01-04): 0.575 → 0.576 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-01-11): 0.563 → 0.564 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-01-18): 0.616 → 0.617 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-01-25): 0.373 → 0.372 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-02-01): 0.529 → 0.529 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-02-08): 0.694 → 0.695 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-02-15): 0.388 → 0.388 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-02-22): 0.569 → 0.569 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-03-08): 0.204 → 0.203 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-03-15): 0.175 → 0.174 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-03-29): 0.361 → 0.362 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-04-05): 0.461 → 0.462 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-04-12): 0.426 → 0.427 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-04-19): 0.316 → 0.316 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-04-26): 0.4 → 0.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-05-03): 0.284 → 0.285 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-05-10): 0.373 → 0.373 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-05-17): 0.171 → 0.17 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-05-24): 0.384 → 0.385 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-05-31): 0.363 → 0.363 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-06-07): 0.546 → 0.547 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-06-14): 0.645 → 0.647 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-06-21): 0.673 → 0.674 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-06-28): 1.002 → 1.002 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-07-05): 0.797 → 0.798 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-07-12): 0.939 → 0.941 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-07-19): 1.062 → 1.063 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-07-26): 1.542 → 1.544 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-08-02): 0.947 → 0.947 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-08-09): 1.335 → 1.337 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-08-16): 1.081 → 1.083 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-08-23): 0.873 → 0.873 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-08-30): 0.866 → 0.867 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-09-06): 1.359 → 1.361 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-09-13): 1.022 → 1.022 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-09-20): 1.326 → 1.328 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-09-27): 1.459 → 1.46 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-10-04): 1.275 → 1.276 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-10-11): 1.567 → 1.568 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-10-18): 0.773 → 0.771 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-10-25): 1.011 → 1.011 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-11-01): 1.24 → 1.241 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-11-08): 1.085 → 1.085 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-11-15): 1.027 → 1.028 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-11-22): 0.539 → 0.539 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-11-29): 0.695 → 0.694 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-12-06): 0.883 → 0.884 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-12-13): 0.901 → 0.902 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-12-20): 0.685 → 0.686 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2002-12-27): 0.925 → 0.927 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-01-03): 0.944 → 0.945 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-01-10): 0.487 → 0.487 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-01-17): 0.677 → 0.678 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-01-24): 0.963 → 0.964 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-01-31): 0.939 → 0.94 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-02-07): 0.97 → 0.971 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-02-14): 0.922 → 0.923 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-02-21): 0.696 → 0.697 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-02-28): 0.692 → 0.693 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-03-07): 0.754 → 0.756 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-03-14): 0.811 → 0.812 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-03-21): 0.47 → 0.469 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-03-28): 0.672 → 0.673 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-04-04): 0.576 → 0.577 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-04-11): 0.455 → 0.455 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-04-18): 0.276 → 0.277 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-04-25): 0.269 → 0.27 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-05-02): 0.227 → 0.228 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-05-09): 0.266 → 0.268 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-05-16): 0.369 → 0.371 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-05-23): 0.607 → 0.609 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-06-06): 0.346 → 0.347 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-06-13): 0.402 → 0.403 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-06-20): 0.243 → 0.243 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-06-27): 0.455 → 0.454 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-07-04): 0.382 → 0.382 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-07-11): 0.258 → 0.258 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-07-18): 0.115 → 0.115 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-07-25): 0.138 → 0.137 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-08-01): 0.293 → 0.292 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-08-08): 0.563 → 0.563 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-08-15): 0.167 → 0.166 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-08-22): 0.183 → 0.183 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-08-29): 0.085 → 0.086 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-09-05): 0.117 → 0.118 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-09-12): 0.217 → 0.219 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-09-19): -0.068 → -0.067 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-09-26): 0.042 → 0.043 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-10-03): 0.138 → 0.139 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-10-10): -0.164 → -0.165 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-10-17): -0.337 → -0.338 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-10-24): -0.081 → -0.08 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-10-31): -0.223 → -0.223 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-11-07): -0.297 → -0.297 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-11-14): -0.19 → -0.19 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-11-21): -0.054 → -0.053 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-11-28): -0.346 → -0.346 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-12-05): -0.262 → -0.262 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-12-12): -0.226 → -0.225 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-12-19): -0.23 → -0.229 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2003-12-26): -0.219 → -0.219 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-01-02): -0.267 → -0.267 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-01-09): -0.35 → -0.35 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-01-16): -0.33 → -0.328 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-01-23): -0.444 → -0.444 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-01-30): -0.376 → -0.377 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-02-06): -0.355 → -0.354 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-02-13): -0.433 → -0.432 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-02-20): -0.468 → -0.468 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-02-27): -0.492 → -0.491 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-03-05): -0.648 → -0.647 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-03-12): -0.289 → -0.288 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-03-19): -0.338 → -0.337 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-03-26): -0.296 → -0.296 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-04-02): -0.651 → -0.652 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-04-09): -0.579 → -0.581 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-04-16): -0.46 → -0.461 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-04-23): -0.436 → -0.437 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-04-30): -0.391 → -0.391 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-05-07): -0.394 → -0.394 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-05-14): -0.301 → -0.302 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-05-21): -0.442 → -0.441 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-05-28): -0.567 → -0.567 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-06-04): -0.546 → -0.547 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-06-11): -0.732 → -0.733 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-06-18): -0.504 → -0.503 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-06-25): -0.525 → -0.524 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-07-02): -0.495 → -0.494 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-07-09): -0.383 → -0.382 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-07-16): -0.543 → -0.542 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-07-23): -0.533 → -0.533 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-07-30): -0.527 → -0.528 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-08-06): -0.305 → -0.303 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-08-13): -0.47 → -0.469 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-08-20): -0.492 → -0.491 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-09-03): -0.535 → -0.534 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-09-10): -0.648 → -0.647 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-09-17): -0.598 → -0.598 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-09-24): -0.623 → -0.622 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-10-01): -0.61 → -0.61 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-10-08): -0.595 → -0.596 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-10-15): -0.429 → -0.428 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-10-22): -0.484 → -0.483 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-10-29): -0.657 → -0.657 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-11-12): -0.834 → -0.835 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-11-19): -0.758 → -0.757 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-12-03): -0.711 → -0.712 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-12-10): -0.695 → -0.694 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-12-17): -0.895 → -0.895 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-12-24): -0.832 → -0.832 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2004-12-31): -0.831 → -0.832 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-01-14): -0.694 → -0.694 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-01-21): -0.704 → -0.703 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-01-28): -0.777 → -0.777 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-02-04): -0.874 → -0.874 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-02-11): -0.835 → -0.834 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-02-18): -0.945 → -0.946 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-02-25): -0.959 → -0.959 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-03-04): -0.929 → -0.929 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-03-11): -0.945 → -0.945 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-03-18): -0.783 → -0.783 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-03-25): -0.731 → -0.732 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-04-01): -0.702 → -0.702 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-04-08): -0.717 → -0.716 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-04-15): -0.668 → -0.668 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-04-22): -0.598 → -0.597 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-04-29): -0.745 → -0.745 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-05-13): -0.597 → -0.597 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-05-20): -0.501 → -0.501 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-05-27): -0.786 → -0.785 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-06-03): -0.686 → -0.685 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-06-17): -0.784 → -0.785 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-06-24): -0.664 → -0.663 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-07-01): -0.782 → -0.782 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-07-08): -0.724 → -0.725 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-07-15): -0.889 → -0.889 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-07-22): -0.836 → -0.837 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-07-29): -0.925 → -0.925 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-08-05): -0.911 → -0.912 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-08-12): -0.878 → -0.878 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-08-19): -0.798 → -0.797 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-08-26): -0.807 → -0.806 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-09-02): -0.633 → -0.632 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-09-09): -0.829 → -0.829 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-09-16): -0.836 → -0.836 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-09-23): -0.779 → -0.779 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-09-30): -0.84 → -0.841 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-10-07): -0.702 → -0.702 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-10-14): -0.569 → -0.569 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-10-28): -0.864 → -0.865 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-11-04): -0.9 → -0.9 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-11-18): -0.716 → -0.716 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-11-25): -0.766 → -0.766 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-12-02): -0.708 → -0.708 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-12-09): -0.701 → -0.701 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-12-16): -0.718 → -0.718 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-12-23): -0.682 → -0.681 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2005-12-30): -0.639 → -0.638 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-01-06): -0.838 → -0.838 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-01-13): -0.988 → -0.988 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-01-20): -0.819 → -0.819 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-01-27): -0.994 → -0.994 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-02-03): -1.054 → -1.055 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-02-17): -1.024 → -1.024 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-02-24): -1.106 → -1.106 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-03-03): -1.072 → -1.072 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-03-10): -0.963 → -0.964 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-03-17): -1.01 → -1.01 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-03-24): -1.049 → -1.049 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-03-31): -1.044 → -1.044 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-04-07): -1.018 → -1.019 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-04-14): -0.949 → -0.95 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-04-21): -1.033 → -1.033 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-04-28): -1.093 → -1.093 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-05-05): -1.1 → -1.101 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-05-12): -1.107 → -1.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-05-26): -0.781 → -0.781 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-06-02): -0.915 → -0.916 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-06-09): -0.788 → -0.788 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-06-16): -0.725 → -0.725 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-06-23): -0.802 → -0.803 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-06-30): -0.851 → -0.851 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-07-07): -0.976 → -0.976 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-07-14): -0.775 → -0.774 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-07-21): -0.772 → -0.772 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-07-28): -0.924 → -0.924 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-08-04): -0.883 → -0.882 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-08-11): -0.914 → -0.914 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-08-18): -1.019 → -1.019 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-08-25): -0.971 → -0.97 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-09-01): -0.938 → -0.938 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-09-22): -0.817 → -0.816 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-09-29): -0.789 → -0.788 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-10-06): -0.838 → -0.838 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-10-13): -1.023 → -1.024 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-10-20): -0.96 → -0.96 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-10-27): -0.997 → -0.997 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-11-03): -0.876 → -0.875 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-11-17): -0.99 → -0.99 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-11-24): -0.918 → -0.917 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-12-01): -0.787 → -0.786 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-12-08): -0.906 → -0.906 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-12-15): -0.985 → -0.986 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-12-22): -0.926 → -0.926 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2006-12-29): -0.961 → -0.961 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-01-05): -0.873 → -0.873 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-01-12): -0.984 → -0.984 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-01-19): -1.091 → -1.091 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-01-26): -1.126 → -1.126 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-02-02): -1.085 → -1.086 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-02-09): -1.082 → -1.081 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-02-16): -1.1 → -1.1 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-02-23): -1.122 → -1.122 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-03-02): -0.678 → -0.677 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-03-09): -0.78 → -0.78 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-03-16): -0.839 → -0.839 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-03-23): -1.01 → -1.01 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-03-30): -0.947 → -0.947 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-04-06): -0.949 → -0.95 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-04-13): -1.021 → -1.022 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-04-20): -1.024 → -1.024 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-04-27): -1 → -1 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-05-11): -0.958 → -0.958 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-05-18): -0.926 → -0.926 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-05-25): -0.97 → -0.971 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-06-01): -0.917 → -0.917 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-06-08): -0.796 → -0.797 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-06-15): -0.72 → -0.721 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-06-22): -0.673 → -0.672 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-06-29): -0.547 → -0.546 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-07-20): -0.671 → -0.67 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-07-27): -0.131 → -0.131 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-08-03): 0.006 → 0.007 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-08-10): 0.151 → 0.15 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-08-17): 1.245 → 1.245 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-08-24): 1.31 → 1.31 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-08-31): 1.026 → 1.027 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-09-07): 1.502 → 1.502 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-09-14): 1.601 → 1.601 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-09-21): 0.729 → 0.729 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-09-28): 0.723 → 0.724 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-10-05): 0.649 → 0.65 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-10-12): 0.371 → 0.37 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-10-19): 0.75 → 0.751 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-10-26): 0.82 → 0.821 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-11-02): 0.488 → 0.488 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-11-09): 1.169 → 1.17 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-11-16): 1.19 → 1.191 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-11-23): 1.95 → 1.951 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-11-30): 2.095 → 2.095 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-12-07): 1.98 → 1.98 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-12-14): 1.945 → 1.944 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-12-21): 1.808 → 1.809 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2007-12-28): 1.342 → 1.342 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-01-04): 1.652 → 1.655 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-01-11): 1.317 → 1.318 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-01-18): 0.999 → 1 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-01-25): 1.655 → 1.657 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-02-01): 0.992 → 0.991 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-02-08): 1.534 → 1.534 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-02-15): 1.312 → 1.312 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-02-22): 1.165 → 1.164 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-02-29): 1.459 → 1.459 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-03-07): 2.486 → 2.486 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-03-14): 2.063 → 2.064 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-03-21): 2.41 → 2.411 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-03-28): 1.7 → 1.698 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-04-04): 1.752 → 1.752 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-04-11): 1.909 → 1.909 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-04-18): 1.931 → 1.93 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-04-25): 1.72 → 1.719 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-05-02): 1.4 → 1.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-05-09): 1.281 → 1.282 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-05-16): 1.046 → 1.046 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-05-23): 0.963 → 0.964 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-05-30): 0.982 → 0.981 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-06-06): 1.342 → 1.343 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-06-13): 1.249 → 1.248 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-06-20): 1.299 → 1.299 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-06-27): 1.77 → 1.771 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-07-04): 1.862 → 1.863 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-07-11): 1.818 → 1.819 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-07-18): 1.782 → 1.781 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-07-25): 1.216 → 1.216 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-08-01): 1.689 → 1.69 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-08-08): 1.574 → 1.574 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-08-15): 1.559 → 1.56 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-08-22): 1.809 → 1.81 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-08-29): 1.58 → 1.581 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-09-05): 1.852 → 1.853 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-09-12): 2.009 → 2.01 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-09-19): 4.172 → 4.173 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-09-26): 4.598 → 4.596 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-10-03): 7.306 → 7.308 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-10-10): 9.682 → 9.683 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-10-17): 9.616 → 9.615 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-10-24): 8.137 → 8.138 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-10-31): 7.818 → 7.818 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-11-07): 6.287 → 6.288 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-11-14): 6.062 → 6.064 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-11-21): 7.767 → 7.769 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-11-28): 6.925 → 6.926 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-12-05): 7.04 → 7.045 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-12-12): 6.62 → 6.621 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-12-19): 6.044 → 6.047 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2008-12-26): 4.858 → 4.86 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-01-02): 4.981 → 4.982 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-01-09): 3.781 → 3.781 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-01-16): 3.878 → 3.881 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-01-30): 4.084 → 4.083 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-02-06): 3.623 → 3.624 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-02-13): 3.642 → 3.643 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-02-20): 4.224 → 4.226 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-02-27): 4.202 → 4.202 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-03-06): 4.827 → 4.829 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-03-13): 3.983 → 3.983 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-03-20): 3.39 → 3.391 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-03-27): 3.259 → 3.26 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-04-03): 3.082 → 3.085 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-04-10): 2.844 → 2.844 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-04-17): 2.633 → 2.635 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-04-24): 2.879 → 2.88 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-05-01): 2.374 → 2.375 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-05-08): 1.615 → 1.617 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-05-15): 2.091 → 2.093 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-05-22): 1.61 → 1.611 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-05-29): 1.398 → 1.399 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-06-05): 1.25 → 1.252 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-06-12): 1.04 → 1.04 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-06-19): 1.634 → 1.636 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-06-26): 1.689 → 1.691 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-07-03): 1.247 → 1.248 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-07-10): 1.504 → 1.506 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-07-17): 1.03 → 1.03 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-07-24): 0.808 → 0.808 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-07-31): 0.553 → 0.554 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-08-07): 0.2 → 0.202 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-08-14): 0.825 → 0.826 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-08-21): 0.998 → 1 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-08-28): 0.572 → 0.573 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-09-04): 0.741 → 0.743 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-09-11): 0.384 → 0.385 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-09-18): 0.064 → 0.065 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-09-25): 0.204 → 0.206 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-10-02): 0.454 → 0.456 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-10-09): 0.308 → 0.309 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-10-16): 0.153 → 0.152 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-10-23): 0.218 → 0.219 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-10-30): 0.441 → 0.442 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-11-06): 0.41 → 0.411 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-11-13): 0.055 → 0.055 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-11-20): 0.183 → 0.185 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-11-27): 0.176 → 0.177 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-12-04): 0.078 → 0.078 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-12-11): 0.013 → 0.013 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-12-18): -0.133 → -0.133 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2009-12-25): -0.233 → -0.233 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-01-08): -0.379 → -0.378 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-01-15): -0.338 → -0.337 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-01-22): -0.064 → -0.062 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-01-29): 0.065 → 0.065 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-02-05): -0.043 → -0.042 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-02-12): 0.12 → 0.12 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-02-19): -0.206 → -0.207 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-02-26): -0.21 → -0.209 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-03-05): -0.253 → -0.253 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-03-12): -0.554 → -0.554 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-03-19): -0.419 → -0.418 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-03-26): -0.391 → -0.392 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-04-09): -0.461 → -0.461 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-04-16): -0.435 → -0.434 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-04-23): -0.406 → -0.406 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-04-30): -0.179 → -0.179 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-05-07): 0.438 → 0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-05-14): 0.362 → 0.362 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-05-21): 1.004 → 1.005 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-05-28): 1.039 → 1.039 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-06-11): 0.991 → 0.992 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-06-18): 0.518 → 0.518 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-06-25): 0.608 → 0.61 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-07-02): 0.966 → 0.968 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-07-09): 0.578 → 0.578 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-07-16): 0.371 → 0.372 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-07-23): 0.524 → 0.526 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-07-30): 0.186 → 0.186 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-08-06): 0.218 → 0.219 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-08-13): 0.436 → 0.437 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-08-20): 0.465 → 0.467 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-08-27): 0.479 → 0.48 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-09-03): 0.29 → 0.29 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-09-10): 0.069 → 0.068 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-09-17): 0.02 → 0.02 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-09-24): 0.106 → 0.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-10-01): 0.127 → 0.128 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-10-08): 0.021 → 0.021 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-10-15): -0.19 → -0.191 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-10-22): -0.06 → -0.06 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-10-29): -0.217 → -0.217 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-11-05): -0.124 → -0.124 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-11-12): -0.238 → -0.239 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-11-19): 0.016 → 0.015 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-11-26): 0.043 → 0.043 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-12-10): -0.282 → -0.283 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-12-17): -0.195 → -0.196 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-12-24): -0.232 → -0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2010-12-31): -0.231 → -0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-01-07): -0.315 → -0.314 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-01-14): -0.297 → -0.296 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-01-21): -0.315 → -0.315 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-01-28): -0.255 → -0.254 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-02-04): -0.38 → -0.38 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-02-11): -0.455 → -0.455 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-02-18): -0.296 → -0.296 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-02-25): -0.075 → -0.074 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-03-04): -0.225 → -0.225 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-03-11): -0.23 → -0.23 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-03-18): 0.099 → 0.1 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-03-25): -0.323 → -0.324 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-04-01): -0.342 → -0.342 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-04-08): -0.415 → -0.415 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-04-15): -0.373 → -0.373 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-04-22): -0.391 → -0.39 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-04-29): -0.51 → -0.509 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-05-06): -0.323 → -0.322 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-05-13): -0.345 → -0.345 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-05-20): -0.305 → -0.304 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-05-27): -0.27 → -0.269 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-06-03): -0.195 → -0.194 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-06-10): -0.132 → -0.132 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-06-17): -0.123 → -0.123 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-06-24): -0.107 → -0.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-07-01): -0.393 → -0.394 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-07-08): -0.349 → -0.349 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-07-15): 0.002 → 0.004 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-07-22): -0.283 → -0.283 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-07-29): -0.257 → -0.257 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-08-05): 0.37 → 0.373 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-08-12): 1.34 → 1.341 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-08-19): 0.55 → 0.551 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-08-26): 0.883 → 0.883 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-09-02): 0.53 → 0.53 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-09-09): 0.933 → 0.935 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-09-16): 0.786 → 0.786 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-09-23): 1.129 → 1.131 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-10-07): 1.399 → 1.4 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-10-14): 0.481 → 0.48 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-10-21): 0.691 → 0.692 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-10-28): 0.327 → 0.327 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-11-04): 0.887 → 0.889 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-11-11): 0.8 → 0.801 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-11-18): 1.044 → 1.044 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-11-25): 1.256 → 1.257 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-12-02): 0.694 → 0.694 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-12-09): 0.647 → 0.648 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-12-16): 0.917 → 0.918 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-12-23): 0.663 → 0.664 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2011-12-30): 0.671 → 0.671 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-01-13): 0.582 → 0.582 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-01-20): 0.443 → 0.443 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-02-03): 0.308 → 0.309 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-02-10): 0.101 → 0.101 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-02-17): 0.211 → 0.211 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-02-24): 0.074 → 0.074 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-03-02): 0.059 → 0.059 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-03-09): 0.175 → 0.175 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-03-16): -0.202 → -0.203 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-03-23): -0.073 → -0.073 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-03-30): 0.035 → 0.036 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-04-06): 0.074 → 0.075 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-04-13): 0.298 → 0.299 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-04-20): 0.049 → 0.05 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-04-27): 0.004 → 0.004 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-05-04): -0.053 → -0.052 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-05-11): 0.118 → 0.118 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-05-18): 0.464 → 0.465 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-05-25): 0.369 → 0.369 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-06-01): 0.47 → 0.471 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-06-08): 0.44 → 0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-06-15): 0.227 → 0.227 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-06-22): 0.064 → 0.065 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-06-29): 0.131 → 0.132 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-07-06): 0.043 → 0.043 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-07-13): 0.146 → 0.147 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-07-20): -0.016 → -0.015 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-07-27): 0.12 → 0.121 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-08-03): -0.125 → -0.125 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-08-10): -0.169 → -0.17 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-08-17): -0.103 → -0.104 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-08-24): -0.149 → -0.149 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-08-31): -0.057 → -0.056 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-09-07): -0.19 → -0.19 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-09-14): -0.472 → -0.472 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-09-21): -0.519 → -0.519 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-09-28): -0.205 → -0.204 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-10-05): -0.425 → -0.425 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-10-12): -0.459 → -0.458 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-10-26): -0.341 → -0.341 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-11-02): -0.325 → -0.325 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-11-09): -0.3 → -0.299 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-11-16): -0.187 → -0.187 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-11-23): -0.531 → -0.531 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-11-30): -0.47 → -0.47 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-12-07): -0.514 → -0.514 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-12-14): -0.576 → -0.576 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-12-21): -0.562 → -0.563 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2012-12-28): -0.358 → -0.357 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-01-04): -0.627 → -0.628 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-01-18): -0.626 → -0.626 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-01-25): -0.661 → -0.661 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-02-01): -0.569 → -0.57 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-02-08): -0.525 → -0.525 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-02-22): -0.617 → -0.617 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-03-01): -0.5 → -0.499 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-03-08): -0.747 → -0.748 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-03-15): -0.784 → -0.784 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-03-22): -0.566 → -0.565 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-03-29): -0.62 → -0.619 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-04-05): -0.543 → -0.542 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-04-12): -0.714 → -0.714 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-04-19): -0.481 → -0.48 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-04-26): -0.679 → -0.679 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-05-03): -0.657 → -0.657 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-05-10): -0.766 → -0.766 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-05-17): -0.612 → -0.613 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-05-24): -0.527 → -0.527 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-05-31): -0.367 → -0.367 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-06-14): -0.143 → -0.144 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-06-21): -0.115 → -0.115 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-06-28): 0.071 → 0.07 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-07-05): -0.136 → -0.136 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-07-12): -0.301 → -0.301 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-07-19): -0.496 → -0.495 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-07-26): -0.48 → -0.48 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-08-02): -0.359 → -0.36 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-08-09): -0.401 → -0.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-08-16): -0.368 → -0.368 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-08-23): -0.191 → -0.191 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-08-30): -0.154 → -0.153 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-09-06): -0.246 → -0.247 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-09-13): -0.317 → -0.317 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-09-20): -0.434 → -0.433 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-09-27): -0.33 → -0.329 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-10-04): -0.252 → -0.252 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-10-11): -0.384 → -0.384 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-10-18): -0.546 → -0.546 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-10-25): -0.565 → -0.564 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-11-08): -0.509 → -0.51 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-11-15): -0.562 → -0.563 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-11-22): -0.635 → -0.635 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-11-29): -0.569 → -0.568 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-12-06): -0.45 → -0.451 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-12-13): -0.494 → -0.494 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-12-20): -0.559 → -0.558 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2013-12-27): -0.673 → -0.673 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-01-10): -0.629 → -0.629 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-01-17): -0.632 → -0.632 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-01-24): -0.519 → -0.518 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-01-31): -0.327 → -0.326 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-02-07): -0.352 → -0.351 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-02-14): -0.691 → -0.691 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-02-21): -0.572 → -0.572 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-02-28): -0.65 → -0.649 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-03-14): -0.56 → -0.56 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-03-28): -0.625 → -0.624 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-04-11): -0.512 → -0.512 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-04-18): -0.609 → -0.608 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-05-02): -0.655 → -0.655 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-05-09): -0.66 → -0.659 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-05-16): -0.693 → -0.693 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-05-23): -0.7 → -0.7 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-05-30): -0.761 → -0.761 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-06-06): -0.779 → -0.78 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-06-13): -0.797 → -0.797 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-06-20): -0.807 → -0.807 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-06-27): -0.794 → -0.794 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-07-04): -0.77 → -0.77 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-07-11): -0.716 → -0.716 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-07-18): -0.66 → -0.659 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-07-25): -0.686 → -0.685 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-08-01): -0.563 → -0.563 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-08-08): -0.39 → -0.39 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-08-15): -0.66 → -0.66 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-08-22): -0.721 → -0.721 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-08-29): -0.657 → -0.657 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-09-05): -0.61 → -0.61 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-09-12): -0.516 → -0.516 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-09-19): -0.521 → -0.521 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-09-26): -0.348 → -0.347 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-10-03): -0.3 → -0.3 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-10-10): -0.279 → -0.278 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-10-17): 0.17 → 0.171 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-10-24): -0.44 → -0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-10-31): -0.467 → -0.467 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-11-07): -0.434 → -0.434 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-11-21): -0.295 → -0.295 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-11-28): -0.391 → -0.39 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-12-05): -0.28 → -0.28 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-12-12): 0.003 → 0.003 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-12-19): 0.097 → 0.098 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2014-12-26): -0.473 → -0.473 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-01-02): -0.092 → -0.091 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-01-09): 0.169 → 0.17 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-01-16): 0.172 → 0.173 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-01-23): -0.003 → -0.003 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-01-30): 0.025 → 0.026 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-02-06): -0.16 → -0.16 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-02-13): -0.257 → -0.257 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-02-20): -0.236 → -0.237 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-02-27): -0.206 → -0.205 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-03-06): -0.262 → -0.263 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-03-13): -0.1 → -0.1 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-03-20): -0.118 → -0.117 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-03-27): -0.186 → -0.185 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-04-03): -0.172 → -0.172 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-04-10): -0.35 → -0.349 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-04-17): -0.338 → -0.338 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-05-01): -0.372 → -0.373 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-05-08): -0.319 → -0.32 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-05-15): -0.285 → -0.285 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-05-22): -0.28 → -0.28 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-05-29): -0.172 → -0.171 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-06-05): -0.19 → -0.191 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-06-12): -0.2 → -0.201 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-06-19): -0.144 → -0.143 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-06-26): -0.306 → -0.306 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-07-03): 0.086 → 0.086 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-07-10): 0.005 → 0.006 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-07-17): -0.331 → -0.331 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-07-24): -0.167 → -0.167 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-07-31): -0.077 → -0.076 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-08-07): -0.125 → -0.125 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-08-14): -0.033 → -0.033 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-08-21): 0.195 → 0.195 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-08-28): 0.688 → 0.688 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-09-11): 0.199 → 0.199 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-09-18): 0.212 → 0.212 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-09-25): 0.443 → 0.444 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-10-02): 0.717 → 0.718 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-10-09): 0.094 → 0.094 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-10-16): 0.174 → 0.175 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-10-23): 0.047 → 0.047 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-10-30): 0.009 → 0.009 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-11-06): -0.073 → -0.073 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-11-13): 0.142 → 0.142 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-11-20): 0.122 → 0.123 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-11-27): 0.065 → 0.066 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-12-04): 0.144 → 0.144 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-12-11): 0.476 → 0.477 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-12-18): 0.552 → 0.552 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2015-12-25): 0.397 → 0.398 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-01-08): 0.725 → 0.726 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-01-15): 0.893 → 0.894 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-01-22): 1.005 → 1.006 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-01-29): 0.562 → 0.563 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-02-05): 0.74 → 0.741 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-02-12): 1.28 → 1.282 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-02-26): 0.576 → 0.576 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-03-04): 0.254 → 0.254 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-03-11): 0.29 → 0.29 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-03-18): 0.18 → 0.18 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-03-25): 0.183 → 0.183 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-04-01): 0.402 → 0.403 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-04-08): 0.359 → 0.36 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-04-15): 0.111 → 0.111 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-04-22): -0.007 → -0.007 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-04-29): 0.084 → 0.084 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-05-06): 0.29 → 0.291 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-05-13): 0.198 → 0.199 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-05-20): 0.088 → 0.088 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-05-27): 0.011 → 0.012 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-06-03): 0.146 → 0.147 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-06-10): 0.178 → 0.179 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-06-17): 0.589 → 0.59 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-07-01): 0.611 → 0.613 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-07-08): 0.233 → 0.234 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-07-15): -0.087 → -0.087 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-07-22): 0.105 → 0.105 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-07-29): 0.253 → 0.254 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-08-05): 0.371 → 0.371 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-08-12): 0.23 → 0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-08-19): 0.209 → 0.209 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-08-26): 0.287 → 0.287 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-09-02): 0.299 → 0.299 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-09-09): 0.309 → 0.309 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-09-16): 0.509 → 0.509 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-09-23): 0.352 → 0.353 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-09-30): 0.333 → 0.334 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-10-07): 0.099 → 0.099 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-10-14): 0.236 → 0.236 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-10-21): 0.198 → 0.199 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-10-28): 0.119 → 0.119 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-11-04): 0.506 → 0.507 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-11-11): -0.006 → -0.007 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-11-18): -0.037 → -0.038 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-11-25): -0.105 → -0.105 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-12-02): 0.007 → 0.007 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-12-09): -0.243 → -0.244 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-12-16): -0.145 → -0.146 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-12-23): -0.084 → -0.084 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2016-12-30): -0.039 → -0.038 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-01-06): -0.079 → -0.078 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-01-13): -0.093 → -0.092 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-02-03): -0.124 → -0.123 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-02-10): -0.158 → -0.157 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-02-17): -0.289 → -0.29 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-02-24): -0.207 → -0.207 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-03-03): -0.385 → -0.385 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-03-10): -0.406 → -0.406 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-03-17): -0.358 → -0.358 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-03-24): -0.221 → -0.22 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-03-31): -0.398 → -0.398 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-04-07): -0.369 → -0.369 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-04-14): -0.24 → -0.24 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-04-21): -0.238 → -0.237 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-04-28): -0.576 → -0.576 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-05-05): -0.495 → -0.495 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-05-12): -0.603 → -0.603 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-05-19): -0.457 → -0.456 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-05-26): -0.646 → -0.646 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-06-02): -0.612 → -0.611 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-06-09): -0.703 → -0.703 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-06-16): -0.7 → -0.7 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-06-23): -0.469 → -0.468 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-06-30): -0.552 → -0.552 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-07-07): -0.589 → -0.59 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-07-14): -0.557 → -0.557 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-07-21): -0.673 → -0.673 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-08-04): -0.612 → -0.611 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-08-11): -0.452 → -0.452 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-08-18): -0.429 → -0.429 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-08-25): -0.451 → -0.451 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-09-01): -0.499 → -0.498 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-09-08): -0.412 → -0.412 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-09-15): -0.668 → -0.669 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-09-22): -0.708 → -0.708 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-10-06): -0.702 → -0.702 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-10-13): -0.662 → -0.661 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-10-20): -0.73 → -0.73 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-10-27): -0.739 → -0.739 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-11-03): -0.694 → -0.694 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-11-10): -0.669 → -0.669 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-11-17): -0.668 → -0.668 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-11-24): -0.818 → -0.817 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-12-08): -0.704 → -0.704 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-12-15): -0.641 → -0.641 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-12-22): -0.608 → -0.608 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2017-12-29): -0.499 → -0.498 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-01-05): -0.622 → -0.622 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-01-12): -0.704 → -0.704 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-01-19): -0.643 → -0.643 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-01-26): -0.655 → -0.655 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-02-02): -0.502 → -0.502 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-02-09): 0.104 → 0.104 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-02-16): -0.258 → -0.258 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-02-23): -0.336 → -0.336 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-03-02): -0.062 → -0.061 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-03-16): -0.017 → -0.016 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-03-30): 0.349 → 0.35 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-04-06): 0.345 → 0.346 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-04-13): 0.144 → 0.144 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-04-20): -0.062 → -0.062 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-04-27): -0.03 → -0.031 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-05-04): 0.013 → 0.013 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-05-18): -0.296 → -0.296 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-05-25): -0.223 → -0.222 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-06-01): 0.077 → 0.078 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-06-08): -0.391 → -0.392 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-06-15): -0.335 → -0.335 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-06-22): -0.267 → -0.266 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-06-29): -0.053 → -0.053 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-07-06): -0.185 → -0.184 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-07-13): -0.413 → -0.413 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-07-20): -0.451 → -0.451 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-07-27): -0.539 → -0.539 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-08-10): -0.545 → -0.545 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-08-17): -0.438 → -0.437 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-08-24): -0.621 → -0.62 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-08-31): -0.671 → -0.671 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-09-07): -0.598 → -0.598 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-09-14): -0.711 → -0.712 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-09-21): -0.812 → -0.812 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-10-05): -0.785 → -0.786 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-10-12): -0.44 → -0.44 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-10-19): -0.499 → -0.498 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-10-26): -0.203 → -0.203 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-11-09): -0.466 → -0.466 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-11-16): -0.013 → -0.013 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-11-23): 0.065 → 0.066 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-11-30): -0.137 → -0.136 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-12-07): 0.222 → 0.223 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-12-14): 0.276 → 0.277 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-12-21): 0.557 → 0.558 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2018-12-28): 0.683 → 0.683 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-01-04): 0.331 → 0.331 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-01-11): -0.152 → -0.153 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-01-18): -0.131 → -0.131 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-01-25): -0.099 → -0.099 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-02-01): -0.123 → -0.122 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-02-08): -0.269 → -0.268 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-02-15): -0.357 → -0.357 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-02-22): -0.516 → -0.516 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-03-01): -0.572 → -0.572 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-03-08): -0.467 → -0.467 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-03-15): -0.55 → -0.55 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-03-22): -0.559 → -0.559 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-03-29): -0.301 → -0.3 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-04-05): -0.667 → -0.667 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-04-19): -0.774 → -0.774 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-04-26): -0.63 → -0.63 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-05-03): -0.663 → -0.662 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-05-10): -0.369 → -0.368 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-05-17): -0.344 → -0.344 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-05-24): -0.46 → -0.46 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-05-31): -0.165 → -0.163 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-06-07): -0.173 → -0.172 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-06-14): -0.402 → -0.402 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-06-21): -0.307 → -0.307 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-06-28): -0.319 → -0.319 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-07-05): -0.508 → -0.508 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-07-12): -0.463 → -0.463 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-07-19): -0.349 → -0.349 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-07-26): -0.474 → -0.474 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-08-02): -0.251 → -0.25 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-08-09): 0.274 → 0.275 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-08-16): 0.172 → 0.173 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-08-23): -0.082 → -0.082 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-08-30): -0.038 → -0.037 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-09-06): -0.078 → -0.078 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-09-13): -0.363 → -0.365 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-09-27): 0.121 → 0.122 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-10-04): 0.379 → 0.38 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-10-11): 0.155 → 0.155 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-10-18): -0.138 → -0.138 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-10-25): -0.125 → -0.125 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-11-01): -0.06 → -0.059 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-11-08): -0.103 → -0.103 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-11-15): -0.102 → -0.101 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-11-22): -0.031 → -0.03 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-11-29): -0.178 → -0.178 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-12-06): -0.093 → -0.093 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-12-13): -0.245 → -0.245 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-12-20): -0.35 → -0.35 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2019-12-27): -0.169 → -0.169 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-01-03): -0.219 → -0.219 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-01-10): -0.347 → -0.347 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-01-17): -0.514 → -0.514 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-01-24): -0.4 → -0.399 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-01-31): -0.109 → -0.107 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-02-14): -0.562 → -0.561 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-02-21): -0.434 → -0.434 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-02-28): 0.685 → 0.687 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-03-06): 1.366 → 1.369 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-03-13): 3.516 → 3.516 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-03-20): 5.643 → 5.64 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-03-27): 5.394 → 5.393 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-04-03): 3.218 → 3.222 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-04-10): 2.64 → 2.641 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-04-17): 1.924 → 1.927 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-04-24): 2.435 → 2.437 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-05-01): 1.266 → 1.266 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-05-08): 0.965 → 0.966 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-05-15): 0.938 → 0.938 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-05-22): 0.457 → 0.458 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-05-29): 0.229 → 0.23 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-06-05): -0.067 → -0.066 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-06-12): 0.299 → 0.3 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-06-19): 0.502 → 0.503 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-06-26): 0.526 → 0.527 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-07-03): 0.437 → 0.438 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-07-10): 0.141 → 0.141 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-07-17): 0.093 → 0.094 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-07-24): -0.197 → -0.196 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-07-31): -0.052 → -0.051 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-08-07): -0.182 → -0.182 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-08-14): -0.253 → -0.254 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-08-21): -0.05 → -0.049 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-08-28): -0.25 → -0.25 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-09-04): -0.096 → -0.096 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-09-11): 0.072 → 0.072 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-09-18): -0.111 → -0.111 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-09-25): 0.27 → 0.271 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-10-02): -0.057 → -0.056 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-10-09): -0.219 → -0.219 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-10-16): -0.067 → -0.066 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-10-23): 0.026 → 0.026 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-10-30): 0.408 → 0.408 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-11-06): -0.051 → -0.051 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-11-13): -0.463 → -0.463 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-11-20): -0.138 → -0.138 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-11-27): -0.378 → -0.378 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-12-04): -0.428 → -0.428 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-12-11): -0.401 → -0.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-12-18): -0.359 → -0.359 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2020-12-25): -0.402 → -0.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-01-01): -0.457 → -0.456 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-01-08): -0.474 → -0.475 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-01-15): -0.516 → -0.516 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-01-22): -0.497 → -0.497 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-01-29): -0.248 → -0.247 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-02-05): -0.564 → -0.564 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-02-12): -0.747 → -0.747 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-02-19): -0.643 → -0.643 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-02-26): -0.435 → -0.435 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-03-05): -0.392 → -0.392 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-03-12): -0.487 → -0.488 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-03-19): -0.532 → -0.533 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-03-26): -0.605 → -0.605 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-04-02): -0.703 → -0.703 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-04-09): -0.796 → -0.795 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-04-16): -0.75 → -0.749 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-04-23): -0.701 → -0.701 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-04-30): -0.792 → -0.792 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-05-07): -0.789 → -0.789 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-05-14): -0.736 → -0.737 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-05-21): -0.698 → -0.698 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-05-28): -0.793 → -0.793 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-06-11): -0.775 → -0.774 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-06-18): -0.758 → -0.758 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-06-25): -0.789 → -0.789 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-07-02): -0.828 → -0.828 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-07-09): -0.691 → -0.691 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-07-23): -0.551 → -0.55 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-08-06): -0.662 → -0.661 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-08-13): -0.855 → -0.856 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-08-20): -0.602 → -0.601 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-08-27): -0.755 → -0.755 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-09-03): -0.746 → -0.746 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-09-10): -0.701 → -0.701 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-09-17): -0.663 → -0.663 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-10-01): -0.626 → -0.627 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-10-08): -0.628 → -0.628 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-10-22): -0.896 → -0.897 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-10-29): -0.797 → -0.797 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-11-05): -0.669 → -0.668 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-11-12): -0.775 → -0.775 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-11-19): -0.684 → -0.684 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-11-26): -0.479 → -0.479 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-12-03): -0.149 → -0.148 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-12-10): -0.696 → -0.696 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-12-17): -0.486 → -0.486 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-12-24): -0.571 → -0.572 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2021-12-31): -0.76 → -0.76 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-01-07): -0.7 → -0.701 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-01-14): -0.654 → -0.654 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-01-21): -0.377 → -0.377 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-01-28): -0.191 → -0.191 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-02-04): -0.506 → -0.506 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-02-11): -0.584 → -0.585 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-02-18): -0.16 → -0.16 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-03-04): 0.311 → 0.312 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-03-11): 0.149 → 0.148 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-03-18): -0.309 → -0.31 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-03-25): -0.608 → -0.609 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-04-01): -0.464 → -0.464 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-04-08): -0.369 → -0.37 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-04-15): -0.281 → -0.282 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-04-22): -0.384 → -0.385 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-04-29): 0.193 → 0.194 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-05-06): 0.21 → 0.209 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-05-13): 0.574 → 0.574 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-05-20): 0.318 → 0.319 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-05-27): 0.302 → 0.303 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-06-03): -0.152 → -0.152 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-06-10): -0.046 → -0.047 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-06-17): 0.019 → 0.017 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-06-24): 0.399 → 0.401 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-07-01): 0.63 → 0.631 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-07-08): 0.445 → 0.445 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-07-15): 0.08 → 0.08 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-07-22): -0.257 → -0.257 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-07-29): -0.17 → -0.168 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-08-05): -0.47 → -0.469 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-08-12): -0.398 → -0.398 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-08-19): -0.361 → -0.361 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-08-26): -0.205 → -0.206 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-09-02): -0.133 → -0.133 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-09-09): -0.306 → -0.307 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-09-16): -0.433 → -0.434 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-09-23): 0.133 → 0.132 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-09-30): 0.516 → 0.514 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-10-07): 0.184 → 0.184 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-10-14): 0.287 → 0.286 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-10-21): -0.146 → -0.147 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-10-28): -0.278 → -0.277 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-11-04): -0.379 → -0.379 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-11-11): -0.312 → -0.312 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-11-18): -0.192 → -0.19 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-11-25): -0.211 → -0.21 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-12-02): -0.098 → -0.097 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-12-09): 0.144 → 0.145 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-12-16): 0.023 → 0.024 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-12-23): 0.026 → 0.025 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2022-12-30): -0.04 → -0.041 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-01-06): -0.146 → -0.145 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-01-13): -0.398 → -0.396 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-01-20): -0.374 → -0.373 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-01-27): -0.504 → -0.504 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-02-03): -0.539 → -0.539 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-02-10): -0.615 → -0.616 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-02-17): -0.47 → -0.471 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-02-24): -0.23 → -0.231 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-03-03): -0.442 → -0.442 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-03-10): -0.077 → -0.076 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-03-17): 1.135 → 1.138 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-03-24): 0.285 → 0.286 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-03-31): -0.266 → -0.266 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-04-07): -0.07 → -0.068 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-04-14): -0.48 → -0.481 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-04-21): -0.659 → -0.66 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-04-28): -0.275 → -0.274 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-05-05): -0.323 → -0.323 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-05-12): -0.506 → -0.506 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-05-19): -0.446 → -0.446 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-05-26): -0.325 → -0.326 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-06-02): -0.458 → -0.457 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-06-09): -0.691 → -0.692 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-06-16): -0.605 → -0.605 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-06-23): -0.579 → -0.578 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-06-30): -0.69 → -0.69 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-07-07): -0.752 → -0.753 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-07-14): -0.679 → -0.678 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-07-21): -0.724 → -0.724 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-07-28): -0.757 → -0.758 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-08-04): -0.719 → -0.72 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-08-18): -0.623 → -0.624 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-09-01): -0.675 → -0.674 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-09-08): -0.715 → -0.715 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-09-22): -0.716 → -0.717 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-09-29): -0.501 → -0.502 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-10-06): -0.43 → -0.431 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-10-13): -0.524 → -0.523 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-10-20): -0.333 → -0.335 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-10-27): -0.336 → -0.336 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-11-03): -0.59 → -0.589 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-11-10): -0.711 → -0.71 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-11-17): -0.607 → -0.606 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-11-24): -0.719 → -0.719 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-12-01): -0.514 → -0.513 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-12-08): -0.48 → -0.479 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-12-15): -0.591 → -0.589 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-12-22): -0.417 → -0.416 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2023-12-29): -0.406 → -0.406 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-01-05): -0.56 → -0.561 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-01-19): -0.806 → -0.807 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-01-26): -0.826 → -0.826 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-02-02): -0.74 → -0.739 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-02-09): -0.601 → -0.602 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-02-16): -0.645 → -0.645 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-02-23): -0.668 → -0.668 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-03-01): -0.781 → -0.781 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-03-08): -0.776 → -0.775 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-03-15): -0.92 → -0.921 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-03-22): -0.938 → -0.938 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-03-29): -0.922 → -0.922 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-04-05): -0.846 → -0.847 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-04-12): -0.795 → -0.795 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-04-19): -0.421 → -0.422 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-05-03): -0.819 → -0.819 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-05-10): -0.906 → -0.905 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-05-17): -0.898 → -0.898 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-05-24): -0.955 → -0.955 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-05-31): -0.85 → -0.851 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-06-07): -0.824 → -0.822 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-06-14): -0.86 → -0.86 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-06-21): -0.819 → -0.819 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-06-28): -0.831 → -0.831 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-07-05): -0.826 → -0.827 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-07-12): -0.814 → -0.812 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-07-19): -0.653 → -0.652 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-07-26): -0.617 → -0.617 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-08-02): -0.32 → -0.318 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-08-09): -0.145 → -0.144 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-08-16): -0.725 → -0.725 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-08-23): -0.634 → -0.633 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-09-06): -0.377 → -0.376 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-09-13): -0.299 → -0.298 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-09-20): -0.432 → -0.432 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-09-27): -0.265 → -0.265 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-10-04): -0.607 → -0.607 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-10-11): -0.594 → -0.595 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-10-18): -0.523 → -0.523 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-10-25): -0.385 → -0.386 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-11-01): -0.288 → -0.288 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-11-15): -0.797 → -0.797 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-11-22): -0.603 → -0.603 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-11-29): -0.599 → -0.598 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-12-06): -0.515 → -0.515 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-12-13): -0.576 → -0.577 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-12-20): -0.498 → -0.5 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2024-12-27): -0.62 → -0.621 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-01-03): -0.61 → -0.61 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-01-10): -0.797 → -0.798 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-01-24): -0.96 → -0.96 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-01-31): -0.748 → -0.747 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-02-07): -0.772 → -0.771 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-02-14): -0.824 → -0.824 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-02-21): -0.75 → -0.75 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-02-28): -0.432 → -0.43 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-03-07): -0.342 → -0.341 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-03-14): -0.206 → -0.206 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-03-21): -0.633 → -0.633 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-03-28): -0.617 → -0.617 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-04-04): 0.12 → 0.121 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-04-11): 0.582 → 0.581 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-04-18): -0.183 → -0.183 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-04-25): -0.253 → -0.253 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-05-02): -0.322 → -0.321 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-05-09): -0.463 → -0.464 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-05-16): -0.892 → -0.893 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-05-23): -0.493 → -0.493 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-05-30): -0.521 → -0.52 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-06-06): -0.796 → -0.796 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-06-13): -0.772 → -0.772 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-06-20): -0.641 → -0.641 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-06-27): -0.687 → -0.686 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-07-04): -0.868 → -0.868 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-07-11): -0.75 → -0.751 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-07-18): -0.713 → -0.713 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-07-25): -0.788 → -0.788 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-08-01): -0.671 → -0.671 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-08-08): -0.556 → -0.556 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-08-15): -0.815 → -0.815 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-08-22): -0.748 → -0.748 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-08-29): -0.599 → -0.599 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-09-05): -0.414 → -0.414 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-09-12): -0.55 → -0.549 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-09-26): -0.534 → -0.535 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-10-03): -0.488 → -0.488 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-10-10): -0.48 → -0.48 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-10-17): -0.355 → -0.354 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-10-24): -0.5 → -0.5 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-10-31): -0.458 → -0.459 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-11-07): -0.311 → -0.311 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-11-21): -0.124 → -0.124 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-11-28): -0.38 → -0.379 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-12-05): -0.42 → -0.421 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-12-12): -0.353 → -0.353 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-12-19): -0.328 → -0.328 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2025-12-26): -0.57 → -0.57 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-01-09): -0.654 → -0.654 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-01-23): -0.705 → -0.706 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-01-30): -0.666 → -0.666 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-02-06): -0.648 → -0.648 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-02-13): -0.602 → -0.602 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-02-20): -0.476 → -0.475 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-02-27): -0.431 → -0.431 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-03-06): -0.426 → -0.426 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-03-13): -0.298 → -0.298 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-03-20): -0.362 → -0.363 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-03-27): -0.177 → -0.177 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-04-03): -0.225 → -0.225 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-04-10): -0.633 → -0.633 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-04-17): -0.744 → -0.744 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-05-01): -0.667 → -0.667 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-05-08): -0.755 → -0.755 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-05-15): -0.737 → -0.737 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-05-22): -0.758 → -0.758 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-05-29): -0.673 → -0.672 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-06-05): -0.863 → -0.863 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-06-12): -0.765 → -0.765 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-06-19): -0.947 → -0.947 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-06-26): -0.64 → -0.64 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-07-03): -0.72 → -0.721 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-07-10): -0.882 → -0.882 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-07-17): -0.698 → -0.698 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-07-24): -0.826 → -0.826 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-08-07): -0.766 → -0.766 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-08-14): -0.826 → -0.826 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-08-28): -0.849 → -0.848 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-09-04): -0.789 → -0.79 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-09-11): -0.848 → -0.848 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-09-18): -0.7 → -0.701 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-09-25): -0.806 → -0.806 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-10-02): -0.462 → -0.463 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-10-09): -0.72 → -0.72 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-10-16): -0.633 → -0.632 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-10-23): -0.583 → -0.583 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-10-30): -0.521 → -0.521 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-11-06): -0.49 → -0.49 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-11-13): -0.865 → -0.866 index; detected 2026-12-09T21:50:05.057626+00:00.
-- St. Louis Fed Financial Stress Index (2026-11-27): -0.143 → -0.142 index; detected 2026-12-09T21:50:05.057626+00:00.
-- Continuing jobless claims (2026-11-21): 1,730,000 → 1,712,000 claims; detected 2026-12-11T06:49:54.247672+00:00.
+- Potential real GDP (1950-07-01): 2,437.706 → 2,437.706 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1950-10-01): 2,470.004 → 2,470.004 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1951-01-01): 2,502.162 → 2,502.162 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1952-07-01): 2,714.407 → 2,714.407 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1953-10-01): 2,854.152 → 2,854.152 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1957-04-01): 3,141.003 → 3,141.003 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1957-07-01): 3,167.611 → 3,167.611 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1964-04-01): 4,135.867 → 4,135.867 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1965-04-01): 4,317.647 → 4,317.647 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1968-01-01): 4,870.102 → 4,870.102 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1968-07-01): 4,978.411 → 4,978.411 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1970-04-01): 5,334.474 → 5,334.474 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1971-07-01): 5,554.355 → 5,554.355 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1974-07-01): 6,143.206 → 6,143.206 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1974-10-01): 6,195.475 → 6,195.475 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1977-04-01): 6,704.591 → 6,704.591 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1977-07-01): 6,760.097 → 6,760.097 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1978-04-01): 6,935.187 → 6,935.187 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1991-04-01): 10,216.906 → 10,216.906 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1991-10-01): 10,347.377 → 10,347.377 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1992-01-01): 10,414.244 → 10,414.244 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1992-04-01): 10,482.223 → 10,482.223 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1992-10-01): 10,622.618 → 10,622.618 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1993-04-01): 10,769.571 → 10,769.571 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1994-04-01): 11,076.949 → 11,076.949 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1995-10-01): 11,570.743 → 11,570.743 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1997-07-01): 12,297.625 → 12,297.625 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (1998-04-01): 12,677.453 → 12,677.453 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2000-10-01): 14,053.434 → 14,053.434 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2004-10-01): 15,607.36 → 15,607.36 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2005-01-01): 15,707.319 → 15,707.319 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2005-10-01): 15,997.875 → 15,997.875 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2014-01-01): 18,448.099 → 18,448.099 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2014-10-01): 18,717.996 → 18,717.996 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2017-04-01): 19,685.873 → 19,685.873 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2018-01-01): 19,983.308 → 19,983.308 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2019-07-01): 20,617.675 → 20,617.675 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2021-04-01): 21,322.289 → 21,322.289 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Potential real GDP (2022-10-01): 22,084.803 → 22,084.803 billions chained dollars; detected 2026-12-21T16:26:42.587592+00:00.
+- Real GDP (2026-07-01): 24,665.201 → 24,663.36 billions chained dollars; detected 2026-12-23T19:42:55.940317+00:00.
+- Core PCE price index (2026-07-01): 130.148 → 130.153 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Core PCE price index (2026-08-01): 130.505 → 130.516 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Core PCE price index (2026-09-01): 130.929 → 130.977 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Core PCE price index (2026-10-01): 131.312 → 131.387 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Headline PCE price index (2026-07-01): 131.185 → 131.191 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Headline PCE price index (2026-08-01): 131.625 → 131.635 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Headline PCE price index (2026-09-01): 132.283 → 132.327 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Headline PCE price index (2026-10-01): 132.703 → 132.773 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-01-15): 0.64 → 0.641 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-01-22): 0.678 → 0.679 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-02-19): 0.846 → 0.847 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-03-05): 0.93 → 0.931 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-03-12): 0.976 → 0.977 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-04-02): 1.153 → 1.154 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-04-09): 1.226 → 1.227 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-04-16): 1.301 → 1.302 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-04-23): 1.371 → 1.372 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-05-28): 1.406 → 1.407 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-06-04): 1.327 → 1.328 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-06-18): 1.129 → 1.13 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-06-25): 1.043 → 1.044 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-07-02): 0.987 → 0.988 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-07-09): 0.976 → 0.977 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-07-16): 1.019 → 1.02 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-07-23): 1.119 → 1.12 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-07-30): 1.27 → 1.271 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-08-06): 1.459 → 1.46 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-08-13): 1.665 → 1.666 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-09-17): 2.248 → 2.249 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-09-24): 2.202 → 2.203 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-10-08): 1.987 → 1.988 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-10-15): 1.849 → 1.85 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-10-22): 1.712 → 1.713 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-10-29): 1.592 → 1.593 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-11-05): 1.496 → 1.497 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-11-12): 1.43 → 1.431 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-11-19): 1.392 → 1.393 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-12-03): 1.373 → 1.374 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1971-12-24): 1.356 → 1.357 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-01-28): 0.995 → 0.996 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-02-11): 0.791 → 0.792 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-03-03): 0.543 → 0.544 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-03-31): 0.344 → 0.345 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-04-07): 0.3 → 0.301 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-04-21): 0.206 → 0.207 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-04-28): 0.158 → 0.159 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-05-12): 0.076 → 0.077 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-05-19): 0.05 → 0.051 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-05-26): 0.04 → 0.041 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-07-14): 0.313 → 0.314 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-08-04): 0.322 → 0.323 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-08-18): 0.229 → 0.23 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-08-25): 0.164 → 0.165 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-09-15): -0.027 → -0.026 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-09-22): -0.073 → -0.072 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-09-29): -0.107 → -0.106 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-10-06): -0.131 → -0.13 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-11-24): -0.249 → -0.248 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-12-08): -0.276 → -0.275 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1972-12-22): -0.25 → -0.249 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-01-05): -0.13 → -0.129 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-01-19): 0.102 → 0.103 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-04-13): 1.266 → 1.267 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-05-04): 1.186 → 1.187 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-05-18): 1.144 → 1.143 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-07-06): 1.382 → 1.383 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-07-20): 1.608 → 1.609 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-07-27): 1.738 → 1.739 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-08-03): 1.87 → 1.871 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-08-10): 2 → 2.001 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-08-17): 2.121 → 2.122 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-08-24): 2.228 → 2.229 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-08-31): 2.316 → 2.317 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-09-07): 2.381 → 2.382 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-09-14): 2.42 → 2.421 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-10-05): 2.393 → 2.394 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-10-12): 2.349 → 2.35 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-10-19): 2.297 → 2.298 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-10-26): 2.247 → 2.248 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-11-02): 2.203 → 2.204 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1973-11-16): 2.146 → 2.147 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-01-18): 1.231 → 1.232 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-02-08): 0.693 → 0.694 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-02-15): 0.567 → 0.568 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-03-01): 0.447 → 0.448 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-03-15): 0.531 → 0.532 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-03-22): 0.652 → 0.653 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-03-29): 0.822 → 0.823 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-04-12): 1.296 → 1.297 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-04-19): 1.588 → 1.589 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-04-26): 1.91 → 1.911 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-05-10): 2.613 → 2.614 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-05-17): 2.982 → 2.983 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-05-24): 3.349 → 3.35 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-05-31): 3.709 → 3.71 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-06-14): 4.369 → 4.37 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-06-21): 4.65 → 4.651 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-06-28): 4.884 → 4.885 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-07-05): 5.062 → 5.063 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-07-26): 5.225 → 5.226 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-08-02): 5.171 → 5.172 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-08-09): 5.077 → 5.078 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-08-16): 4.955 → 4.957 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-08-23): 4.816 → 4.817 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-08-30): 4.666 → 4.667 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-09-06): 4.51 → 4.512 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-09-13): 4.351 → 4.352 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-09-20): 4.189 → 4.19 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-09-27): 4.02 → 4.021 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-10-04): 3.844 → 3.845 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-10-11): 3.663 → 3.664 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-10-18): 3.482 → 3.483 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-10-25): 3.311 → 3.312 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-11-01): 3.155 → 3.156 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-11-08): 3.022 → 3.023 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-11-15): 2.913 → 2.914 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-11-22): 2.825 → 2.826 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-11-29): 2.753 → 2.754 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1974-12-06): 2.689 → 2.69 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-01-24): 1.916 → 1.917 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-02-07): 1.589 → 1.59 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-02-21): 1.285 → 1.286 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-03-07): 1.021 → 1.022 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-03-21): 0.796 → 0.797 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-04-04): 0.594 → 0.595 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-04-11): 0.497 → 0.498 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-04-18): 0.401 → 0.402 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-05-02): 0.216 → 0.217 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-05-23): -0.013 → -0.012 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-05-30): -0.068 → -0.067 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-06-13): -0.14 → -0.139 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-06-27): -0.167 → -0.166 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-07-25): -0.152 → -0.151 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-10-10): 0.125 → 0.126 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-10-31): 0.161 → 0.162 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1975-11-28): 0.07 → 0.071 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-03-12): -0.729 → -0.728 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-03-19): -0.738 → -0.737 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-03-26): -0.739 → -0.738 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-05-14): -0.544 → -0.543 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-06-25): -0.473 → -0.474 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-07-30): -0.619 → -0.618 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-08-27): -0.704 → -0.703 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-09-03): -0.714 → -0.713 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-09-17): -0.722 → -0.721 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-09-24): -0.721 → -0.72 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-10-01): -0.717 → -0.716 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1976-10-15): -0.704 → -0.703 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-02-18): -0.945 → -0.944 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-05-27): -0.52 → -0.519 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-09-02): -0.466 → -0.465 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-10-07): -0.344 → -0.343 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-10-14): -0.316 → -0.315 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-10-28): -0.265 → -0.264 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-11-04): -0.244 → -0.243 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1977-12-16): -0.228 → -0.227 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-02-24): -0.217 → -0.216 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-03-10): -0.127 → -0.126 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-04-14): 0.17 → 0.171 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-04-28): 0.298 → 0.299 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-07-28): 0.571 → 0.572 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-08-11): 0.507 → 0.508 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-09-01): 0.507 → 0.508 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-09-15): 0.64 → 0.641 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-09-22): 0.754 → 0.755 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-10-13): 1.247 → 1.248 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-10-27): 1.61 → 1.611 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-11-03): 1.767 → 1.768 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-11-24): 2.038 → 2.039 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1978-12-15): 1.952 → 1.953 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-01-12): 1.449 → 1.45 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-01-26): 1.141 → 1.142 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-02-02): 0.993 → 0.994 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-05-25): 0.45 → 0.451 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-06-01): 0.52 → 0.521 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-06-08): 0.596 → 0.597 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-07-13): 1.005 → 1.006 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-07-20): 1.09 → 1.091 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-08-03): 1.272 → 1.273 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-08-10): 1.372 → 1.373 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-08-17): 1.479 → 1.48 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-09-07): 1.838 → 1.839 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-09-14): 1.964 → 1.965 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-10-12): 2.4 → 2.401 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-10-26): 2.512 → 2.513 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-11-02): 2.528 → 2.529 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-11-09): 2.513 → 2.514 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-11-30): 2.309 → 2.31 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1979-12-28): 1.895 → 1.896 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-01-11): 1.774 → 1.775 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-01-18): 1.764 → 1.765 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-02-01): 1.883 → 1.884 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-02-15): 2.207 → 2.208 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-02-22): 2.439 → 2.44 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-02-29): 2.706 → 2.707 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-03-28): 3.761 → 3.762 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-04-04): 3.924 → 3.925 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-05-23): 3.039 → 3.04 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-05-30): 2.725 → 2.726 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-06-13): 2.092 → 2.093 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-07-11): 1.084 → 1.085 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-08-01): 0.78 → 0.781 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-09-19): 1.126 → 1.127 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-10-03): 1.341 → 1.342 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-10-10): 1.471 → 1.472 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-10-17): 1.625 → 1.626 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-12-05): 3.075 → 3.076 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1980-12-26): 3.333 → 3.334 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-01-30): 2.711 → 2.712 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-02-20): 2.135 → 2.136 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-03-06): 1.848 → 1.849 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-03-20): 1.695 → 1.696 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-03-27): 1.674 → 1.675 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-04-03): 1.691 → 1.692 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-05-01): 2.064 → 2.065 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-05-15): 2.373 → 2.374 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-06-19): 3.198 → 3.199 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-07-03): 3.428 → 3.429 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-07-17): 3.542 → 3.543 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-07-31): 3.535 → 3.536 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-08-07): 3.493 → 3.494 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-10-02): 2.945 → 2.946 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-10-09): 2.889 → 2.89 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-10-16): 2.835 → 2.836 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-10-23): 2.78 → 2.781 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-11-20): 2.487 → 2.488 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-11-27): 2.399 → 2.4 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-12-11): 2.23 → 2.231 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1981-12-25): 2.083 → 2.084 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-01-22): 1.916 → 1.917 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-02-05): 1.927 → 1.928 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-02-19): 1.981 → 1.982 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-03-12): 2.071 → 2.072 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-03-19): 2.095 → 2.096 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-03-26): 2.116 → 2.117 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-04-02): 2.135 → 2.136 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-04-09): 2.158 → 2.159 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-04-23): 2.225 → 2.226 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-04-30): 2.275 → 2.276 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-05-07): 2.339 → 2.34 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-05-14): 2.418 → 2.419 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-06-04): 2.705 → 2.706 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-06-18): 2.873 → 2.874 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-07-09): 2.998 → 2.999 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-07-30): 3.07 → 3.071 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-08-06): 3.123 → 3.124 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-08-20): 3.282 → 3.283 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-08-27): 3.369 → 3.37 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-09-17): 3.472 → 3.473 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-09-24): 3.398 → 3.399 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-10-22): 2.484 → 2.485 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-11-12): 1.597 → 1.598 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1982-12-31): 0.54 → 0.541 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-01-07): 0.459 → 0.46 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-01-14): 0.383 → 0.384 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-01-21): 0.312 → 0.313 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-02-18): 0.101 → 0.102 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-06-17): -0.182 → -0.181 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-07-01): -0.151 → -0.15 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-10-14): -0.042 → -0.041 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-11-11): 0.065 → 0.066 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-11-25): 0.102 → 0.103 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1983-12-09): 0.112 → 0.113 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-01-27): -0.094 → -0.093 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-02-10): -0.161 → -0.16 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-03-02): -0.189 → -0.188 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-03-30): -0.026 → -0.025 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-04-20): 0.264 → 0.265 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-05-11): 0.646 → 0.647 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-06-01): 1.002 → 1.003 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-06-08): 1.091 → 1.092 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-06-29): 1.22 → 1.221 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-07-27): 1.02 → 1.021 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-08-10): 0.836 → 0.837 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-08-24): 0.66 → 0.661 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-08-31): 0.581 → 0.582 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-09-28): 0.326 → 0.327 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-10-19): 0.16 → 0.161 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-10-26): 0.108 → 0.109 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-11-09): 0.013 → 0.014 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1984-12-28): -0.28 → -0.279 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-01-11): -0.348 → -0.347 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-03-15): -0.285 → -0.284 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-05-10): -0.392 → -0.391 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-06-28): -0.436 → -0.435 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-07-12): -0.383 → -0.382 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-08-23): -0.167 → -0.166 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-09-13): -0.118 → -0.117 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-09-20): -0.123 → -0.122 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-11-01): -0.295 → -0.294 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-11-08): -0.317 → -0.316 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1985-12-27): -0.263 → -0.262 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1986-01-17): -0.243 → -0.242 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1986-02-21): -0.285 → -0.284 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1986-03-07): -0.301 → -0.3 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1986-03-21): -0.318 → -0.317 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1986-05-16): -0.466 → -0.465 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1986-06-06): -0.463 → -0.462 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1986-11-21): -0.55 → -0.549 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1987-02-06): -0.48 → -0.479 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1987-08-14): -0.009 → -0.008 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1987-08-28): 0.045 → 0.046 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1987-09-04): 0.122 → 0.123 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1987-09-18): 0.354 → 0.355 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1988-02-05): 0.29 → 0.291 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1988-04-29): 0.251 → 0.252 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1988-06-24): 0.307 → 0.308 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1988-07-01): 0.334 → 0.335 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1988-09-23): 0.282 → 0.283 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1989-08-11): 0.207 → 0.208 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1989-09-01): 0.272 → 0.273 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1989-10-27): 0.305 → 0.306 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1989-11-24): 0.105 → 0.106 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1990-05-11): 0.072 → 0.073 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1990-07-06): -0.15 → -0.149 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1990-08-24): 0.133 → 0.134 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1990-11-02): 0.459 → 0.46 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1990-11-30): 0.474 → 0.475 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1991-01-18): 0.453 → 0.454 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1991-03-01): 0.041 → 0.042 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1991-03-08): -0.017 → -0.016 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1991-06-07): -0.232 → -0.231 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1991-06-14): -0.236 → -0.235 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1991-08-30): -0.539 → -0.538 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1991-11-15): -0.608 → -0.607 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1994-03-04): -0.884 → -0.883 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1994-04-15): -0.731 → -0.73 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1994-05-20): -0.719 → -0.718 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1994-09-02): -0.796 → -0.795 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1994-10-28): -0.6 → -0.599 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1995-01-13): -0.439 → -0.438 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1995-09-15): -0.707 → -0.706 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1995-09-22): -0.702 → -0.701 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1996-05-03): -0.691 → -0.69 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1996-06-28): -0.701 → -0.7 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1997-05-02): -0.633 → -0.632 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1997-11-07): -0.493 → -0.494 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (1999-11-19): -0.159 → -0.158 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2000-03-10): -0.152 → -0.151 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2000-03-24): -0.108 → -0.107 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2000-04-07): -0.072 → -0.071 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2000-04-14): -0.058 → -0.057 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2001-11-23): -0.382 → -0.381 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2002-02-22): -0.487 → -0.486 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2002-04-26): -0.575 → -0.574 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2002-05-17): -0.624 → -0.623 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2002-07-26): -0.435 → -0.434 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2002-08-09): -0.409 → -0.408 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2002-08-23): -0.393 → -0.392 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2002-12-06): -0.452 → -0.451 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2003-02-14): -0.526 → -0.525 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2003-02-28): -0.533 → -0.532 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2003-04-04): -0.607 → -0.606 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2003-07-04): -0.711 → -0.71 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2003-11-07): -0.713 → -0.712 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2004-01-16): -0.756 → -0.755 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2004-10-08): -0.696 → -0.695 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2004-10-15): -0.697 → -0.696 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2005-04-01): -0.649 → -0.648 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2005-10-28): -0.582 → -0.581 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2005-11-11): -0.587 → -0.586 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2006-03-03): -0.633 → -0.632 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2007-09-21): 0.142 → 0.141 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2007-12-14): 0.572 → 0.571 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2008-01-04): 0.478 → 0.477 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2008-05-23): 0.488 → 0.489 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2008-06-20): 0.666 → 0.667 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2008-09-05): 1.016 → 1.017 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2008-10-31): 2.805 → 2.806 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2008-12-12): 3.012 → 3.013 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2008-12-26): 2.733 → 2.734 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-01-02): 2.58 → 2.581 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-01-09): 2.428 → 2.429 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-01-16): 2.304 → 2.305 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-01-30): 2.152 → 2.153 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-02-13): 2.121 → 2.122 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-05-15): 1.03 → 1.031 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-10-02): 0.09 → 0.091 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2009-10-23): 0.039 → 0.04 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2010-01-15): -0.194 → -0.193 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2010-01-29): -0.19 → -0.189 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2010-03-26): -0.407 → -0.406 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2010-06-04): -0.032 → -0.031 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2010-07-23): -0.212 → -0.211 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2010-09-03): -0.268 → -0.267 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2010-12-24): -0.492 → -0.491 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2011-02-11): -0.588 → -0.587 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2011-03-25): -0.541 → -0.54 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2011-07-29): -0.386 → -0.385 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2013-07-26): -0.656 → -0.655 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2013-11-08): -0.744 → -0.743 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2013-11-15): -0.753 → -0.752 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2014-05-23): -0.78 → -0.779 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2015-11-27): -0.441 → -0.44 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2016-04-29): -0.383 → -0.382 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2016-05-27): -0.371 → -0.37 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2017-12-08): -0.604 → -0.603 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2018-11-16): -0.501 → -0.5 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2019-11-01): -0.561 → -0.56 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2020-05-15): -0.126 → -0.125 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2020-07-17): -0.438 → -0.437 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2021-01-29): -0.618 → -0.617 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2021-02-12): -0.622 → -0.621 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2021-02-19): -0.624 → -0.623 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2022-03-11): -0.392 → -0.391 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2023-02-24): -0.27 → -0.269 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2023-05-05): -0.198 → -0.197 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2024-01-19): -0.389 → -0.388 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2024-08-23): -0.381 → -0.38 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2024-09-13): -0.414 → -0.413 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2024-12-06): -0.479 → -0.478 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2024-12-20): -0.482 → -0.481 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2025-08-15): -0.525 → -0.524 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2025-09-05): -0.527 → -0.526 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2026-02-27): -0.508 → -0.507 index; detected 2026-12-23T19:42:55.940317+00:00.
+- National Financial Conditions Index (2026-09-18): -0.521 → -0.52 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1993-12-31): -0.287 → -0.287 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-01-07): -0.366 → -0.366 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-01-21): -0.342 → -0.342 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-01-28): -0.209 → -0.209 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-02-11): -0.309 → -0.309 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-02-18): -0.296 → -0.296 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-02-25): -0.27 → -0.27 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-03-04): -0.201 → -0.201 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-03-11): -0.221 → -0.221 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-03-18): -0.14 → -0.14 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-03-25): -0.225 → -0.225 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-04-01): -0.104 → -0.104 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-04-08): -0.087 → -0.086 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-04-15): -0.012 → -0.012 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-04-22): -0.168 → -0.167 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-04-29): -0.075 → -0.075 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-05-06): -0.377 → -0.377 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-05-13): -0.145 → -0.145 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-05-27): -0.186 → -0.185 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-06-03): -0.039 → -0.038 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-06-10): 0.051 → 0.051 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-06-17): -0.188 → -0.188 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-06-24): -0.088 → -0.088 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-07-01): -0.148 → -0.147 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-07-08): 0.007 → 0.007 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-07-15): -0.088 → -0.088 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-07-22): -0.061 → -0.061 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-07-29): -0.206 → -0.206 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-08-05): -0.116 → -0.115 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-08-12): -0.304 → -0.304 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-08-19): -0.332 → -0.332 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-08-26): -0.309 → -0.309 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-09-02): -0.191 → -0.191 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-09-09): -0.288 → -0.288 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-09-16): -0.284 → -0.283 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-09-23): -0.326 → -0.326 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-09-30): -0.205 → -0.204 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-10-07): -0.224 → -0.223 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-10-14): 0.008 → 0.008 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-10-21): -0.158 → -0.158 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-10-28): -0.207 → -0.206 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-11-04): -0.165 → -0.165 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-11-11): -0.239 → -0.238 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-11-25): -0.185 → -0.185 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-12-02): -0.187 → -0.186 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-12-09): -0.178 → -0.178 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-12-16): -0.209 → -0.209 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-12-23): -0.155 → -0.155 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1994-12-30): -0.023 → -0.022 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-01-06): -0.268 → -0.267 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-01-13): -0.023 → -0.023 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-01-20): -0.344 → -0.343 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-02-10): -0.434 → -0.434 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-03-10): -0.116 → -0.116 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-03-24): -0.351 → -0.351 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-03-31): -0.446 → -0.445 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-04-07): -0.309 → -0.308 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-04-14): -0.271 → -0.271 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-04-21): -0.226 → -0.226 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-05-19): -0.351 → -0.351 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-06-09): -0.196 → -0.196 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-06-23): -0.147 → -0.146 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-06-30): -0.263 → -0.263 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-07-07): -0.247 → -0.247 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-07-14): -0.122 → -0.122 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-07-21): -0.439 → -0.439 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-07-28): -0.278 → -0.278 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-08-04): -0.233 → -0.233 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-08-11): -0.255 → -0.255 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-08-18): -0.367 → -0.367 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-09-01): -0.135 → -0.135 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-09-08): -0.231 → -0.231 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-09-15): -0.328 → -0.328 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-09-22): -0.279 → -0.279 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-10-06): -0.052 → -0.052 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-10-27): -0.133 → -0.133 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-11-24): -0.456 → -0.455 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-12-22): -0.292 → -0.292 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1995-12-29): -0.047 → -0.047 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-01-26): -0.386 → -0.386 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-02-02): -0.358 → -0.358 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-02-09): -0.262 → -0.262 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-02-16): -0.249 → -0.249 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-02-23): -0.451 → -0.451 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-03-08): -0.034 → -0.034 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-03-22): -0.139 → -0.139 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-03-29): -0.097 → -0.097 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-04-05): -0.13 → -0.13 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-04-12): -0.088 → -0.088 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-04-19): 0.025 → 0.025 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-04-26): -0.193 → -0.193 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-05-03): -0.196 → -0.196 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-05-10): -0.111 → -0.111 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-05-17): -0.168 → -0.168 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-05-24): -0.234 → -0.234 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-05-31): -0.286 → -0.286 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-06-07): -0.225 → -0.225 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-06-14): -0.188 → -0.188 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-06-28): -0.03 → -0.03 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-07-05): -0.401 → -0.401 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-07-12): 0.029 → 0.029 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-07-26): -0.079 → -0.079 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-08-02): -0.184 → -0.184 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-08-09): 0.13 → 0.13 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-08-16): -0.254 → -0.254 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-08-23): -0.285 → -0.284 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-08-30): -0.339 → -0.339 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-09-06): -0.175 → -0.175 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-09-13): -0.138 → -0.138 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-09-20): -0.169 → -0.169 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-09-27): -0.066 → -0.066 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-10-04): -0.074 → -0.074 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-10-11): -0.063 → -0.062 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-10-18): -0.135 → -0.135 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-10-25): -0.186 → -0.186 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-11-01): -0.061 → -0.061 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-11-08): -0.23 → -0.23 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-11-15): -0.218 → -0.218 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-11-22): -0.305 → -0.305 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-11-29): -0.279 → -0.279 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-12-13): -0.043 → -0.043 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-12-20): -0.166 → -0.166 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1996-12-27): -0.086 → -0.086 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-01-10): -0.091 → -0.091 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-01-17): -0.297 → -0.297 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-01-24): -0.337 → -0.337 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-01-31): -0.237 → -0.236 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-02-07): -0.207 → -0.207 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-02-14): -0.293 → -0.292 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-02-21): -0.358 → -0.358 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-02-28): -0.387 → -0.387 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-03-07): -0.216 → -0.216 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-03-14): -0.294 → -0.294 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-03-28): -0.38 → -0.38 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-04-04): -0.099 → -0.099 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-04-11): -0.095 → -0.095 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-04-18): -0.239 → -0.239 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-04-25): -0.229 → -0.229 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-05-02): -0.267 → -0.267 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-05-09): -0.202 → -0.202 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-05-16): -0.189 → -0.189 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-05-23): -0.265 → -0.265 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-06-06): -0.103 → -0.103 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-06-13): -0.275 → -0.275 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-06-27): -0.092 → -0.092 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-07-25): -0.303 → -0.303 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-08-08): -0.328 → -0.327 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-08-22): -0.219 → -0.218 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-09-05): -0.18 → -0.18 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-09-12): -0.15 → -0.15 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-09-19): -0.152 → -0.152 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-09-26): -0.124 → -0.124 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-10-03): -0.169 → -0.169 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-10-10): -0.205 → -0.204 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-10-24): -0.144 → -0.144 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-10-31): 0.661 → 0.661 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-11-07): -0.052 → -0.052 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-11-21): -0.151 → -0.151 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-11-28): -0.113 → -0.113 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-12-05): -0.309 → -0.308 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-12-12): -0.032 → -0.032 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1997-12-26): 0.126 → 0.126 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-01-02): -0.467 → -0.467 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-01-09): 0.279 → 0.279 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-01-23): -0.233 → -0.233 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-01-30): -0.223 → -0.222 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-02-06): -0.281 → -0.281 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-02-13): -0.33 → -0.33 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-02-20): -0.322 → -0.321 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-02-27): -0.468 → -0.468 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-03-06): -0.315 → -0.315 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-03-13): -0.237 → -0.236 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-03-20): -0.403 → -0.403 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-04-10): -0.197 → -0.197 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-04-17): -0.294 → -0.294 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-04-24): -0.204 → -0.204 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-06-05): -0.199 → -0.199 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-06-12): -0.188 → -0.188 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-06-26): -0.179 → -0.179 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-07-10): -0.145 → -0.145 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-07-17): -0.445 → -0.445 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-07-24): -0.166 → -0.166 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-08-07): 0.155 → 0.155 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-08-14): 0.302 → 0.302 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-08-21): 0.229 → 0.229 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-08-28): 0.889 → 0.889 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-09-11): 0.866 → 0.866 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-09-18): 0.594 → 0.594 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-09-25): 0.671 → 0.671 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-10-02): 1.035 → 1.035 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-10-09): 1.922 → 1.922 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-10-16): 1.139 → 1.14 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-10-23): 0.912 → 0.913 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-10-30): 0.773 → 0.773 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-11-06): 0.453 → 0.454 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-11-13): 0.643 → 0.643 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-11-20): 0.353 → 0.353 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-11-27): -0.019 → -0.018 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-12-11): 0.477 → 0.477 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-12-18): 0.536 → 0.536 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1998-12-25): 0.187 → 0.187 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-01-01): 0.389 → 0.389 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-01-08): 0.127 → 0.128 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-01-15): 0.545 → 0.545 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-01-22): 0.51 → 0.51 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-01-29): 0.275 → 0.275 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-02-05): 0.178 → 0.178 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-02-12): 0.253 → 0.253 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-02-19): 0.1 → 0.1 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-02-26): 0.061 → 0.061 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-03-05): 0.092 → 0.093 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-03-12): 0.108 → 0.108 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-03-19): 0.09 → 0.09 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-03-26): 0.156 → 0.156 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-04-02): 0.079 → 0.079 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-04-09): 0.143 → 0.143 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-04-16): 0.01 → 0.01 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-04-23): 0.076 → 0.076 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-04-30): -0.075 → -0.075 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-05-07): 0.014 → 0.014 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-05-14): 0.063 → 0.063 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-05-21): 0.207 → 0.207 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-06-04): 0.118 → 0.118 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-06-11): 0.127 → 0.127 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-06-18): 0.16 → 0.16 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-06-25): 0.057 → 0.058 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-07-02): 0.088 → 0.088 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-07-09): 0.119 → 0.12 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-07-23): 0.238 → 0.238 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-07-30): 0.254 → 0.254 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-08-06): 0.412 → 0.412 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-08-13): 0.288 → 0.288 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-08-20): 0.225 → 0.226 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-08-27): 0.125 → 0.125 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-09-03): 0.231 → 0.232 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-09-10): 0.326 → 0.326 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-09-17): 0.344 → 0.344 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-09-24): 0.396 → 0.396 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-10-01): 0.312 → 0.312 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-10-08): 0.441 → 0.441 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-10-15): 0.549 → 0.55 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-10-22): 0.428 → 0.428 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-10-29): 0.193 → 0.193 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-11-05): 0.343 → 0.343 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-11-12): 0.199 → 0.199 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-11-19): -0.027 → -0.027 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-12-03): 0.167 → 0.167 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-12-10): 0.226 → 0.226 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-12-17): 0.098 → 0.098 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-12-24): 0.053 → 0.053 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (1999-12-31): 0.283 → 0.283 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-01-14): -0.041 → -0.04 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-01-21): 0.014 → 0.014 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-01-28): 0.082 → 0.082 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-02-04): -0.047 → -0.047 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-02-11): 0.104 → 0.104 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-02-18): 0.17 → 0.17 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-03-03): -0.005 → -0.005 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-03-10): 0.063 → 0.063 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-03-17): 0.015 → 0.015 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-03-24): -0.127 → -0.126 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-03-31): 0.231 → 0.232 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-04-07): 0.461 → 0.461 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-04-14): 0.477 → 0.477 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-04-21): 0.435 → 0.435 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-04-28): 0.302 → 0.302 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-05-05): 0.466 → 0.466 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-05-12): 0.494 → 0.494 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-05-19): 0.254 → 0.254 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-05-26): 0.595 → 0.595 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-06-02): 0.48 → 0.48 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-06-09): 0.432 → 0.432 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-06-16): 0.404 → 0.404 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-06-23): 0.441 → 0.441 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-06-30): 0.375 → 0.375 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-07-07): 0.299 → 0.299 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-07-14): 0.157 → 0.157 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-07-21): 0.076 → 0.076 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-07-28): 0.137 → 0.137 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-08-04): 0.143 → 0.143 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-08-11): -0.006 → -0.006 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-08-18): 0.006 → 0.006 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-08-25): 0.028 → 0.029 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-09-01): -0.058 → -0.058 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-09-08): 0.077 → 0.077 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-09-15): 0.095 → 0.095 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-09-22): 0.261 → 0.261 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-09-29): 0.14 → 0.14 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-10-06): 0.193 → 0.193 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-10-13): 0.687 → 0.687 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-10-20): 0.493 → 0.493 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-10-27): 0.324 → 0.325 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-11-03): 0.129 → 0.129 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-11-10): 0.314 → 0.315 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-11-24): 0.557 → 0.558 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-12-01): 0.603 → 0.603 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-12-08): 0.648 → 0.649 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-12-15): 0.473 → 0.473 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-12-22): 0.93 → 0.931 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2000-12-29): 0.716 → 0.717 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-01-05): 0.94 → 0.941 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-01-12): 0.513 → 0.513 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-01-19): 0.304 → 0.304 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-01-26): 0.274 → 0.275 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-02-02): 0.424 → 0.425 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-02-09): 0.392 → 0.392 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-02-16): 0.3 → 0.3 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-02-23): 0.671 → 0.671 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-03-02): 0.57 → 0.57 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-03-09): 0.426 → 0.426 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-03-16): 0.807 → 0.807 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-03-23): 1.077 → 1.077 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-03-30): 0.545 → 0.546 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-04-06): 1.055 → 1.056 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-04-13): 0.747 → 0.747 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-04-20): 0.643 → 0.644 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-04-27): 0.786 → 0.786 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-05-04): 0.329 → 0.329 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-05-11): 0.432 → 0.433 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-05-18): 0.443 → 0.444 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-05-25): 0.382 → 0.382 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-06-01): 0.427 → 0.427 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-06-08): 0.403 → 0.403 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-06-15): 0.479 → 0.479 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-06-22): 0.518 → 0.518 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-06-29): 0.324 → 0.325 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-07-06): 0.29 → 0.29 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-07-13): 0.573 → 0.573 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-07-20): 0.465 → 0.465 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-07-27): 0.343 → 0.343 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-08-03): 0.268 → 0.268 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-08-10): 0.282 → 0.282 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-08-17): 0.396 → 0.396 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-08-24): 0.492 → 0.493 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-08-31): 0.416 → 0.416 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-09-07): 0.523 → 0.523 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-09-14): 1.507 → 1.507 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-09-21): 2.026 → 2.027 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-09-28): 0.762 → 0.762 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-10-05): 1.16 → 1.16 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-10-12): 0.887 → 0.887 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-10-19): 0.793 → 0.793 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-10-26): 0.768 → 0.768 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-11-02): 1.081 → 1.081 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-11-09): 0.872 → 0.872 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-11-16): 0.397 → 0.398 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-11-23): 0.528 → 0.529 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-11-30): 0.71 → 0.711 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-12-07): 0.802 → 0.803 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-12-14): 0.794 → 0.795 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-12-21): 0.78 → 0.78 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2001-12-28): 0.615 → 0.615 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-01-04): 0.576 → 0.576 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-01-11): 0.564 → 0.564 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-01-18): 0.617 → 0.617 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-01-25): 0.373 → 0.373 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-02-01): 0.53 → 0.53 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-02-08): 0.695 → 0.695 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-02-15): 0.389 → 0.389 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-02-22): 0.57 → 0.57 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-03-01): 0.4 → 0.401 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-03-08): 0.204 → 0.205 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-03-15): 0.175 → 0.175 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-03-22): 0.303 → 0.304 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-03-29): 0.362 → 0.362 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-04-05): 0.462 → 0.462 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-04-12): 0.427 → 0.427 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-04-19): 0.317 → 0.317 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-04-26): 0.401 → 0.401 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-05-03): 0.285 → 0.285 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-05-10): 0.374 → 0.374 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-05-17): 0.171 → 0.171 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-05-24): 0.385 → 0.385 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-05-31): 0.364 → 0.364 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-06-07): 0.547 → 0.548 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-06-14): 0.647 → 0.647 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-06-21): 0.674 → 0.674 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-06-28): 1.002 → 1.003 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-07-05): 0.798 → 0.798 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-07-12): 0.941 → 0.941 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-07-19): 1.063 → 1.063 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-07-26): 1.544 → 1.544 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-08-02): 0.948 → 0.949 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-08-09): 1.337 → 1.337 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-08-16): 1.083 → 1.084 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-08-23): 0.874 → 0.874 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-08-30): 0.867 → 0.868 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-09-06): 1.361 → 1.362 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-09-13): 1.023 → 1.023 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-09-20): 1.328 → 1.328 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-09-27): 1.46 → 1.461 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-10-04): 1.276 → 1.277 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-10-11): 1.568 → 1.569 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-10-18): 0.773 → 0.774 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-10-25): 1.012 → 1.013 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-11-01): 1.241 → 1.242 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-11-08): 1.086 → 1.087 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-11-15): 1.028 → 1.029 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-11-22): 0.54 → 0.54 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-11-29): 0.695 → 0.696 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-12-06): 0.884 → 0.884 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-12-13): 0.902 → 0.902 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-12-20): 0.686 → 0.687 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2002-12-27): 0.927 → 0.927 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-01-03): 0.946 → 0.946 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-01-10): 0.487 → 0.488 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-01-17): 0.678 → 0.678 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-01-24): 0.964 → 0.965 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-01-31): 0.94 → 0.941 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-02-07): 0.971 → 0.972 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-02-14): 0.923 → 0.924 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-02-21): 0.698 → 0.698 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-02-28): 0.694 → 0.694 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-03-07): 0.756 → 0.756 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-03-14): 0.812 → 0.812 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-03-21): 0.47 → 0.471 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-03-28): 0.673 → 0.674 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-04-04): 0.577 → 0.578 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-04-11): 0.455 → 0.456 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-04-18): 0.277 → 0.277 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-04-25): 0.27 → 0.27 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-05-02): 0.228 → 0.228 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-05-09): 0.268 → 0.268 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-05-16): 0.371 → 0.371 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-05-23): 0.609 → 0.609 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-05-30): 0.416 → 0.416 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-06-06): 0.347 → 0.348 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-06-13): 0.403 → 0.404 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-06-20): 0.244 → 0.244 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-06-27): 0.455 → 0.455 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-07-04): 0.382 → 0.383 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-07-11): 0.258 → 0.259 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-07-18): 0.115 → 0.116 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-07-25): 0.138 → 0.138 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-08-01): 0.293 → 0.293 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-08-08): 0.564 → 0.564 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-08-15): 0.167 → 0.167 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-08-22): 0.184 → 0.184 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-08-29): 0.086 → 0.086 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-09-05): 0.118 → 0.118 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-09-19): -0.067 → -0.067 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-09-26): 0.043 → 0.043 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-10-03): 0.139 → 0.139 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-10-10): -0.164 → -0.164 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-10-17): -0.337 → -0.337 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-10-31): -0.223 → -0.223 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-11-07): -0.297 → -0.296 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-11-28): -0.346 → -0.346 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-12-05): -0.262 → -0.262 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-12-19): -0.23 → -0.229 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2003-12-26): -0.219 → -0.218 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-01-02): -0.267 → -0.267 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-01-09): -0.35 → -0.35 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-01-16): -0.329 → -0.329 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-01-23): -0.444 → -0.444 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-01-30): -0.376 → -0.376 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-02-13): -0.433 → -0.432 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-02-27): -0.491 → -0.491 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-03-05): -0.647 → -0.647 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-03-12): -0.288 → -0.288 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-04-02): -0.651 → -0.651 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-04-09): -0.58 → -0.58 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-04-16): -0.461 → -0.461 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-04-30): -0.391 → -0.391 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-05-14): -0.301 → -0.301 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-05-21): -0.441 → -0.441 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-05-28): -0.567 → -0.567 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-06-04): -0.546 → -0.546 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-06-25): -0.525 → -0.525 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-07-02): -0.494 → -0.494 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-07-09): -0.382 → -0.382 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-07-23): -0.533 → -0.533 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-07-30): -0.527 → -0.527 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-08-06): -0.304 → -0.304 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-08-13): -0.469 → -0.469 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-08-20): -0.491 → -0.491 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-08-27): -0.62 → -0.619 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-09-17): -0.598 → -0.598 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-09-24): -0.622 → -0.623 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-10-01): -0.61 → -0.61 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-10-08): -0.595 → -0.595 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-10-15): -0.429 → -0.429 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-10-22): -0.483 → -0.484 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-10-29): -0.657 → -0.657 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-11-05): -0.795 → -0.795 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-11-19): -0.758 → -0.758 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-11-26): -0.824 → -0.824 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-12-10): -0.695 → -0.695 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-12-17): -0.895 → -0.895 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-12-24): -0.832 → -0.833 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2004-12-31): -0.831 → -0.832 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-01-07): -0.722 → -0.723 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-01-14): -0.694 → -0.694 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-01-21): -0.703 → -0.703 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-01-28): -0.777 → -0.777 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-02-04): -0.874 → -0.874 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-02-11): -0.835 → -0.835 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-02-18): -0.946 → -0.946 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-02-25): -0.959 → -0.96 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-03-04): -0.929 → -0.929 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-03-11): -0.945 → -0.946 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-03-18): -0.783 → -0.784 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-03-25): -0.732 → -0.732 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-04-01): -0.702 → -0.702 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-04-08): -0.716 → -0.717 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-04-15): -0.668 → -0.668 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-04-22): -0.597 → -0.597 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-05-06): -0.756 → -0.756 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-05-13): -0.597 → -0.598 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-05-27): -0.786 → -0.786 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-06-03): -0.686 → -0.686 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-06-10): -0.684 → -0.684 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-06-24): -0.663 → -0.663 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-07-01): -0.782 → -0.782 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-07-08): -0.725 → -0.725 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-07-22): -0.837 → -0.837 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-07-29): -0.925 → -0.925 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-08-05): -0.912 → -0.912 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-08-12): -0.878 → -0.878 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-08-19): -0.798 → -0.798 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-08-26): -0.807 → -0.807 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-09-02): -0.632 → -0.633 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-09-16): -0.836 → -0.836 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-09-23): -0.779 → -0.78 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-09-30): -0.841 → -0.841 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-10-14): -0.569 → -0.569 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-10-21): -0.824 → -0.824 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-10-28): -0.864 → -0.864 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-11-04): -0.9 → -0.9 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-11-11): -0.828 → -0.828 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-11-18): -0.716 → -0.716 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-11-25): -0.766 → -0.766 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-12-02): -0.708 → -0.708 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-12-09): -0.701 → -0.702 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-12-16): -0.718 → -0.718 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-12-23): -0.682 → -0.682 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2005-12-30): -0.639 → -0.639 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-01-06): -0.838 → -0.838 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-01-13): -0.988 → -0.989 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-01-20): -0.819 → -0.82 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-01-27): -0.994 → -0.994 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-02-03): -1.055 → -1.055 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-02-10): -0.924 → -0.924 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-02-17): -1.024 → -1.024 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-02-24): -1.107 → -1.107 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-03-03): -1.072 → -1.073 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-03-10): -0.964 → -0.964 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-03-17): -1.01 → -1.01 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-03-24): -1.049 → -1.049 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-03-31): -1.044 → -1.045 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-04-07): -1.019 → -1.019 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-04-14): -0.95 → -0.95 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-04-21): -1.033 → -1.033 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-04-28): -1.093 → -1.093 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-05-05): -1.101 → -1.101 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-05-12): -1.108 → -1.108 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-05-19): -0.877 → -0.878 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-05-26): -0.781 → -0.781 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-06-02): -0.916 → -0.916 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-06-09): -0.788 → -0.788 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-06-16): -0.725 → -0.725 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-06-30): -0.851 → -0.852 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-07-07): -0.976 → -0.976 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-07-14): -0.774 → -0.774 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-07-21): -0.772 → -0.773 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-07-28): -0.924 → -0.924 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-08-04): -0.883 → -0.883 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-08-11): -0.914 → -0.914 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-08-18): -1.019 → -1.019 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-08-25): -0.971 → -0.971 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-09-01): -0.938 → -0.938 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-09-08): -0.902 → -0.903 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-09-15): -0.934 → -0.934 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-09-22): -0.817 → -0.817 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-09-29): -0.788 → -0.789 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-10-06): -0.838 → -0.838 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-10-13): -1.024 → -1.024 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-10-20): -0.96 → -0.961 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-10-27): -0.997 → -0.997 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-11-03): -0.875 → -0.875 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-11-10): -0.999 → -0.999 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-11-17): -0.99 → -0.99 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-11-24): -0.918 → -0.918 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-12-01): -0.787 → -0.787 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-12-08): -0.906 → -0.906 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-12-15): -0.986 → -0.986 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-12-22): -0.926 → -0.926 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2006-12-29): -0.961 → -0.962 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-01-05): -0.873 → -0.873 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-01-12): -0.985 → -0.985 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-01-19): -1.091 → -1.092 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-01-26): -1.127 → -1.127 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-02-02): -1.086 → -1.086 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-02-09): -1.082 → -1.082 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-02-16): -1.1 → -1.1 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-02-23): -1.122 → -1.123 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-03-02): -0.678 → -0.678 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-03-09): -0.78 → -0.78 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-03-16): -0.839 → -0.839 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-03-23): -1.01 → -1.01 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-03-30): -0.947 → -0.947 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-04-06): -0.95 → -0.95 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-04-13): -1.022 → -1.022 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-04-20): -1.024 → -1.024 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-04-27): -1 → -1 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-05-04): -0.906 → -0.907 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-05-11): -0.958 → -0.958 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-05-18): -0.926 → -0.927 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-05-25): -0.971 → -0.971 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-06-01): -0.917 → -0.917 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-06-08): -0.797 → -0.797 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-06-22): -0.672 → -0.672 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-06-29): -0.547 → -0.547 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-07-06): -0.77 → -0.77 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-07-13): -0.682 → -0.682 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-07-20): -0.671 → -0.671 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-07-27): -0.131 → -0.131 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-08-03): 0.006 → 0.006 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-08-10): 0.151 → 0.151 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-08-17): 1.246 → 1.246 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-08-24): 1.311 → 1.311 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-08-31): 1.027 → 1.027 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-09-07): 1.503 → 1.503 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-09-14): 1.602 → 1.602 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-09-21): 0.73 → 0.73 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-09-28): 0.724 → 0.724 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-10-05): 0.65 → 0.65 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-10-12): 0.371 → 0.371 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-10-26): 0.821 → 0.821 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-11-02): 0.488 → 0.488 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-11-09): 1.171 → 1.171 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-11-16): 1.191 → 1.191 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-11-23): 1.951 → 1.952 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-11-30): 2.095 → 2.096 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-12-07): 1.981 → 1.982 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-12-14): 1.945 → 1.946 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-12-21): 1.81 → 1.81 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2007-12-28): 1.343 → 1.344 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-01-04): 1.654 → 1.655 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-01-11): 1.318 → 1.319 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-01-18): 1 → 1.001 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-01-25): 1.657 → 1.658 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-02-01): 0.992 → 0.993 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-02-08): 1.535 → 1.535 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-02-15): 1.313 → 1.313 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-02-22): 1.165 → 1.166 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-02-29): 1.46 → 1.46 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-03-07): 2.487 → 2.487 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-03-14): 2.064 → 2.065 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-03-21): 2.412 → 2.412 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-03-28): 1.7 → 1.7 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-04-04): 1.753 → 1.754 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-04-11): 1.909 → 1.91 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-04-18): 1.931 → 1.932 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-04-25): 1.72 → 1.721 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-05-02): 1.401 → 1.402 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-05-09): 1.282 → 1.282 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-05-16): 1.046 → 1.047 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-05-23): 0.964 → 0.964 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-05-30): 0.982 → 0.982 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-06-06): 1.343 → 1.343 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-06-13): 1.249 → 1.249 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-06-20): 1.299 → 1.3 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-06-27): 1.771 → 1.772 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-07-04): 1.863 → 1.863 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-07-11): 1.819 → 1.82 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-07-18): 1.782 → 1.783 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-07-25): 1.217 → 1.218 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-08-01): 1.69 → 1.691 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-08-08): 1.575 → 1.575 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-08-15): 1.56 → 1.56 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-08-22): 1.81 → 1.81 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-08-29): 1.581 → 1.582 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-09-05): 1.853 → 1.854 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-09-12): 2.011 → 2.011 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-09-19): 4.174 → 4.175 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-09-26): 4.599 → 4.6 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-10-03): 7.309 → 7.311 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-10-10): 9.685 → 9.687 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-10-17): 9.619 → 9.622 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-10-24): 8.141 → 8.143 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-10-31): 7.821 → 7.824 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-11-07): 6.29 → 6.293 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-11-14): 6.066 → 6.067 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-11-21): 7.771 → 7.773 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-11-28): 6.928 → 6.931 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-12-05): 7.046 → 7.048 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-12-12): 6.623 → 6.626 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-12-19): 6.048 → 6.05 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2008-12-26): 4.861 → 4.863 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-01-02): 4.984 → 4.986 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-01-09): 3.783 → 3.785 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-01-16): 3.882 → 3.883 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-01-23): 4.367 → 4.369 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-01-30): 4.085 → 4.087 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-02-06): 3.625 → 3.627 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-02-13): 3.644 → 3.646 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-02-20): 4.227 → 4.228 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-02-27): 4.204 → 4.205 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-03-06): 4.83 → 4.832 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-03-13): 3.985 → 3.987 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-03-20): 3.393 → 3.394 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-03-27): 3.261 → 3.263 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-04-03): 3.086 → 3.087 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-04-10): 2.846 → 2.847 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-04-17): 2.635 → 2.637 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-04-24): 2.881 → 2.882 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-05-01): 2.376 → 2.377 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-05-08): 1.617 → 1.619 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-05-15): 2.094 → 2.094 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-05-22): 1.612 → 1.612 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-05-29): 1.4 → 1.4 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-06-05): 1.252 → 1.253 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-06-12): 1.041 → 1.042 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-06-19): 1.636 → 1.637 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-06-26): 1.691 → 1.692 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-07-03): 1.249 → 1.249 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-07-10): 1.506 → 1.507 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-07-17): 1.031 → 1.032 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-07-24): 0.809 → 0.81 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-07-31): 0.554 → 0.555 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-08-07): 0.202 → 0.202 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-08-14): 0.826 → 0.827 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-08-21): 1 → 1 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-08-28): 0.574 → 0.574 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-09-04): 0.743 → 0.743 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-09-11): 0.386 → 0.386 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-09-18): 0.065 → 0.066 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-09-25): 0.206 → 0.206 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-10-02): 0.456 → 0.456 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-10-09): 0.309 → 0.309 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-10-16): 0.153 → 0.153 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-10-23): 0.219 → 0.22 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-10-30): 0.442 → 0.442 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-11-06): 0.411 → 0.411 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-11-13): 0.056 → 0.056 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-11-20): 0.184 → 0.185 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-11-27): 0.177 → 0.177 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-12-04): 0.078 → 0.079 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-12-11): 0.013 → 0.014 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-12-18): -0.133 → -0.133 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2009-12-25): -0.233 → -0.232 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-01-01): -0.204 → -0.204 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-01-08): -0.378 → -0.378 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-01-15): -0.337 → -0.337 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-02-05): -0.042 → -0.042 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-02-12): 0.12 → 0.121 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-02-19): -0.206 → -0.206 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-02-26): -0.209 → -0.209 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-03-05): -0.253 → -0.252 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-03-12): -0.554 → -0.554 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-03-19): -0.418 → -0.418 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-03-26): -0.391 → -0.391 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-04-02): -0.347 → -0.347 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-04-09): -0.461 → -0.461 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-04-16): -0.434 → -0.434 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-05-14): 0.362 → 0.363 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-05-21): 1.005 → 1.005 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-05-28): 1.04 → 1.04 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-06-04): 0.832 → 0.833 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-06-11): 0.993 → 0.993 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-06-18): 0.519 → 0.519 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-06-25): 0.61 → 0.61 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-07-02): 0.968 → 0.968 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-07-09): 0.579 → 0.579 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-07-16): 0.372 → 0.372 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-07-23): 0.526 → 0.526 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-07-30): 0.187 → 0.187 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-08-06): 0.219 → 0.22 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-08-13): 0.437 → 0.437 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-08-20): 0.467 → 0.467 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-08-27): 0.48 → 0.48 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-09-03): 0.291 → 0.291 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-09-10): 0.069 → 0.069 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-09-17): 0.021 → 0.021 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-09-24): 0.107 → 0.107 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-10-01): 0.128 → 0.128 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-10-08): 0.022 → 0.022 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-10-15): -0.19 → -0.19 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-10-22): -0.06 → -0.06 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-10-29): -0.217 → -0.217 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-11-05): -0.124 → -0.124 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-11-12): -0.238 → -0.238 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-11-19): 0.015 → 0.016 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-12-03): -0.004 → -0.004 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-12-10): -0.282 → -0.282 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-12-17): -0.196 → -0.195 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-12-24): -0.232 → -0.231 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2010-12-31): -0.231 → -0.23 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-01-07): -0.314 → -0.314 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-01-14): -0.296 → -0.296 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-01-21): -0.315 → -0.315 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-01-28): -0.254 → -0.254 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-02-04): -0.38 → -0.38 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-02-11): -0.455 → -0.455 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-02-18): -0.296 → -0.296 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-02-25): -0.075 → -0.075 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-03-25): -0.324 → -0.323 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-04-01): -0.342 → -0.342 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-04-08): -0.415 → -0.415 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-04-15): -0.373 → -0.373 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-04-22): -0.391 → -0.391 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-05-13): -0.345 → -0.345 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-05-20): -0.304 → -0.305 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-05-27): -0.27 → -0.27 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-06-10): -0.132 → -0.132 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-06-17): -0.123 → -0.123 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-06-24): -0.107 → -0.106 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-07-01): -0.393 → -0.393 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-07-08): -0.349 → -0.348 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-07-15): 0.003 → 0.003 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-07-22): -0.283 → -0.283 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-07-29): -0.257 → -0.256 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-08-05): 0.372 → 0.372 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-08-12): 1.341 → 1.341 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-08-19): 0.551 → 0.551 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-08-26): 0.884 → 0.884 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-09-02): 0.531 → 0.531 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-09-09): 0.934 → 0.935 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-09-16): 0.786 → 0.787 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-09-23): 1.131 → 1.131 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-09-30): 1.157 → 1.157 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-10-07): 1.4 → 1.401 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-10-14): 0.481 → 0.481 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-10-21): 0.692 → 0.692 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-10-28): 0.328 → 0.328 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-11-04): 0.889 → 0.889 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-11-11): 0.801 → 0.801 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-11-18): 1.044 → 1.045 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-11-25): 1.257 → 1.258 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-12-02): 0.694 → 0.695 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-12-09): 0.648 → 0.649 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-12-16): 0.918 → 0.918 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-12-23): 0.664 → 0.664 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2011-12-30): 0.671 → 0.672 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-01-06): 0.551 → 0.551 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-01-13): 0.582 → 0.583 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-01-20): 0.443 → 0.443 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-01-27): 0.331 → 0.331 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-02-03): 0.309 → 0.309 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-02-10): 0.101 → 0.102 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-02-17): 0.211 → 0.211 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-02-24): 0.075 → 0.075 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-03-02): 0.059 → 0.059 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-03-09): 0.175 → 0.175 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-03-16): -0.203 → -0.203 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-03-23): -0.073 → -0.073 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-03-30): 0.035 → 0.036 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-04-06): 0.075 → 0.075 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-04-20): 0.05 → 0.05 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-04-27): 0.004 → 0.004 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-05-04): -0.052 → -0.052 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-05-18): 0.465 → 0.465 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-05-25): 0.369 → 0.369 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-06-01): 0.471 → 0.471 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-06-08): 0.44 → 0.441 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-06-15): 0.227 → 0.228 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-06-22): 0.065 → 0.065 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-06-29): 0.132 → 0.132 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-07-06): 0.044 → 0.044 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-07-20): -0.015 → -0.015 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-07-27): 0.121 → 0.121 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-08-03): -0.125 → -0.124 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-08-10): -0.17 → -0.169 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-08-17): -0.103 → -0.103 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-09-07): -0.19 → -0.19 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-09-14): -0.472 → -0.472 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-09-21): -0.519 → -0.519 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-09-28): -0.205 → -0.205 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-10-12): -0.458 → -0.459 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-10-26): -0.341 → -0.341 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-11-09): -0.299 → -0.299 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-11-16): -0.187 → -0.187 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-11-23): -0.531 → -0.531 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-11-30): -0.47 → -0.47 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-12-07): -0.514 → -0.514 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2012-12-28): -0.357 → -0.358 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-01-11): -0.611 → -0.611 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-01-18): -0.626 → -0.627 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-01-25): -0.661 → -0.661 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-02-08): -0.525 → -0.525 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-02-15): -0.662 → -0.662 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-02-22): -0.617 → -0.617 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-03-01): -0.5 → -0.5 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-03-22): -0.566 → -0.566 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-03-29): -0.62 → -0.62 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-04-05): -0.542 → -0.543 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-04-12): -0.714 → -0.714 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-04-19): -0.481 → -0.481 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-05-03): -0.657 → -0.657 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-05-24): -0.527 → -0.527 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-05-31): -0.367 → -0.367 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-06-07): -0.083 → -0.083 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-06-14): -0.143 → -0.143 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-06-21): -0.115 → -0.115 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-06-28): 0.071 → 0.071 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-07-05): -0.136 → -0.136 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-07-12): -0.301 → -0.301 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-08-23): -0.191 → -0.191 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-09-06): -0.247 → -0.246 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-09-13): -0.317 → -0.317 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-09-27): -0.329 → -0.33 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-10-18): -0.546 → -0.546 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-10-25): -0.565 → -0.565 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-11-01): -0.522 → -0.523 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-11-29): -0.569 → -0.569 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-12-06): -0.451 → -0.451 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2013-12-13): -0.494 → -0.494 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-01-10): -0.629 → -0.629 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-01-17): -0.632 → -0.632 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-01-24): -0.518 → -0.518 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-01-31): -0.326 → -0.327 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-02-07): -0.351 → -0.351 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-02-14): -0.691 → -0.691 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-02-21): -0.572 → -0.572 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-02-28): -0.65 → -0.65 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-03-21): -0.607 → -0.607 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-03-28): -0.625 → -0.625 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-04-11): -0.512 → -0.512 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-04-25): -0.719 → -0.719 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-05-02): -0.655 → -0.655 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-05-09): -0.659 → -0.66 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-05-16): -0.693 → -0.693 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-05-23): -0.7 → -0.7 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-05-30): -0.761 → -0.761 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-06-13): -0.797 → -0.797 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-06-20): -0.807 → -0.808 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-06-27): -0.794 → -0.794 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-07-04): -0.77 → -0.77 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-07-11): -0.716 → -0.716 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-07-18): -0.659 → -0.66 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-07-25): -0.685 → -0.686 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-08-01): -0.563 → -0.563 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-08-08): -0.39 → -0.39 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-08-15): -0.66 → -0.66 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-09-05): -0.61 → -0.61 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-10-03): -0.3 → -0.3 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-10-24): -0.44 → -0.44 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-10-31): -0.467 → -0.467 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-11-07): -0.434 → -0.433 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-12-05): -0.28 → -0.28 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-12-12): 0.003 → 0.004 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-12-19): 0.098 → 0.098 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2014-12-26): -0.473 → -0.472 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-01-16): 0.173 → 0.173 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-01-23): -0.003 → -0.003 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-01-30): 0.026 → 0.026 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-02-06): -0.16 → -0.16 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-02-13): -0.257 → -0.257 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-02-20): -0.236 → -0.236 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-03-06): -0.262 → -0.262 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-03-13): -0.1 → -0.1 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-03-20): -0.118 → -0.117 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-04-03): -0.172 → -0.172 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-04-10): -0.349 → -0.349 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-04-17): -0.338 → -0.338 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-05-08): -0.32 → -0.319 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-05-15): -0.285 → -0.285 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-05-22): -0.28 → -0.28 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-05-29): -0.171 → -0.171 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-06-05): -0.19 → -0.19 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-06-12): -0.201 → -0.2 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-06-19): -0.144 → -0.143 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-06-26): -0.306 → -0.306 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-07-03): 0.086 → 0.086 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-07-10): 0.006 → 0.006 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-07-17): -0.331 → -0.33 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-08-07): -0.125 → -0.125 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-08-14): -0.033 → -0.032 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-08-21): 0.195 → 0.195 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-08-28): 0.688 → 0.688 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-09-04): 0.305 → 0.305 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-09-11): 0.199 → 0.2 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-09-18): 0.212 → 0.213 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-09-25): 0.444 → 0.444 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-10-02): 0.718 → 0.718 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-10-09): 0.094 → 0.095 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-10-16): 0.175 → 0.175 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-10-23): 0.047 → 0.047 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-10-30): 0.009 → 0.009 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-11-06): -0.073 → -0.073 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-11-13): 0.142 → 0.142 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-11-20): 0.123 → 0.123 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-11-27): 0.066 → 0.066 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-12-04): 0.144 → 0.145 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-12-11): 0.477 → 0.477 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-12-18): 0.553 → 0.553 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2015-12-25): 0.398 → 0.398 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-01-01): 0.334 → 0.334 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-01-08): 0.726 → 0.727 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-01-15): 0.894 → 0.894 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-01-22): 1.006 → 1.007 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-01-29): 0.563 → 0.563 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-02-05): 0.741 → 0.741 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-02-12): 1.282 → 1.282 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-02-19): 0.592 → 0.593 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-02-26): 0.577 → 0.577 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-03-04): 0.254 → 0.254 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-03-11): 0.291 → 0.291 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-03-18): 0.18 → 0.181 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-03-25): 0.184 → 0.184 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-04-01): 0.403 → 0.403 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-04-08): 0.36 → 0.36 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-04-15): 0.111 → 0.112 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-04-22): -0.007 → -0.006 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-04-29): 0.084 → 0.084 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-05-06): 0.291 → 0.291 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-05-13): 0.199 → 0.199 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-05-20): 0.088 → 0.089 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-05-27): 0.012 → 0.012 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-06-03): 0.147 → 0.147 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-06-10): 0.179 → 0.179 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-06-17): 0.59 → 0.59 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-06-24): 0.272 → 0.273 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-07-01): 0.613 → 0.613 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-07-08): 0.234 → 0.234 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-07-15): -0.087 → -0.087 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-07-22): 0.106 → 0.106 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-07-29): 0.254 → 0.254 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-08-05): 0.371 → 0.372 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-08-12): 0.231 → 0.231 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-08-19): 0.21 → 0.21 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-08-26): 0.287 → 0.287 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-09-02): 0.3 → 0.3 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-09-09): 0.31 → 0.31 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-09-16): 0.509 → 0.509 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-09-23): 0.353 → 0.353 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-09-30): 0.334 → 0.334 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-10-07): 0.099 → 0.1 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-10-14): 0.236 → 0.236 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-10-21): 0.199 → 0.199 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-10-28): 0.119 → 0.119 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-11-04): 0.507 → 0.507 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-11-11): -0.006 → -0.006 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-11-18): -0.037 → -0.037 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-11-25): -0.104 → -0.104 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-12-02): 0.007 → 0.008 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-12-09): -0.243 → -0.243 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-12-16): -0.146 → -0.145 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2016-12-23): -0.084 → -0.084 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-01-06): -0.078 → -0.078 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-01-13): -0.092 → -0.092 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-01-27): -0.19 → -0.19 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-02-17): -0.29 → -0.289 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-02-24): -0.207 → -0.207 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-03-03): -0.385 → -0.384 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-03-24): -0.221 → -0.221 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-04-07): -0.369 → -0.369 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-04-28): -0.576 → -0.576 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-05-19): -0.456 → -0.456 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-06-02): -0.611 → -0.611 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-06-09): -0.703 → -0.703 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-07-07): -0.59 → -0.59 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-07-21): -0.673 → -0.673 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-07-28): -0.714 → -0.714 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-08-04): -0.612 → -0.612 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-08-11): -0.452 → -0.452 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-08-18): -0.429 → -0.429 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-09-08): -0.412 → -0.412 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-09-15): -0.669 → -0.668 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-10-13): -0.661 → -0.662 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-10-20): -0.73 → -0.73 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-11-03): -0.694 → -0.694 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-11-10): -0.669 → -0.669 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-11-17): -0.668 → -0.668 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-11-24): -0.818 → -0.818 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-12-15): -0.641 → -0.641 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2017-12-29): -0.498 → -0.499 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-01-12): -0.704 → -0.704 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-01-19): -0.643 → -0.643 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-01-26): -0.655 → -0.655 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-02-02): -0.502 → -0.502 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-02-16): -0.258 → -0.257 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-02-23): -0.336 → -0.336 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-03-02): -0.061 → -0.061 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-03-09): -0.091 → -0.091 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-03-16): -0.016 → -0.016 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-04-06): 0.346 → 0.346 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-04-13): 0.145 → 0.145 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-04-20): -0.062 → -0.062 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-04-27): -0.03 → -0.03 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-05-11): -0.233 → -0.233 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-05-18): -0.296 → -0.296 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-05-25): -0.222 → -0.222 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-06-01): 0.078 → 0.078 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-06-08): -0.392 → -0.391 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-06-22): -0.266 → -0.267 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-08-10): -0.545 → -0.545 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-08-17): -0.437 → -0.437 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-08-24): -0.62 → -0.62 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-09-07): -0.598 → -0.598 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-09-14): -0.712 → -0.712 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-09-28): -0.746 → -0.746 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-10-05): -0.786 → -0.786 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-10-19): -0.499 → -0.499 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-10-26): -0.203 → -0.203 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-11-02): -0.218 → -0.218 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-11-09): -0.466 → -0.466 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-11-30): -0.136 → -0.136 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-12-07): 0.222 → 0.222 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2018-12-28): 0.684 → 0.684 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-01-04): 0.331 → 0.332 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-01-11): -0.152 → -0.152 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-01-18): -0.131 → -0.131 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-01-25): -0.098 → -0.098 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-03-08): -0.467 → -0.467 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-03-15): -0.55 → -0.55 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-03-22): -0.559 → -0.559 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-03-29): -0.3 → -0.3 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-04-05): -0.667 → -0.667 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-04-12): -0.655 → -0.655 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-04-26): -0.63 → -0.63 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-05-10): -0.369 → -0.369 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-05-17): -0.344 → -0.344 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-05-31): -0.164 → -0.164 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-06-21): -0.307 → -0.307 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-07-05): -0.508 → -0.508 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-07-12): -0.463 → -0.463 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-08-09): 0.275 → 0.275 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-08-23): -0.082 → -0.082 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-08-30): -0.037 → -0.037 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-09-06): -0.077 → -0.077 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-09-13): -0.364 → -0.364 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-09-20): -0.151 → -0.151 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-09-27): 0.122 → 0.122 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-10-04): 0.38 → 0.38 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-10-11): 0.156 → 0.156 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-10-18): -0.138 → -0.137 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-10-25): -0.125 → -0.125 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-11-01): -0.059 → -0.059 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-11-08): -0.103 → -0.103 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-11-15): -0.101 → -0.101 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-11-29): -0.178 → -0.178 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-12-06): -0.093 → -0.093 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-12-13): -0.245 → -0.245 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2019-12-27): -0.169 → -0.169 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-01-03): -0.219 → -0.219 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-01-17): -0.514 → -0.514 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-02-07): -0.456 → -0.455 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-02-21): -0.434 → -0.434 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-02-28): 0.687 → 0.687 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-03-06): 1.368 → 1.369 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-03-13): 3.517 → 3.518 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-03-20): 5.643 → 5.644 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-03-27): 5.395 → 5.396 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-04-03): 3.222 → 3.223 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-04-10): 2.642 → 2.643 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-04-17): 1.927 → 1.927 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-04-24): 2.437 → 2.438 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-05-01): 1.267 → 1.268 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-05-08): 0.966 → 0.967 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-05-15): 0.939 → 0.939 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-05-22): 0.458 → 0.458 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-05-29): 0.23 → 0.231 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-06-05): -0.066 → -0.065 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-06-12): 0.3 → 0.3 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-06-19): 0.503 → 0.503 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-06-26): 0.527 → 0.528 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-07-03): 0.438 → 0.438 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-07-10): 0.141 → 0.142 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-07-17): 0.094 → 0.094 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-07-24): -0.196 → -0.196 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-07-31): -0.051 → -0.051 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-08-07): -0.182 → -0.181 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-08-14): -0.253 → -0.253 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-08-28): -0.25 → -0.25 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-09-04): -0.096 → -0.096 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-09-11): 0.072 → 0.072 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-09-18): -0.111 → -0.111 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-10-02): -0.056 → -0.056 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-10-09): -0.219 → -0.219 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-10-16): -0.066 → -0.066 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-10-23): 0.026 → 0.026 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-10-30): 0.408 → 0.408 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-11-06): -0.051 → -0.051 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-11-13): -0.463 → -0.462 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-11-20): -0.138 → -0.138 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2020-11-27): -0.378 → -0.378 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-01-08): -0.474 → -0.474 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-01-22): -0.497 → -0.497 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-01-29): -0.248 → -0.248 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-02-19): -0.643 → -0.643 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-02-26): -0.435 → -0.435 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-03-05): -0.392 → -0.392 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-03-12): -0.488 → -0.488 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-03-26): -0.605 → -0.605 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-04-09): -0.795 → -0.796 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-04-16): -0.75 → -0.75 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-04-23): -0.701 → -0.701 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-05-14): -0.737 → -0.737 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-05-21): -0.698 → -0.698 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-05-28): -0.793 → -0.793 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-06-04): -0.834 → -0.834 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-06-11): -0.774 → -0.775 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-06-18): -0.758 → -0.758 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-06-25): -0.789 → -0.79 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-07-02): -0.828 → -0.828 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-07-09): -0.691 → -0.691 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-07-16): -0.789 → -0.789 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-07-23): -0.55 → -0.551 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-08-06): -0.661 → -0.662 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-08-20): -0.601 → -0.601 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-09-03): -0.746 → -0.746 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-09-10): -0.701 → -0.701 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-09-17): -0.663 → -0.663 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-09-24): -0.533 → -0.533 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-10-01): -0.627 → -0.627 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-10-29): -0.797 → -0.797 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-11-05): -0.668 → -0.669 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-11-12): -0.775 → -0.775 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-12-03): -0.148 → -0.148 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-12-10): -0.696 → -0.696 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2021-12-17): -0.486 → -0.486 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-01-07): -0.701 → -0.701 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-01-14): -0.654 → -0.654 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-01-21): -0.377 → -0.377 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-02-04): -0.506 → -0.506 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-02-11): -0.585 → -0.585 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-03-11): 0.149 → 0.149 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-03-18): -0.31 → -0.309 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-03-25): -0.609 → -0.608 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-04-15): -0.281 → -0.281 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-04-22): -0.384 → -0.384 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-05-06): 0.21 → 0.21 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-05-13): 0.575 → 0.575 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-05-20): 0.319 → 0.319 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-05-27): 0.303 → 0.303 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-06-03): -0.152 → -0.152 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-06-10): -0.046 → -0.046 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-06-17): 0.018 → 0.018 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-06-24): 0.401 → 0.401 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-07-01): 0.631 → 0.631 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-07-08): 0.446 → 0.446 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-07-15): 0.08 → 0.081 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-07-22): -0.257 → -0.256 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-07-29): -0.169 → -0.169 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-08-05): -0.469 → -0.469 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-08-12): -0.398 → -0.398 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-08-19): -0.361 → -0.36 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-08-26): -0.205 → -0.205 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-09-02): -0.133 → -0.133 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-09-09): -0.306 → -0.306 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-09-16): -0.433 → -0.433 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-09-23): 0.132 → 0.133 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-09-30): 0.515 → 0.515 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-10-07): 0.185 → 0.185 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-10-14): 0.287 → 0.287 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-10-21): -0.146 → -0.146 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-10-28): -0.277 → -0.277 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-11-04): -0.379 → -0.379 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-11-11): -0.312 → -0.312 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-11-25): -0.21 → -0.21 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-12-02): -0.097 → -0.097 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-12-23): 0.026 → 0.026 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2022-12-30): -0.041 → -0.04 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-01-06): -0.145 → -0.145 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-01-27): -0.504 → -0.504 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-02-10): -0.616 → -0.615 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-02-17): -0.471 → -0.471 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-03-03): -0.442 → -0.442 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-03-17): 1.138 → 1.138 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-03-24): 0.286 → 0.286 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-03-31): -0.266 → -0.266 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-04-07): -0.069 → -0.069 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-04-14): -0.48 → -0.48 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-04-21): -0.659 → -0.659 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-04-28): -0.274 → -0.274 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-05-19): -0.446 → -0.446 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-05-26): -0.325 → -0.325 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-06-09): -0.691 → -0.691 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-06-23): -0.579 → -0.579 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-07-07): -0.752 → -0.752 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-07-14): -0.678 → -0.678 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-08-11): -0.652 → -0.652 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-08-25): -0.672 → -0.672 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-09-01): -0.675 → -0.675 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-09-22): -0.716 → -0.716 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-10-20): -0.334 → -0.334 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-10-27): -0.336 → -0.336 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-11-10): -0.711 → -0.711 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-12-01): -0.513 → -0.514 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-12-08): -0.479 → -0.479 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-12-22): -0.417 → -0.417 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2023-12-29): -0.406 → -0.406 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-01-12): -0.702 → -0.702 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-01-19): -0.806 → -0.807 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-01-26): -0.826 → -0.826 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-02-02): -0.74 → -0.74 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-02-09): -0.602 → -0.602 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-03-08): -0.775 → -0.776 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-03-22): -0.938 → -0.938 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-03-29): -0.922 → -0.922 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-04-12): -0.795 → -0.795 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-04-19): -0.422 → -0.422 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-05-03): -0.819 → -0.819 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-05-10): -0.906 → -0.906 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-05-17): -0.898 → -0.898 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-05-24): -0.955 → -0.955 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-05-31): -0.85 → -0.851 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-06-07): -0.823 → -0.823 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-06-14): -0.86 → -0.861 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-06-21): -0.819 → -0.819 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-07-12): -0.813 → -0.813 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-07-19): -0.653 → -0.653 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-08-02): -0.319 → -0.319 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-08-09): -0.144 → -0.144 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-09-13): -0.298 → -0.298 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-09-20): -0.432 → -0.432 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-10-11): -0.594 → -0.594 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-10-18): -0.523 → -0.523 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-10-25): -0.386 → -0.386 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-11-01): -0.288 → -0.288 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-11-08): -0.556 → -0.556 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-11-15): -0.797 → -0.797 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-11-22): -0.603 → -0.603 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-11-29): -0.599 → -0.599 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-12-06): -0.515 → -0.515 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2024-12-13): -0.576 → -0.577 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-01-03): -0.61 → -0.61 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-01-17): -0.816 → -0.816 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-01-24): -0.96 → -0.96 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-01-31): -0.748 → -0.748 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-02-07): -0.772 → -0.772 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-02-14): -0.824 → -0.824 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-02-21): -0.75 → -0.75 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-02-28): -0.431 → -0.431 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-03-07): -0.341 → -0.342 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-03-14): -0.206 → -0.206 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-04-11): 0.582 → 0.582 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-04-18): -0.183 → -0.183 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-04-25): -0.252 → -0.252 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-05-09): -0.464 → -0.464 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-05-16): -0.893 → -0.893 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-05-23): -0.493 → -0.493 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-05-30): -0.521 → -0.521 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-06-06): -0.796 → -0.796 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-06-13): -0.772 → -0.772 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-06-20): -0.641 → -0.641 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-06-27): -0.686 → -0.686 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-07-11): -0.751 → -0.751 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-07-25): -0.788 → -0.788 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-08-01): -0.671 → -0.671 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-08-08): -0.556 → -0.556 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-08-22): -0.748 → -0.748 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-08-29): -0.599 → -0.599 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-09-05): -0.414 → -0.414 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-09-12): -0.549 → -0.55 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-10-03): -0.488 → -0.488 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-10-10): -0.48 → -0.48 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-10-17): -0.354 → -0.354 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-10-24): -0.5 → -0.5 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-10-31): -0.459 → -0.459 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-11-21): -0.124 → -0.124 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2025-12-12): -0.353 → -0.353 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-01-02): -0.554 → -0.555 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-01-09): -0.654 → -0.654 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-01-16): -0.641 → -0.641 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-01-23): -0.706 → -0.706 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-01-30): -0.666 → -0.666 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-02-13): -0.602 → -0.602 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-02-20): -0.476 → -0.476 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-02-27): -0.431 → -0.431 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-03-27): -0.177 → -0.177 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-04-03): -0.225 → -0.225 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-04-17): -0.744 → -0.744 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-04-24): -0.67 → -0.67 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-05-01): -0.667 → -0.667 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-05-08): -0.755 → -0.755 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-05-15): -0.737 → -0.737 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-05-29): -0.672 → -0.672 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-06-05): -0.863 → -0.863 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-06-26): -0.64 → -0.64 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-07-03): -0.721 → -0.721 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-07-10): -0.882 → -0.882 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-07-17): -0.698 → -0.698 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-07-24): -0.826 → -0.826 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-08-07): -0.766 → -0.766 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-08-14): -0.826 → -0.826 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-08-21): -0.808 → -0.809 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-08-28): -0.849 → -0.849 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-09-04): -0.79 → -0.79 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-09-11): -0.848 → -0.848 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-09-18): -0.701 → -0.701 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-09-25): -0.806 → -0.807 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-10-09): -0.72 → -0.72 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-10-30): -0.521 → -0.521 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-11-13): -0.866 → -0.866 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-11-27): -0.142 → -0.142 index; detected 2026-12-23T19:42:55.940317+00:00.
+- St. Louis Fed Financial Stress Index (2026-12-04): -0.452 → -0.453 index; detected 2026-12-23T19:42:55.940317+00:00.
+- Continuing jobless claims (2026-12-05): 1,683,000 → 1,671,000 claims; detected 2026-12-24T19:41:15.991695+00:00.
 
 ## Upcoming confirmed FOMC meetings
 
@@ -2239,9 +1993,8 @@ Last decision: +25 bps (baseline 2026-12-08); YTD: +50 bps (baseline 2025-12-31)
 
 ## Data quality
 
-- current: 22
-- within extended cycle: 20
-- forecast freshness unverified: 1
+- current: 31
+- within extended cycle: 12
 
 ## Methodology
 
